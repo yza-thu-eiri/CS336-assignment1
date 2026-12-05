@@ -1,0 +1,12 @@
+Input path: /home/ziang/src/work/CS336/assignment1-basics/data/TinyStoriesV2-GPT4-valid.txt
+Target vocab size: 10000
+Special tokens: ['<|endoftext|>']
+Output directory: /home/ziang/src/work/CS336/assignment1-basics/data/experiments/bpe_v1_1/20261205T130902Z/artifacts/v1-run3
+Training time: 14.835 s
+Peak RSS: 0.100 GiB
+Vocabulary size: 10000
+Merge count: 9743
+Longest token: b' accomplishment'
+Longest token length: 15 bytes
+Saved vocabulary: /home/ziang/src/work/CS336/assignment1-basics/data/experiments/bpe_v1_1/20261205T130902Z/artifacts/v1-run3/vocab.pkl
+Saved merges: /home/ziang/src/work/CS336/assignment1-basics/data/experiments/bpe_v1_1/20261205T130902Z/artifacts/v1-run3/merges.pkl

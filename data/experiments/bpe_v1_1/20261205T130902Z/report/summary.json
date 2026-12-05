@@ -1,0 +1,25 @@
+{
+  "v1": {
+    "wall_samples_s": [
+      14.87,
+      12.25,
+      15.01
+    ],
+    "median_wall_s": 14.87,
+    "profile_total_s": 31.420068819000008,
+    "profile_calls": 108898463
+  },
+  "v1_1": {
+    "wall_samples_s": [
+      12.26,
+      14.72,
+      11.88
+    ],
+    "median_wall_s": 12.26,
+    "profile_total_s": 29.44414402200001,
+    "profile_calls": 101720832
+  },
+  "valid_wall_saved_s": 2.6099999999999994,
+  "valid_speedup": 1.2128874388254485,
+  "all_valid_outputs_equal": true
+}

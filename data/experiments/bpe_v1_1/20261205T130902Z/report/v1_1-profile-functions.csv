@@ -1,0 +1,1131 @@
+file,line,function,primitive_calls,total_calls,self_s,cumulative_s
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/_compat_pickle.py,1,<module>,1,1,0.00011789700000000001,0.00014508400000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/_compat_pickle.py,165,<genexpr>,43,43,6.7090000000000005e-06,6.7090000000000005e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/_compat_pickle.py,167,<genexpr>,85,85,1.1084000000000001e-05,1.1084000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/_compression.py,1,<module>,1,1,3.22e-06,6.9084e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/_compression.py,9,BaseStream,1,1,1.148e-06,1.148e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/_compression.py,33,DecompressReader,1,1,4.13e-06,4.13e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/_weakrefset.py,37,__init__,1,1,2.559e-06,2.559e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/_weakrefset.py,85,add,1,1,1.537e-06,2.035e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1,<module>,1,1,1.7944e-05,0.000371103
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,109,_AttributeHolder,1,1,1.2420000000000001e-06,1.2420000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,157,HelpFormatter,1,1,3.943e-06,1.6272e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,164,__init__,4,4,2.4799e-05,0.000275347
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,204,_Section,1,1,2.475e-06,2.475e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,206,__init__,4,4,1.816e-06,1.816e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,587,_metavar_formatter,4,4,2.4900000000000003e-06,2.4900000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,595,format,4,4,3.013e-06,3.7760000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,602,_format_args,4,4,1.0662e-05,1.7267000000000003e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,676,RawDescriptionHelpFormatter,1,1,3.92e-07,3.92e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,687,RawTextHelpFormatter,1,1,3.1700000000000005e-07,3.1700000000000005e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,698,ArgumentDefaultsHelpFormatter,1,1,3.8400000000000005e-07,3.8400000000000005e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,727,MetavarTypeHelpFormatter,1,1,4.51e-07,4.51e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,769,ArgumentError,1,1,4.7600000000000003e-07,4.7600000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,789,ArgumentTypeError,1,1,2.3000000000000002e-07,2.3000000000000002e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,798,Action,1,1,1.058e-06,1.058e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,849,__init__,4,4,5.8020000000000005e-06,5.8020000000000005e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,896,BooleanOptionalAction,1,1,1.449e-06,1.449e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,953,_StoreAction,1,1,4.91e-07,4.91e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,955,__init__,3,3,5.171e-06,8.938e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,984,__call__,3,3,1.548e-06,2.3030000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,988,_StoreConstAction,1,1,4.0300000000000005e-07,4.0300000000000005e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1011,_StoreTrueAction,1,1,2.9000000000000003e-07,2.9000000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1028,_StoreFalseAction,1,1,2.8e-07,2.8e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1045,_AppendAction,1,1,1.93e-06,1.93e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1083,_AppendConstAction,1,1,3.87e-07,3.87e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1110,_CountAction,1,1,3.6900000000000004e-07,3.6900000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1133,_HelpAction,1,1,7.790000000000001e-07,7.790000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1135,__init__,1,1,2.6760000000000003e-06,4.711e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1152,_VersionAction,1,1,5.32e-07,5.32e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1180,_SubParsersAction,1,1,1.553e-06,1.575e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1182,_ChoicesPseudoAction,1,1,4.7600000000000003e-07,4.7600000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1281,_ExtendAction,1,1,3.7e-07,3.7e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1292,FileType,1,1,7.000000000000001e-07,7.000000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1347,Namespace,1,1,6.5e-07,6.5e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1354,__init__,1,1,3.49e-07,3.49e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1367,_ActionsContainer,1,1,3.373e-06,3.373e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1369,__init__,3,3,2.894e-05,0.00032249000000000004
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1422,register,37,37,1.6107e-05,2.1826e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1426,_registry_get,11,11,6.08e-06,8.595e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1451,add_argument,4,4,4.8493000000000005e-05,0.000419748
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1502,add_argument_group,2,2,6.136e-06,5.1724e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1512,_add_action,4,4,9.395e-06,1.4868e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1580,_get_positional_kwargs,3,3,5.738e-06,6.338e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1595,_get_optional_kwargs,1,1,5.844e-06,7.535000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1629,_pop_action_class,4,4,4.66e-06,8.435e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1633,_get_handler,3,3,3.75e-06,5.398000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1642,_check_conflict,4,4,2.251e-06,2.251e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1680,_ArgumentGroup,1,1,8.280000000000001e-07,8.280000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1682,__init__,2,2,9.656e-06,4.5227000000000006e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1704,_add_action,4,4,6.199e-06,2.1804e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1722,_MutuallyExclusiveGroup,1,1,7.26e-07,7.26e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1750,ArgumentParser,1,1,6.368000000000001e-06,6.368000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1772,__init__,1,1,2.0776000000000002e-05,0.0007358520000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1883,_add_action,4,4,4.602e-06,2.6406e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1895,_get_positional_actions,1,1,1.102e-06,1.102e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1903,parse_args,1,1,1.354e-06,0.000380106
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1913,parse_known_args,1,1,3.5680000000000004e-06,0.00037875200000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1916,_parse_known_args2,1,1,1.8052000000000003e-05,0.00037518400000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,1954,_parse_known_args,1,1,1.8589e-05,0.00035430700000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2001,take_action,3,3,1.267e-05,4.8758e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2121,consume_positionals,1,1,1.3644e-05,0.00033151800000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2303,_match_arguments_partial,1,1,1.1365e-05,0.00026734400000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2320,_parse_optional,3,3,1.1720000000000002e-06,1.1720000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2410,_get_nargs_pattern,3,3,9.64e-07,9.64e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2487,_get_values,3,3,1.3969000000000001e-05,3.1649e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2538,_get_value,3,3,7.0300000000000005e-06,1.5978000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2563,_check_value,3,3,1.2700000000000001e-06,1.2700000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/argparse.py,2607,_get_formatter,4,4,8.215e-06,0.000283562
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/base64.py,1,<module>,1,1,1.5546e-05,2.3206e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/bisect.py,1,<module>,1,1,6.279e-06,8.248500000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/bz2.py,1,<module>,1,1,8.107e-06,0.000407716
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/bz2.py,26,BZ2File,1,1,5.572e-06,5.572e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,1,<module>,1,1,2.6472e-05,0.000886127
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,33,IllegalMonthError,1,1,8.4e-07,8.4e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,40,IllegalWeekdayError,1,1,7.340000000000001e-07,7.340000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,60,Month,1,1,4.9680000000000005e-06,9.984100000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,77,Day,1,1,3.001e-06,6.2921e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,96,_localized_month,1,1,1.1259e-05,1.1775e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,101,__init__,2,2,5.070000000000001e-07,5.070000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,115,_localized_day,1,1,3.7690000000000003e-06,3.7690000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,120,__init__,2,2,7.19e-07,7.19e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,194,Calendar,1,1,4.8780000000000006e-06,4.8780000000000006e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,200,__init__,1,1,1.12e-06,1.545e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,206,setfirstweekday,1,1,4.25e-07,4.25e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,330,TextCalendar,1,1,1.52e-06,1.52e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,449,HTMLCalendar,1,1,3.4820000000000003e-06,3.4820000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,586,different_locale,1,1,6.08e-07,6.08e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,611,LocaleTextCalendar,1,1,1.247e-06,1.247e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/calendar.py,632,LocaleHTMLCalendar,1,1,5.520000000000001e-07,5.520000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/collections/__init__.py,355,namedtuple,6,6,0.000330941,0.00076082
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/collections/__init__.py,429,<genexpr>,28,28,8.328e-06,8.328e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py,272,contextmanager,4,4,5.562e-06,2.9008e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py,440,__init__,15,15,3.4190000000000002e-06,3.4190000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py,443,__enter__,15,15,1.985e-06,1.985e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/contextlib.py,446,__exit__,15,15,4.857e-06,5.866e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/copyreg.py,12,pickle,1,1,1.7490000000000001e-06,2.015e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/csv.py,1,<module>,1,1,1.7558e-05,0.00033483600000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/csv.py,26,Dialect,1,1,1.8400000000000002e-06,1.8400000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/csv.py,57,excel,1,1,8.760000000000001e-07,8.760000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/csv.py,67,excel_tab,1,1,3.8800000000000003e-07,3.8800000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/csv.py,72,unix_dialect,1,1,6.29e-07,6.29e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/csv.py,83,DictReader,1,1,9.257000000000001e-06,1.0171000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/csv.py,137,DictWriter,1,1,2.373e-06,2.373e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/csv.py,172,Sniffer,1,1,2.669e-06,2.669e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/datetime.py,1,<module>,1,1,6.525e-06,0.00014977500000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/__init__.py,1,<module>,1,1,2.8350000000000004e-06,2.8350000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/__init__.py,31,message_from_string,1,1,5.6610000000000005e-06,0.0016864450000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_encoded_words.py,1,<module>,1,1,1.3574e-05,0.000198955
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_encoded_words.py,73,_QByteMap,1,1,2.059e-06,2.599e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_parseaddr.py,1,<module>,1,1,7.997e-06,0.0014809710000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_parseaddr.py,211,AddrlistClass,1,1,4.627e-06,4.627e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_parseaddr.py,512,AddressList,1,1,1.0050000000000001e-06,1.0050000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,1,<module>,1,1,1.1565e-05,0.001176421
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,18,_PolicyBase,1,1,1.534e-06,1.534e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,41,__init__,1,1,7.77e-07,1.0700000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,94,_append_doc,6,6,1.268e-05,1.7112e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,99,_extend_docstrings,1,1,3.0827e-05,6.0871e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,104,<genexpr>,10,10,6.431000000000001e-06,7.581000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,112,Policy,1,1,6.609000000000001e-06,7.98e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,279,Compat32,1,1,1.4400000000000002e-06,1.4400000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,289,_sanitize_header,1,1,1.0190000000000001e-06,2.012e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,301,header_source_parse,20,20,2.3315000000000003e-05,4.0626e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/_policybase.py,319,header_fetch_parse,1,1,1.3380000000000001e-06,3.35e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/base64mime.py,1,<module>,1,1,4.205e-06,0.000345156
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/charset.py,1,<module>,1,1,1.9302000000000003e-05,0.0030817740000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/charset.py,162,Charset,1,1,2.579e-06,2.579e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/charset.py,206,__init__,2,2,9.928e-06,1.4346000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/encoders.py,1,<module>,1,1,3.405e-06,3.405e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,1,<module>,1,1,1.2467000000000001e-05,0.000335847
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,8,MessageError,1,1,5.110000000000001e-07,5.110000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,12,MessageParseError,1,1,3.32e-07,3.32e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,16,HeaderParseError,1,1,4.68e-07,4.68e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,20,BoundaryError,1,1,2.22e-07,2.22e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,24,MultipartConversionError,1,1,2.8300000000000003e-07,2.8300000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,28,CharsetError,1,1,2.22e-07,2.22e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,32,HeaderWriteError,1,1,3.01e-07,3.01e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,37,MessageDefect,1,1,8.380000000000001e-07,8.380000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,45,NoBoundaryInMultipartDefect,1,1,2.3000000000000002e-07,2.3000000000000002e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,48,StartBoundaryNotFoundDefect,1,1,2.0700000000000001e-07,2.0700000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,51,CloseBoundaryNotFoundDefect,1,1,2.04e-07,2.04e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,54,FirstHeaderLineIsContinuationDefect,1,1,3.25e-07,3.25e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,57,MisplacedEnvelopeHeaderDefect,1,1,1.98e-07,1.98e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,60,MissingHeaderBodySeparatorDefect,1,1,2.32e-07,2.32e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,65,MultipartInvariantViolationDefect,1,1,2.6e-07,2.6e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,68,InvalidMultipartContentTransferEncodingDefect,1,1,2.39e-07,2.39e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,71,UndecodableBytesDefect,1,1,3.0900000000000003e-07,3.0900000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,74,InvalidBase64PaddingDefect,1,1,2.49e-07,2.49e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,77,InvalidBase64CharactersDefect,1,1,1.79e-07,1.79e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,80,InvalidBase64LengthDefect,1,1,1.7600000000000001e-07,1.7600000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,85,HeaderDefect,1,1,5.860000000000001e-07,5.860000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,91,InvalidHeaderDefect,1,1,2.21e-07,2.21e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,94,HeaderMissingRequiredValue,1,1,2.02e-07,2.02e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,97,NonPrintableDefect,1,1,2.395e-06,2.395e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,108,ObsoleteHeaderDefect,1,1,2.4500000000000004e-07,2.4500000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,111,NonASCIILocalPartDefect,1,1,1.7400000000000002e-07,1.7400000000000002e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/errors.py,116,InvalidDateDefect,1,1,2.2400000000000002e-07,2.2400000000000002e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,1,<module>,1,1,1.0677000000000001e-05,0.000735966
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,44,BufferedSubFile,1,1,2.233e-06,2.233e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,52,__init__,1,1,9.673e-06,9.673e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,69,close,1,1,2.683e-06,5.596e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,77,readline,73,73,5.5243000000000006e-05,6.6559e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,100,push,1,1,9.734e-06,4.2845e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,121,pushlines,2,2,2.577e-06,7.906e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,124,__iter__,2,2,3.3100000000000004e-07,3.3100000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,127,__next__,73,73,2.5701e-05,9.226e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,134,FeedParser,1,1,3.6740000000000003e-06,3.6740000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,137,__init__,1,1,4.643e-06,1.4316000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,171,feed,1,1,3.0710000000000003e-06,0.000353213
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,176,_call_parse,2,2,1.9938e-05,0.00031760500000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,182,close,1,1,3.704e-06,2.9576000000000003e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,195,_new_message,1,1,3.26e-06,5.139e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,208,_pop_message,1,1,9.11e-07,1.1970000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,216,_parsegen,2,2,5.2191e-05,0.000297667
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,469,_parse_headers,1,1,3.4222000000000005e-05,9.403800000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/feedparser.py,530,BytesFeedParser,1,1,9.42e-07,9.42e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/header.py,1,<module>,1,1,1.8568000000000002e-05,0.000752313
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/header.py,175,Header,1,1,3.575e-06,3.575e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/header.py,408,_ValueFormatter,1,1,1.573e-06,1.573e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/header.py,536,_Accumulator,1,1,1.9430000000000003e-06,1.9430000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/iterators.py,1,<module>,1,1,2.5680000000000002e-06,2.5680000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,1,<module>,1,1,1.8856e-05,0.014447687
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,141,Message,1,1,1.4524e-05,0.000287168
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,156,__init__,1,1,1.616e-06,1.616e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,217,is_multipart,1,1,5.85e-07,8.98e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,249,get_payload,1,1,6.4270000000000005e-06,1.6665e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,341,set_payload,1,1,7.25e-07,1.3490000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,420,__getitem__,1,1,7.000000000000001e-07,7.292000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,504,get,6,6,2.0201000000000002e-05,3.7663e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,521,set_raw,20,20,7.087e-06,1.0041000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,606,get_content_type,4,4,7.096e-06,3.2323e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,630,get_content_maintype,3,3,2.91e-06,2.4536e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,648,get_default_type,4,4,6.2e-07,6.2e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,987,MIMEPart,1,1,5.928000000000001e-06,5.928000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/message.py,1210,EmailMessage,1,1,8.42e-07,8.42e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/parser.py,1,<module>,1,1,6.095e-06,0.001045502
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/parser.py,16,Parser,1,1,1.206e-06,1.206e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/parser.py,17,__init__,1,1,7.54e-07,7.54e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/parser.py,41,parse,1,1,8.275000000000001e-06,0.00040768300000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/parser.py,56,parsestr,1,1,5.514e-06,0.000413197
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/parser.py,67,HeaderParser,1,1,5.98e-07,5.98e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/parser.py,75,BytesParser,1,1,8.780000000000001e-07,8.780000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/parser.py,122,BytesHeaderParser,1,1,5.29e-07,5.29e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/quoprimime.py,1,<module>,1,1,8.0166e-05,0.0015439240000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/utils.py,1,<module>,1,1,8.095900000000001e-05,0.011456427
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/email/utils.py,52,_has_surrogates,2,2,1.274e-06,2.243e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,38,_is_descriptor,112,112,6.608900000000001e-05,0.000103856
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,48,_is_dunder,128,128,5.097e-05,6.3323e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,59,_is_sunder,123,123,4.2665000000000006e-05,5.3623000000000005e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,70,_is_internal_class,64,64,1.7915e-05,2.7798e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,79,_is_private,123,123,6.413600000000001e-05,9.3405e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,93,_is_single_bit,72,72,2.0089e-05,2.0089e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,117,_iter_bits_lsb,116,116,3.506e-05,4.0321e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,202,__get__,7,7,4.83e-06,6.756e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,241,__set_name__,59,59,1.0141e-05,1.0141e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,251,__init__,53,53,6.418e-06,6.418e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,254,__set_name__,53,53,0.000619911,0.001033758
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,383,__init__,3,3,7.662e-06,7.662e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,390,__setitem__,64,64,0.000199456,0.000423632
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,513,__prepare__,3,3,2.2305e-05,9.746100000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,528,__new__,7,7,0.00012882100000000002,0.0014746100000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,720,__call__,55510,55510,0.020046869000000002,0.033545771
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,784,__delattr__,63,63,4.6788e-05,4.6788e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,815,__iter__,3,3,3.5230000000000004e-06,3.5230000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,819,<genexpr>,41,41,7.331000000000001e-06,7.331000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,827,__members__,6,6,3.655e-06,3.655e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,849,__setattr__,244,244,0.000222887,0.00026577400000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,918,_convert_,4,4,0.00033897500000000004,0.0022662430000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,941,<lambda>,59,59,9.819e-06,9.819e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,956,_check_for_existing_members_,3,3,9.05e-06,1.1493e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,966,_get_mixins_,6,6,1.1952e-05,4.2042e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,985,_find_data_repr_,3,3,3.929e-06,4.372000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1007,_find_data_type_,6,6,2.2029000000000002e-05,2.9145000000000003e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1034,_find_new_,3,3,1.5999e-05,2.0495000000000003e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1128,__new__,55510,55510,0.013080457,0.013498902
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1184,__init__,111,111,8.6222e-05,8.6222e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1291,value,7,7,1.9260000000000003e-06,1.9260000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1393,_iter_member_by_value_,116,116,6.113100000000001e-05,0.00012149300000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1403,_iter_member_by_def_,116,116,3.5578000000000004e-05,0.000226753
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1410,<lambda>,96,96,1.3524000000000001e-05,1.3524000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1413,_missing_,21,21,0.000141867,0.000415014
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1543,_get_value,166526,166526,0.05569951200000001,0.08679186600000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1550,__or__,29,29,5.6316e-05,0.00047284000000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1561,__and__,55479,55479,0.068208986,0.188028356
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1583,__invert__,2,2,6.589000000000001e-06,0.000108332
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1676,global_enum,2,2,6.327000000000001e-06,1.4656000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1691,_simple_enum,4,4,1.469e-06,1.469e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py,1707,convert_class,4,4,0.00041837000000000005,0.000997232
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/fnmatch.py,1,<module>,1,1,7.4820000000000005e-06,2.2978000000000003e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/fnmatch.py,74,translate,1,1,5.913e-06,1.0242000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,35,update_wrapper,35,35,0.000112682,0.00021370700000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,65,wraps,5,5,3.2580000000000004e-06,3.2580000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,188,total_ordering,2,2,1.0942000000000001e-05,2.1162e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,482,lru_cache,14,14,1.4669000000000001e-05,2.4255e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,521,decorating_function,27,27,4.1241e-05,0.00020813500000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,654,cache,1,1,1.678e-06,1.0564e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,803,singledispatch,2,2,1.2886000000000002e-05,2.8853000000000003e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,844,_is_union_type,5,5,6.244000000000001e-06,1.3757e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,848,_is_valid_dispatch_type,6,6,5.274000000000001e-06,1.2775e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,855,register,4,4,2.5092000000000003e-05,9.7669e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,864,<lambda>,1,1,7.33e-07,8.112000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,968,__init__,4,4,2.9760000000000004e-06,2.9760000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/functools.py,973,__set_name__,4,4,1.8490000000000002e-06,1.8490000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/gettext.py,224,_expand_lang,3,3,1.5064e-05,2.5159e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/gettext.py,479,find,3,3,1.3467000000000002e-05,6.7061e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/gettext.py,519,translation,3,3,9.940000000000001e-06,7.7001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/gettext.py,578,dgettext,3,3,7.1660000000000005e-06,8.4936e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/gettext.py,616,gettext,3,3,3.7190000000000003e-06,8.865500000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,1,<module>,1,1,2.2026000000000002e-05,0.002942077
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,28,__getattr__,1,1,2.464e-06,2.464e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,41,_register,6,6,2.0328000000000003e-05,0.000159767
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,52,MetaPathFinder,1,1,9.510000000000001e-07,9.510000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,68,PathEntryFinder,1,1,6.110000000000001e-07,6.110000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,80,ResourceLoader,1,1,1.097e-06,1.433e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,96,InspectLoader,1,1,4.24e-06,4.417e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,149,ExecutionLoader,1,1,1.126e-06,1.2900000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,186,FileLoader,1,1,3.3100000000000004e-07,3.3100000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/abc.py,195,SourceLoader,1,1,1.281e-06,1.281e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,1,<module>,1,1,5.2004000000000006e-05,0.027531907
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,48,PackageNotFoundError,1,1,2.001e-06,2.001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,60,Sectioned,1,1,8.932e-06,0.00014262900000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,125,DeprecatedTuple,1,1,2.052e-06,2.052e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,152,EntryPoint,1,1,8.916e-06,0.0006069960000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,273,EntryPoints,1,1,4.033e-06,4.033e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,322,PackagePath,1,1,1.133e-06,1.133e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,338,FileHash,1,1,5.17e-07,5.17e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,346,DeprecatedNonAbstract,1,1,6.54e-07,6.54e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,347,__new__,1,1,2.0006e-05,4.415e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,365,Distribution,1,1,1.3362e-05,1.4608000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,383,from_name,1,1,8.973e-06,0.002200137
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,401,discover,1,1,6.9790000000000004e-06,1.0837000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,415,<genexpr>,2,2,5.4400000000000004e-06,0.00014725
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,428,_discover_resolvers,1,1,1.271e-06,1.271e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,431,<genexpr>,6,6,2.3720000000000003e-06,4.225e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,436,metadata,1,1,8.439e-06,0.0018602750000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,464,version,1,1,3.837e-06,0.001872998
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,611,DistributionFinder,1,1,3.5670000000000003e-06,1.9491e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,616,Context,1,1,1.295e-06,1.295e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,634,__init__,3,3,4.5280000000000005e-06,7.883e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,637,path,1,1,1.187e-06,1.714e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,659,FastPath,1,1,6.481e-06,1.9831e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,668,__new__,6,6,4.091e-06,6.17e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,672,__init__,7,7,1.76e-06,1.76e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,675,joinpath,90,90,7.1191e-05,0.000497451
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,678,children,6,6,2.0609000000000002e-05,0.000286555
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,685,zip_children,1,1,2.2700000000000003e-06,4.5348e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,692,search,7,7,1.5211e-05,0.001954814
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,695,mtime,7,7,2.4567e-05,6.1955e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,701,lookup,6,6,8.043e-06,0.0017640440000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,706,Lookup,1,1,7.81e-07,7.81e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,707,__init__,6,6,0.000328985,0.001756001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,728,search,7,7,1.7503e-05,4.4824e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,742,Prepared,1,1,2.437e-06,2.437e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,750,__init__,1,1,3.158e-06,0.00012388
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,757,normalize,91,91,7.890800000000001e-05,0.00044650600000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,764,legacy_normalize,1,1,1.0530000000000001e-06,1.584e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,772,__bool__,14,14,4.6350000000000005e-06,4.6350000000000005e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,776,MetadataPathFinder,1,1,4.1000000000000006e-06,6.044e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,777,find_distributions,1,1,3.085e-06,0.00013225500000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,790,_search_paths,1,1,3.259e-06,0.00012745600000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,794,<genexpr>,8,8,1.5090000000000001e-05,0.001977834
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,803,PathDistribution,1,1,3.1550000000000003e-06,3.1550000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,804,__init__,1,1,4.96e-07,4.96e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,811,read_text,1,1,9.913e-06,0.000125909
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,856,distribution,1,1,1.661e-06,0.002201798
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py,882,version,1,1,2.3610000000000003e-06,0.0040771570000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_adapters.py,1,<module>,1,1,9.944e-06,0.015501916000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_adapters.py,19,Message,1,1,1.3315e-05,0.00012495800000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_adapters.py,41,__new__,1,1,2.2750000000000002e-06,5.121000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_adapters.py,46,__init__,1,1,2.3660000000000003e-06,3.4214e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_adapters.py,53,__getitem__,1,1,1.5940000000000001e-06,8.886000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_adapters.py,63,_repair_headers,1,1,1.2089e-05,3.1848000000000004e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_adapters.py,64,redent,20,20,2.579e-06,2.579e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_collections.py,1,<module>,1,1,3.956e-06,0.000161995
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_collections.py,5,FreezableDefaultDict,1,1,1.306e-06,1.306e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_collections.py,20,__missing__,103,103,7.773300000000001e-05,0.000118685
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_collections.py,23,freeze,12,12,6.702e-06,6.702e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_collections.py,24,<lambda>,13,13,5.38e-06,5.38e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_collections.py,27,Pair,1,1,1.901e-06,1.901e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_functools.py,1,<module>,1,1,1.807e-06,1.807e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_functools.py,6,method_cache,2,2,3.6070000000000004e-06,5.462e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_functools.py,75,wrapper,16,16,3.8449000000000004e-05,0.001930929
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_functools.py,83,<lambda>,2,2,4.0700000000000003e-07,4.0700000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_itertools.py,1,<module>,1,1,2.295e-06,2.295e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_meta.py,1,<module>,1,1,9.951e-06,0.000606482
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_meta.py,8,PackageMetadata,1,1,1.4348e-05,0.00038797900000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_meta.py,47,SimplePath,1,1,3.0250000000000003e-06,3.778e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_text.py,1,<module>,1,1,4.51e-06,0.000179643
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_text.py,7,FoldedCase,1,1,3.79e-06,6.882e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_text.py,79,__hash__,10,10,1.1473e-05,0.000111643
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/_text.py,90,lower,10,10,6.496e-06,8.337e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/__init__.py,1,<module>,1,1,9.543e-06,0.0024354430000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_adapters.py,1,<module>,1,1,6.037e-06,0.000172258
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_adapters.py,7,SpecLoaderAdapter,1,1,9.76e-07,9.76e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_adapters.py,20,TraversableResourcesLoader,1,1,6.590000000000001e-07,6.590000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_adapters.py,40,CompatibilityFiles,1,1,3.911e-06,0.00010183300000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_adapters.py,46,SpecPath,1,1,2.0780000000000003e-06,2.0780000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_adapters.py,81,ChildPath,1,1,3.265e-06,3.265e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_adapters.py,112,OrphanPath,1,1,1.123e-06,1.123e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_common.py,1,<module>,1,1,3.6455e-05,0.0019085970000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_common.py,21,package_to_anchor,1,1,4.723e-06,1.3354000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/_legacy.py,1,<module>,1,1,1.2581e-05,6.874600000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/abc.py,1,<module>,1,1,1.3436000000000001e-05,0.000342312
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/abc.py,16,ResourceReader,1,1,4.799e-06,3.2791000000000005e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/abc.py,58,TraversalError,1,1,3.8e-07,3.8e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/abc.py,62,Traversable,1,1,7.340000000000001e-06,7.531600000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/resources/abc.py,153,TraversableResources,1,1,2.9910000000000002e-06,3.8280000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/inspect.py,748,getmro,1,1,3.6000000000000005e-07,3.6000000000000005e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1,<module>,1,1,1.9246000000000002e-05,0.001743959
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,20,AddressValueError,1,1,4.5700000000000003e-07,4.5700000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,24,NetmaskValueError,1,1,4.1200000000000004e-07,4.1200000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,156,_split_optional_netmask,56,56,4.1411e-05,6.6099e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,383,_IPAddressBase,1,1,9.197e-06,9.197e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,415,_check_int_address,26,26,8.99e-06,8.99e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,431,_ip_int_from_prefix,26,26,1.1710000000000001e-05,1.1710000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,474,_prefix_from_prefix_string,26,26,2.8633000000000002e-05,3.8682e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,533,_split_addr_prefix,56,56,6.513100000000001e-05,0.00015526
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,563,_BaseAddress,1,1,2.088e-06,2.088e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,574,__int__,112,112,1.4615000000000002e-05,1.4615000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,671,_BaseNetwork,1,1,1.215e-05,1.4063e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1131,_BaseConstants,1,1,5.72e-07,5.72e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1139,_BaseV4,1,1,6.465000000000001e-06,6.465000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1161,_make_netmask,21,21,2.2868000000000002e-05,5.0643e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1187,_ip_int_from_string,22,22,2.2752000000000002e-05,0.00018085600000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1213,_parse_octet,88,88,7.498200000000001e-05,0.000108448
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1280,IPv4Address,1,1,6.110000000000001e-06,2.5446e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1286,__init__,31,31,3.5611e-05,0.00022628600000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1420,IPv4Interface,1,1,5.060000000000001e-06,5.5880000000000005e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1487,IPv4Network,1,1,2.21e-06,9.083000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1502,__init__,21,21,6.0035000000000004e-05,0.00038096200000000004
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1569,_IPv4Constants,1,1,1.5952000000000002e-05,0.00040443
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1611,_BaseV6,1,1,1.0799000000000001e-05,1.0799000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1631,_make_netmask,35,35,4.1659e-05,0.000101982
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1651,_ip_int_from_string,35,35,0.00012993800000000002,0.00022716600000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1764,_parse_hextet,47,47,3.9396e-05,5.7222e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1894,_split_scope_id,35,35,7.091500000000001e-05,8.314000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1923,IPv6Address,1,1,9.095e-06,1.7903e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,1929,__init__,52,52,0.000159399,0.00048574900000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,2215,IPv6Interface,1,1,5.7680000000000005e-06,6.3030000000000005e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,2290,IPv6Network,1,1,1.7840000000000002e-06,1.7840000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,2306,__init__,35,35,0.00010609800000000001,0.0007791720000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/ipaddress.py,2382,_IPv6Constants,1,1,2.75e-05,0.000806672
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/locale.py,381,normalize,3,3,4.002e-06,6.184e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/locale.py,667,getpreferredencoding,3,3,7.744e-06,7.744e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/lzma.py,1,<module>,1,1,1.5133e-05,0.00019030700000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/lzma.py,38,LZMAFile,1,1,3.491e-06,3.491e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,1,<module>,1,1,5.9094e-05,0.006139942000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,151,_Selector,1,1,9.58e-07,9.58e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,174,_TerminatingSelector,1,1,5.85e-07,5.85e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,180,_ParentSelector,1,1,4.91e-07,4.91e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,191,_WildcardSelector,1,1,5.46e-07,5.46e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,223,_RecursiveWildcardSelector,1,1,5.4e-07,5.4e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,241,_DoubleRecursiveWildcardSelector,1,1,6.37e-07,6.37e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,263,_PathParents,1,1,9.410000000000001e-07,9.410000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,292,PurePath,1,1,1.777e-05,1.777e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,358,__init__,96,96,0.00023742400000000002,0.000346592
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,380,with_segments,5,5,1.8544e-05,8.112000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,387,_parse_path,6,6,0.00010228300000000001,0.00018082500000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,407,_load_parts,6,6,3.3499e-05,0.000253706
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,429,_format_parsed_parts,6,6,8.963e-06,1.5032000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,437,__str__,8,8,4.3837e-05,0.00033647200000000004
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,447,__fspath__,5,5,1.4674e-05,0.000196812
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,551,drive,6,6,2.109e-05,0.000274796
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,560,root,6,6,1.5320000000000001e-06,1.5320000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,569,_tail,6,6,1.275e-06,1.275e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,711,joinpath,5,5,1.9954000000000002e-05,0.000101074
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,719,__truediv__,4,4,9.313e-06,0.00010031100000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,801,PurePosixPath,1,1,6.37e-07,6.37e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,811,PureWindowsPath,1,1,4.970000000000001e-07,4.970000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,824,Path,1,1,1.3726e-05,1.3726e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,835,stat,1,1,7.88e-07,1.794e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,870,is_dir,1,1,4.816e-06,2.3120000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,1005,open,3,3,6.412000000000001e-06,0.000420007
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,1022,read_text,1,1,7.497e-06,0.00010526
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,1157,__init__,96,96,7.9743e-05,0.000426335
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,1164,__new__,96,96,4.1802000000000004e-05,6.8454e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,1306,mkdir,1,1,5.127e-06,7.7803e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,1413,PosixPath,1,1,2.889e-06,2.889e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pathlib.py,1425,WindowsPath,1,1,1.065e-06,1.065e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,1,<module>,1,1,6.5189e-05,0.0019149700000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,73,PickleError,1,1,5.79e-07,5.79e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,77,PicklingError,1,1,3.9300000000000004e-07,3.9300000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,84,UnpicklingError,1,1,3.37e-07,3.37e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,97,_Stop,1,1,5.82e-07,5.82e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,194,_Framer,1,1,3.8960000000000005e-06,3.8960000000000005e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,257,_Unframer,1,1,1.514e-06,1.514e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,404,_Pickler,1,1,1.3002e-05,1.3002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/pickle.py,1180,_Unpickler,1,1,2.8412000000000002e-05,2.8412000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/quopri.py,1,<module>,1,1,5.207e-06,5.207e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/random.py,1,<module>,1,1,0.000104345,0.000648021
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/random.py,110,Random,1,1,9.141000000000001e-06,9.141000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/random.py,126,__init__,1,1,3.424e-06,3.5079e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/random.py,135,seed,1,1,7.4140000000000005e-06,3.1655e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/random.py,222,__init_subclass__,1,1,2.639e-06,2.639e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/random.py,876,SystemRandom,1,1,2.809e-06,2.809e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/__init__.py,164,match,107,107,4.9951e-05,0.000658066
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/__init__.py,179,sub,92,92,6.0793000000000006e-05,0.00042291500000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/__init__.py,226,compile,27,27,1.6537e-05,0.004338013
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/__init__.py,255,escape,2,2,3.225e-06,5.5710000000000005e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/__init__.py,280,_compile,226,226,0.00026423200000000004,0.0051726490000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,31,_combine_flags,37,37,1.2386000000000001e-05,1.2386000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,37,_compile,22,100,0.0004107,0.001046678
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,216,_compile_charset,36,36,4.8832e-05,6.897e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,243,_optimize_charset,36,36,0.000248476,0.00037576700000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,391,_mk_bitmap,9,9,4.4915e-05,5.0703000000000006e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,403,_simple,35,35,2.4409000000000003e-05,6.5048e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,412,_generate_overlap_table,5,5,8.152000000000001e-06,9.409000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,433,_get_iscased,46,46,1.0343e-05,1.0343e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,441,_get_literal_prefix,22,29,4.9393000000000006e-05,6.3509e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,472,_get_charset_prefix,17,17,2.4232e-05,3.6526e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,516,_compile_info,22,22,0.00013949400000000002,0.0004913820000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,575,isstring,44,44,2.284e-05,2.9064e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,578,_code,22,22,6.1058e-05,0.001603262
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_compiler.py,745,compile,22,22,0.00010674600000000001,0.004544334000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,77,__init__,22,22,8.574000000000001e-06,8.574000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,83,groups,90,90,2.7019e-05,3.7679e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,86,opengroup,23,23,3.2264e-05,6.0845000000000004e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,98,closegroup,23,23,1.3563e-05,0.000134206
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,113,__init__,101,101,2.3067e-05,2.3067e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,164,__len__,201,201,5.4284000000000004e-05,7.7236e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,166,__delitem__,4,4,1.469e-06,1.469e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,168,__getitem__,523,523,0.00020464700000000002,0.000277616
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,172,__setitem__,36,36,1.1593e-05,1.3347000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,176,append,138,138,4.5654e-05,7.028e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,178,getwidth,45,123,0.00017449000000000002,0.000246577
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,231,__init__,22,22,2.2215e-05,3.6695e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,240,__next,1064,1064,0.000184298,0.000184298
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,256,match,287,287,6.3587e-05,8.3529e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,261,get,859,859,0.000498629,0.000637596
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,265,getwhile,6,6,7.625000000000001e-06,9.667e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,274,getuntil,12,12,2.3873e-05,3.4848e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,293,tell,132,132,4.7252e-05,6.5491e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,295,seek,1,1,6.100000000000001e-07,8.26e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,304,checkgroupname,12,12,7.4480000000000005e-06,1.2257000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,312,_class_escape,18,18,2.6573e-05,4.4789e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,372,_escape,37,37,3.6909e-05,5.7441e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,449,_uniq,21,21,2.6172000000000003e-05,4.3842000000000005e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,452,_parse_sub,22,48,0.00018792300000000002,0.0026351950000000003
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,512,_parse,25,60,0.000877839,0.002489631
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,893,_parse_flags,3,3,9.707e-06,0.000308265
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,953,fix_flags,22,22,1.4872000000000001e-05,1.7342e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/re/_parser.py,969,parse,22,22,7.472900000000001e-05,0.002772535
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,1,<module>,1,1,1.8408e-05,0.000421359
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,60,_SelectorMapping,1,1,1.4220000000000001e-06,1.4220000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,80,BaseSelector,1,1,4.067e-06,4.8610000000000006e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,206,_BaseSelectorImpl,1,1,1.4340000000000002e-06,1.4340000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,290,SelectSelector,1,1,1.9140000000000002e-06,1.9140000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,341,_PollLikeSelector,1,1,1.763e-06,1.763e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,433,PollSelector,1,1,9.01e-07,9.01e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,442,EpollSelector,1,1,1.3910000000000001e-06,1.3910000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/selectors.py,588,_can_use,2,2,1.3202e-05,1.7152e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,1,<module>,1,1,4.1883000000000005e-05,0.001519191
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,67,Error,1,1,4.1200000000000004e-07,4.1200000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,70,SameFileError,1,1,3.6900000000000004e-07,3.6900000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,73,SpecialFileError,1,1,3.73e-07,3.73e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,77,ExecError,1,1,3.1900000000000004e-07,3.1900000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,80,ReadError,1,1,3.49e-07,3.49e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,83,RegistryError,1,1,3.34e-07,3.34e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,87,_GiveupOnFastCopy,1,1,2.91e-07,2.91e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/shutil.py,1422,get_terminal_size,4,4,2.7355e-05,6.308e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socket.py,1,<module>,1,1,9.843e-05,0.003627018
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socket.py,79,<lambda>,379,379,0.00011400700000000001,0.000252876
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socket.py,84,<lambda>,380,380,0.000112145,0.000205252
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socket.py,89,<lambda>,381,381,0.000109704,0.00019861000000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socket.py,94,<lambda>,382,382,0.000139586,0.000231918
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socket.py,212,_GiveupOnSendfile,1,1,4.870000000000001e-07,4.870000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socket.py,215,socket,1,1,9.87e-06,1.0469000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/socket.py,677,SocketIO,1,1,4.986e-06,4.986e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/string.py,1,<module>,1,1,9.832e-06,0.0011929120000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/string.py,57,Template,1,1,2.5290000000000003e-06,2.5290000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/string.py,69,__init_subclass__,1,1,9.616e-06,0.0010732950000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/string.py,188,Formatter,1,1,4.235e-06,4.235e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/struct.py,1,<module>,1,1,6.924e-06,0.00025091100000000004
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/tempfile.py,1,<module>,1,1,1.7039e-05,0.00012493400000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/tempfile.py,132,_RandomNameSequence,1,1,2.1010000000000003e-06,2.1010000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/tempfile.py,432,_TemporaryFileCloser,1,1,1.8600000000000002e-06,1.8600000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/tempfile.py,475,_TemporaryFileWrapper,1,1,2.7150000000000003e-06,2.7150000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/tempfile.py,685,SpooledTemporaryFile,1,1,1.2423000000000001e-05,1.2423000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/tempfile.py,864,TemporaryDirectory,1,1,5.454000000000001e-06,5.454000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/textwrap.py,419,dedent,1,1,9.074e-06,0.00013315200000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1,<module>,1,1,3.0549e-05,0.000275523
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,124,RLock,2,2,2.17e-06,2.17e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,137,_RLock,1,1,3.941e-06,3.941e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,265,Condition,1,1,2.131e-06,2.131e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,277,__init__,1,1,3.253e-06,4.167e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,299,__enter__,1,1,1.24e-06,1.529e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,302,__exit__,1,1,7.030000000000001e-07,1.1660000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,314,_is_owned,1,1,5.92e-07,1.5980000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,394,notify,1,1,1.1070000000000002e-06,2.7050000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,424,notify_all,1,1,4.087e-06,7.2390000000000005e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,445,Semaphore,1,1,1.438e-06,1.438e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,532,BoundedSemaphore,1,1,1.0190000000000001e-06,1.0190000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,577,Event,1,1,2.8910000000000004e-06,2.8910000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,588,__init__,1,1,2.8620000000000003e-06,7.321000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,616,set,1,1,3.165e-06,1.3099000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,670,Barrier,1,1,2.858e-06,2.858e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,833,BrokenBarrierError,1,1,2.84e-07,2.84e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,857,_maintain_shutdown_locks,1,1,2.184e-06,2.8010000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,873,Thread,1,1,8.325e-06,9.566000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,884,__init__,1,1,9.076000000000001e-06,1.9579e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1038,_set_ident,1,1,4.7200000000000004e-07,7.420000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1042,_set_native_id,1,1,2.791e-06,4.109e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1045,_set_tstate_lock,1,1,9.066000000000001e-06,1.4237000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1236,daemon,1,1,3.4000000000000003e-07,3.4000000000000003e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1356,_make_invoke_excepthook,1,1,1.147e-06,1.147e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1409,Timer,1,1,7.16e-07,7.16e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1439,_MainThread,1,1,4.49e-07,4.49e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1441,__init__,1,1,8.476e-06,6.0584e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/threading.py,1460,_DummyThread,1,1,7.29e-07,7.29e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/types.py,192,__init__,59,59,2.7501000000000003e-05,3.4832e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,166,_type_convert,33,33,2.1255000000000002e-05,8.167700000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,175,_type_check,32,32,9.7618e-05,0.000233169
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,262,_collect_parameters,19,19,3.108e-05,6.5498e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,295,_check_generic,8,8,4.3820000000000006e-06,5.789e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,317,_deduplicate,9,9,6.5000000000000004e-06,1.9124000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,345,_remove_dups_flatten,9,9,2.3526e-05,5.1445000000000006e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,392,inner,28,32,4.4499e-05,0.0008935630000000001
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,407,_eval_type,4,4,3.0990000000000003e-06,4.428000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,494,__repr__,4,4,1.8760000000000001e-06,1.8760000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,515,__getitem__,9,13,1.1501e-05,0.000489306
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,694,Union,9,9,4.9589e-05,0.000388256
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,730,<genexpr>,27,27,1.3607e-05,9.225900000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,747,Optional,4,4,1.0978e-05,0.000253828
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,892,__init__,2,2,6.203000000000001e-06,5.1962e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,962,__eq__,25,25,7.808e-06,1.2724e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,971,__hash__,2,2,1.57e-06,2.108e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,993,_is_typevar_like,1,1,6.91e-07,8.16e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1074,_generic_class_getitem,1,1,6.758e-06,5.4032e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1088,<genexpr>,2,2,8.590000000000001e-07,1.413e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1097,<genexpr>,2,2,1.007e-06,1.8230000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1123,_generic_init_subclass,6,6,1.5814e-05,2.4152000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1161,_is_dunder,121,121,5.6044e-05,0.000121496
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1174,__init__,18,18,2.3258e-05,0.000166975
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1205,__getattr__,6,6,8.878e-06,1.3957e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1215,__setattr__,115,115,9.605e-05,0.000212467
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1269,__init__,18,18,7.3776e-05,0.00038168200000000005
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1273,<genexpr>,48,48,1.0672e-05,1.0672e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1279,__eq__,44,44,1.2960000000000001e-05,1.9674000000000002e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1285,__hash__,9,9,5.967000000000001e-06,7.828e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1442,__mro_entries__,1,1,9.08e-07,1.1380000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1476,__getitem__,8,8,2.9568000000000002e-05,0.000301555
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1481,<genexpr>,18,18,1.1344e-05,9.822300000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1485,copy_with,8,8,1.5497e-05,0.00016604300000000002
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1592,__eq__,24,24,8.576e-06,1.3558000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1600,__hash__,4,4,5.159e-06,6.971000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1753,_get_protocol_attrs,3,3,2.7183e-05,4.1843000000000006e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1855,__new__,6,6,1.6843e-05,0.000218595
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1874,__init__,6,6,1.0875e-05,5.4523000000000006e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,1999,__init_subclass__,6,6,2.5211000000000003e-05,7.4965e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,2004,<genexpr>,12,12,3.892e-06,3.892e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,2145,runtime_checkable,1,1,6.6190000000000005e-06,1.1914000000000001e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,2187,cast,1,1,1.47e-07,1.47e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,2219,get_type_hints,2,2,2.0568e-05,3.6478000000000005e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,2319,_strip_annotations,4,4,4.2120000000000005e-06,7.305e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,2344,get_origin,5,5,5.228000000000001e-06,7.513000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/typing.py,2510,overload,4,4,1.3676000000000001e-05,1.502e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/__init__.py,1,<module>,1,1,2.1700000000000002e-07,2.1700000000000002e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,1,<module>,1,1,6.9558e-05,0.003433278
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,136,_ResultMixinStr,1,1,2.663e-06,2.663e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,144,_ResultMixinBytes,1,1,5.96e-07,5.96e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,152,_NetlocResultMixinBase,1,1,9.514e-06,9.514e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,190,_NetlocResultMixinStr,1,1,3.3360000000000003e-06,3.3360000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,220,_NetlocResultMixinBytes,1,1,9.330000000000001e-07,9.330000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,323,DefragResult,1,1,6.380000000000001e-07,6.380000000000001e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,331,SplitResult,1,1,2.53e-07,2.53e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,336,ParseResult,1,1,2.6900000000000004e-07,2.6900000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,342,DefragResultBytes,1,1,3.42e-07,3.42e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,350,SplitResultBytes,1,1,3.4300000000000004e-07,3.4300000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,355,ParseResultBytes,1,1,2.63e-07,2.63e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,361,_fix_result_transcoding,1,1,2.7490000000000003e-06,2.7490000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,845,__getattr__,1,1,2.071e-06,2.071e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/urllib/parse.py,854,_Quoter,1,1,3.193e-06,3.193e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/weakref.py,367,__init__,2,2,4.202000000000001e-06,4.202000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/weakref.py,495,popitem,3,3,4.453e-06,6.249000000000001e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,1,<module>,1,1,3.8154e-05,0.004358814
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,39,BadZipFile,1,1,2.6900000000000004e-07,2.6900000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,43,LargeZipFile,1,1,3.16e-07,3.16e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,376,ZipInfo,1,1,7.208e-06,7.208e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,671,LZMACompressor,1,1,1.19e-06,1.19e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,694,LZMADecompressor,1,1,4.7200000000000004e-07,4.7200000000000004e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,742,_check_compression,1,1,4.75e-07,4.75e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,795,_SharedFile,1,1,1.024e-06,1.024e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,838,_Tellable,1,1,2.2530000000000003e-06,2.2530000000000003e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,858,ZipExtFile,1,1,3.621e-06,3.621e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,1203,_ZipWriteFile,1,1,1.4990000000000002e-06,1.4990000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,1287,ZipFile,1,1,9.587e-06,1.0155e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,1313,__init__,1,1,1.0237e-05,2.8551e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,1964,__del__,1,1,4.0100000000000006e-06,4.6300000000000006e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,1968,close,1,1,6.2e-07,6.2e-07
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/__init__.py,2091,PyZipFile,1,1,2.7090000000000002e-06,2.7090000000000002e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/__init__.py,1,<module>,1,1,1.8124e-05,0.00040108600000000004
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/__init__.py,82,InitializedState,1,1,1.63e-06,1.63e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/__init__.py,87,__init__,1,1,8.299000000000001e-06,3.685e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/__init__.py,100,CompleteDirs,1,1,7.1370000000000004e-06,7.1370000000000004e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/__init__.py,145,make,1,1,3.2560000000000003e-06,4.0403e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/__init__.py,165,FastLookup,1,1,1.252e-06,1.252e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/__init__.py,189,Path,1,1,6.814e-06,6.814e-06
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/__init__.py,272,__init__,1,1,2.6750000000000002e-06,4.3078e-05
+/home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/zipfile/_path/glob.py,1,<module>,1,1,1.556e-06,1.556e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/_distutils_hack/__init__.py,101,find_spec,89,89,0.000133694,0.00029867800000000003
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/_distutils_hack/__init__.py,108,<lambda>,54,54,8.335e-06,8.335e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/_virtualenv.py,51,find_spec,89,89,4.3734000000000005e-05,4.3734000000000005e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/__init__.py,1,<module>,1,1,1.2e-05,0.011830647000000001
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py,1,<module>,1,1,5.8513e-05,0.011398234
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py,324,split,1,1,1.3846000000000001e-05,0.038041588
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py,341,findall,27631,27631,0.028088908000000003,1.9972217810000001
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py,387,escape,1,1,1.2032000000000001e-05,1.7746000000000003e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py,459,_compile,27633,27633,0.080924929,0.31545231300000004
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py,481,complain_unused_args,27633,27633,0.013549919,0.013549919
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py,652,<genexpr>,3,3,8.53e-07,8.53e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1,<module>,1,1,0.002402169,0.008859636
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,30,error,1,1,1.1970000000000001e-06,1.1970000000000001e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,61,_UnscopedFlagSet,1,1,3.4800000000000005e-07,3.4800000000000005e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,65,ParseError,1,1,4.73e-07,4.73e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,69,_FirstSetError,1,1,2.0500000000000002e-07,2.0500000000000002e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,73,RegexFlag,1,1,1.2964000000000002e-05,0.00025193000000000004
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,297,Namespace,1,1,5.280000000000001e-07,5.280000000000001e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,370,_compile_firstset,2,2,6.368000000000001e-06,0.000179889
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,380,_check_firstset,2,2,1.4449e-05,0.00013776900000000002
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,411,_flatten_code,5,5,1.1487e-05,3.8819e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,419,make_case_flags,19,19,1.6146e-05,0.000138965
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,429,make_character,2,2,2.813e-06,3.1401e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,445,make_property,4,4,3.3990000000000004e-06,2.6989000000000002e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,452,_parse_pattern,3,5,2.7346000000000002e-05,0.001118435
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,462,parse_sequence,8,13,0.000141824,0.001087789
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,558,apply_quantifier,8,8,2.6853000000000002e-05,4.2915000000000005e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,606,parse_quantifier,8,8,4.401e-06,6.577000000000001e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,850,parse_paren,2,2,9.542000000000001e-06,0.000403659
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,995,parse_lookaround,1,1,4.981e-06,4.9539e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1133,parse_flag_set,1,1,2.2420000000000003e-06,2.436e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1149,parse_flags,1,1,5.3790000000000005e-06,1.4508e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1166,parse_subpattern,1,1,8.864e-06,0.000246124
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1185,parse_flags_subpattern,1,1,1.075e-05,0.000343677
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1256,parse_escape,10,10,3.2751000000000005e-05,0.00026839400000000003
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1453,parse_property,4,4,1.7603e-05,0.000149197
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1489,parse_property_name,4,4,8.116e-06,1.2917e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1511,parse_set,2,2,1.7725e-05,0.00026697900000000003
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1577,parse_set_imp_union,2,2,1.9097e-05,0.000185484
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1600,parse_set_member,7,7,1.2964000000000002e-05,0.00014598
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1641,parse_set_item,7,7,1.7943e-05,0.00012994000000000002
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1699,numeric_to_rational,23,23,5.1186e-05,6.2193e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1720,standardise_name,23,23,5.2474000000000006e-05,0.00017994000000000002
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1725,<genexpr>,116,116,1.5720000000000002e-05,1.5720000000000002e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1731,lookup_property,23,23,8.0302e-05,0.000310101
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1935,make_sequence,25,25,1.482e-05,2.7891e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1941,RegexBase,1,1,3.007e-06,3.007e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1942,__init__,130,130,3.2435000000000004e-05,3.2435000000000004e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1945,with_flags,13,13,1.4395e-05,8.205400000000001e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1965,fix_groups,30,30,3.756e-06,3.756e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1971,pack_characters,10,10,1.2340000000000002e-06,1.2340000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1980,can_be_affix,2,2,2.77e-07,2.77e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1989,has_simple_start,1,1,1.47e-07,1.47e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1992,compile,4,47,3.6386e-05,0.00014948900000000002
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1995,is_empty,8,8,1.1430000000000001e-06,1.1430000000000001e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,1998,__hash__,16,26,8.488e-06,1.5367e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2001,__eq__,5,5,3.6020000000000004e-06,3.6020000000000004e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2007,get_required_string,1,1,1.4710000000000002e-06,5.276e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2011,ZeroWidthBase,1,1,2.4680000000000003e-06,2.4680000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2012,__init__,24,24,1.6806e-05,2.2763000000000002e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2040,Any,1,1,1.6880000000000002e-06,1.6880000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2059,AnyAll,1,1,7.520000000000001e-07,7.520000000000001e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2070,AnyU,1,1,4.6000000000000004e-07,4.6000000000000004e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2074,Atomic,1,1,3.1890000000000003e-06,3.1890000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2130,Boundary,1,1,4.73e-07,4.73e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2134,Branch,1,1,1.3147000000000001e-05,1.3147000000000001e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2135,__init__,4,4,2.1910000000000003e-06,3.2740000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2139,fix_groups,1,2,3.277e-06,1.9596e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2143,optimise,1,2,2.0125e-05,0.000211007
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2178,_add_precheck,2,2,1.964e-06,1.964e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2193,pack_characters,1,2,7.1950000000000006e-06,0.00010321600000000001
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2210,get_firstset,1,1,5.617000000000001e-06,3.9250000000000005e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2217,_compile,1,2,1.0870000000000001e-05,0.000112676
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2237,_flatten_branches,1,2,8.479000000000001e-06,0.000170845
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2250,_split_common_prefix,2,2,1.6530000000000003e-05,4.7929e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2262,<genexpr>,12,12,3.3810000000000003e-06,4.4480000000000004e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2268,<genexpr>,6,6,5.993e-06,9.083000000000001e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2417,_reduce_to_set,2,2,1.5554e-05,4.3124e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2471,_flush_set_members,11,11,9.142e-06,1.4101000000000001e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2523,max_width,1,2,1.7780000000000002e-06,5.1289e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2524,<genexpr>,7,12,1.4125000000000001e-05,4.6011000000000004e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2526,CallGroup,1,1,1.4480000000000002e-06,1.4480000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2572,CallRef,1,1,5.78e-07,5.78e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2581,Character,1,1,3.6390000000000002e-06,3.6390000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2588,__init__,28,28,4.9764e-05,0.00015850600000000002
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2608,optimise,29,29,4.58e-06,4.58e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2611,get_firstset,4,4,3.141e-06,5.28e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2617,_compile,4,4,1.0018000000000001e-05,1.6459e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2644,max_width,4,4,1.7700000000000002e-06,2.374e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2655,Conditional,1,1,3.1880000000000002e-06,3.1880000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2744,DefaultBoundary,1,1,8.91e-07,8.91e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2748,DefaultEndOfWord,1,1,3.4500000000000003e-07,3.4500000000000003e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2752,DefaultStartOfWord,1,1,2.66e-07,2.66e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2756,EndOfLine,1,1,2.5200000000000003e-07,2.5200000000000003e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2760,EndOfLineU,1,1,2.74e-07,2.74e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2764,EndOfString,1,1,3.8400000000000005e-07,3.8400000000000005e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2768,EndOfStringLine,1,1,4.0300000000000005e-07,4.0300000000000005e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2772,EndOfStringLineU,1,1,4.61e-07,4.61e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2776,EndOfWord,1,1,3.1400000000000003e-07,3.1400000000000003e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2780,Failure,1,1,3.8800000000000003e-07,3.8800000000000003e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2786,Fuzzy,1,1,2.02e-06,2.02e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2919,Grapheme,1,1,3.7260000000000004e-06,3.7260000000000004e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2934,GraphemeBoundary,1,1,3.3e-07,3.3e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2938,GreedyRepeat,1,1,1.7980000000000002e-06,1.7980000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2942,__init__,16,16,8.116e-06,1.089e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2948,fix_groups,8,8,3.092e-06,3.951e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2951,optimise,8,8,1.2062e-05,2.7388000000000003e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2956,pack_characters,8,8,3.95e-06,4.925e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2973,get_firstset,8,8,6.917e-06,1.8456e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,2980,_compile,8,8,1.1265000000000001e-05,4.3916000000000004e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3006,__eq__,1,1,6.13e-07,6.13e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3011,max_width,8,8,2.8460000000000004e-06,4.2730000000000004e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3030,PossessiveRepeat,1,1,4.6200000000000003e-07,4.6200000000000003e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3060,Group,1,1,3.4030000000000003e-06,3.4030000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3142,Keep,1,1,6.26e-07,6.26e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3146,LazyRepeat,1,1,3.7400000000000004e-07,3.7400000000000004e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3150,LookAround,1,1,3.4190000000000002e-06,3.4190000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3153,__init__,2,2,2.5980000000000004e-06,3.227e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3159,fix_groups,1,1,6.790000000000001e-07,1.2650000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3162,optimise,1,1,1.5500000000000002e-06,4.644e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3169,pack_characters,1,1,5.32e-07,6.27e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3191,_compile,1,1,2.001e-06,2.674e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3215,max_width,1,1,1.2500000000000002e-07,1.2500000000000002e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3218,LookAroundConditional,1,1,1.936e-06,1.936e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3303,PrecompiledCode,1,1,3.51e-07,3.51e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3304,__init__,4,4,1.426e-06,1.426e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3307,_compile,4,4,1.7980000000000002e-06,1.7980000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3310,Property,1,1,4.935e-06,4.935e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3317,__init__,23,23,2.4026e-05,2.9177000000000002e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3333,optimise,17,17,2.3430000000000003e-06,2.3430000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3336,get_firstset,4,4,2.52e-06,4.575e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3342,_compile,14,14,8.538e-06,8.538e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3366,Prune,1,1,3.6200000000000004e-07,3.6200000000000004e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3372,Range,1,1,3.108e-06,3.108e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3449,RefGroup,1,1,2.5120000000000003e-06,2.5120000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3498,SearchAnchor,1,1,5.32e-07,5.32e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3502,Sequence,1,1,6.511e-06,6.511e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3503,__init__,29,29,1.3677000000000001e-05,1.9998e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3510,fix_groups,8,13,1.5214e-05,2.4234000000000002e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3514,optimise,8,13,3.4267e-05,0.000214603
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3526,pack_characters,7,10,3.5302e-05,0.000142056
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3577,get_firstset,6,6,1.2745e-05,3.2797000000000005e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3590,has_simple_start,1,1,5.450000000000001e-07,5.450000000000001e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3593,_compile,6,6,7.898000000000001e-06,0.000100915
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3608,_flush_characters,19,19,1.9449e-05,8.364700000000001e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3697,max_width,5,5,5.5320000000000006e-06,3.7085e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3698,<genexpr>,15,15,6.544e-06,2.597e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3700,get_required_string,1,1,4.4800000000000004e-07,4.4800000000000004e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3715,SetBase,1,1,1.737e-06,1.737e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3716,__init__,4,4,9.254e-06,1.1221000000000001e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3730,rebuild,1,1,6.184e-06,2.8376e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3734,get_firstset,1,1,5.4e-07,2.932e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3762,_handle_case_folding,5,5,2.099e-06,9.323e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3792,max_width,1,1,7.77e-07,4.6520000000000005e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3817,__del__,4,4,1.075e-06,1.075e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3820,SetDiff,1,1,2.3600000000000003e-06,2.3600000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3846,SetInter,1,1,3.5510000000000004e-06,3.5510000000000004e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3876,SetSymDiff,1,1,1.7830000000000001e-06,1.7830000000000001e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3909,SetUnion,1,1,1.941e-06,1.941e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3917,optimise,4,5,4.7892e-05,7.3127e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3949,_compile,3,4,3.4142e-05,5.368e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3987,Skip,1,1,6.16e-07,6.16e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3991,StartOfLine,1,1,4.900000000000001e-07,4.900000000000001e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3995,StartOfLineU,1,1,3.94e-07,3.94e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,3999,StartOfString,1,1,3.9300000000000004e-07,3.9300000000000004e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4003,StartOfWord,1,1,3.85e-07,3.85e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4007,String,1,1,2.6190000000000003e-06,2.6190000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4014,__init__,4,4,9.166e-06,2.2357000000000003e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4039,has_simple_start,1,1,1.52e-07,1.52e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4042,_compile,4,4,6.158e-06,6.859000000000001e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4056,max_width,3,3,1.354e-06,1.7580000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4059,get_required_string,1,1,3.25e-07,3.25e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4062,Literal,1,1,4.02e-07,4.02e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4069,StringSet,1,1,6.27e-07,6.27e-07
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4110,Source,1,1,3.108e-06,3.108e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4112,__init__,3,3,6.471e-06,6.859000000000001e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4148,get,88,88,2.5035e-05,2.5035e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4214,get_while,4,4,4.137e-06,4.137e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4291,match,51,51,2.8322e-05,4.4884000000000006e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4330,expect,2,2,1.0900000000000002e-06,3.0880000000000003e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4334,at_end,3,3,2.149e-06,2.68e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4356,Info,1,1,1.1240000000000002e-06,1.1240000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4359,__init__,3,3,8.883000000000001e-06,2.6233e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4421,_check_group_features,3,3,2.3370000000000002e-06,2.3370000000000002e-06
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4460,_get_required_string,3,3,8.26e-06,7.476600000000001e-05
+/home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py,4481,Scanner,1,1,7.930000000000001e-07,7.930000000000001e-07
+/tmp/tmp.LfG3CoL9ZS/v1_1/cs336_basics/__init__.py,1,<module>,1,1,5.074e-06,0.032849677
+/tmp/tmp.LfG3CoL9ZS/v1_1/cs336_basics/tokenizer.py,1,<module>,1,1,9.732000000000001e-06,0.012142372
+/tmp/tmp.LfG3CoL9ZS/v1_1/cs336_basics/tokenizer.py,4,train_bpe_tokenizer,1,1,1.540057229,29.372950086000003
+/tmp/tmp.LfG3CoL9ZS/v1_1/cs336_basics/tokenizer.py,11,<genexpr>,2,2,4.13e-06,2.1876000000000002e-05
+/tmp/tmp.LfG3CoL9ZS/v1_1/cs336_basics/tokenizer.py,33,<genexpr>,103955,103955,0.02062608,0.02062608
+/tmp/tmp.LfG3CoL9ZS/v1_1/cs336_basics/tokenizer.py,74,<lambda>,99657168,99657168,11.359925389,11.359925389
+<frozen _collections_abc>,104,_check_methods,2,2,2.725e-06,2.725e-06
+<frozen _collections_abc>,341,__subclasshook__,2,2,8.380000000000001e-07,8.380000000000001e-07
+<frozen _collections_abc>,804,get,6,6,5.653000000000001e-06,2.7036e-05
+<frozen _collections_abc>,966,clear,3,3,6.163e-06,1.2412e-05
+<frozen abc>,7,abstractmethod,25,25,6.0770000000000004e-06,6.0770000000000004e-06
+<frozen abc>,105,__new__,35,35,4.6036000000000004e-05,0.0008492840000000001
+<frozen abc>,110,register,26,26,8.106e-06,0.000149269
+<frozen abc>,117,__instancecheck__,1,1,1.944e-06,8.927000000000001e-06
+<frozen abc>,121,__subclasscheck__,27,28,9.158400000000001e-05,0.000132916
+<frozen codecs>,260,__init__,2,2,6.82e-07,6.82e-07
+<frozen codecs>,309,__init__,2,2,3.699e-06,4.381e-06
+<frozen codecs>,319,decode,2,2,1.2262e-05,0.022831244
+<frozen importlib._bootstrap>,48,_new_module,62,62,5.9973e-05,5.9973e-05
+<frozen importlib._bootstrap>,74,__new__,100,100,0.00011556000000000001,0.00016237100000000002
+<frozen importlib._bootstrap>,79,__init__,100,100,9.2309e-05,9.2309e-05
+<frozen importlib._bootstrap>,82,remove,100,100,0.000135369,0.000171342
+<frozen importlib._bootstrap>,124,setdefault,100,100,0.000212083,0.00046676300000000003
+<frozen importlib._bootstrap>,158,__init__,100,100,2.1506e-05,2.1506e-05
+<frozen importlib._bootstrap>,162,__enter__,100,100,0.000124759,0.0006245900000000001
+<frozen importlib._bootstrap>,173,__exit__,100,100,0.00017349000000000002,0.000201518
+<frozen importlib._bootstrap>,232,__init__,89,89,8.662800000000001e-05,0.000113926
+<frozen importlib._bootstrap>,304,acquire,100,100,0.00043689300000000005,0.0015252190000000002
+<frozen importlib._bootstrap>,372,release,100,100,0.00029095300000000004,0.00042698700000000004
+<frozen importlib._bootstrap>,412,__init__,89,89,2.3682e-05,2.3682e-05
+<frozen importlib._bootstrap>,416,__enter__,89,89,0.000151172,0.002020886
+<frozen importlib._bootstrap>,420,__exit__,89,89,5.8596000000000006e-05,0.00044821600000000003
+<frozen importlib._bootstrap>,426,_get_module_lock,100,100,0.000407315,0.0005663840000000001
+<frozen importlib._bootstrap>,445,cb,89,89,0.000103511,0.000166658
+<frozen importlib._bootstrap>,463,_lock_unlock_module,11,11,2.3834000000000003e-05,0.00028309
+<frozen importlib._bootstrap>,480,_call_with_frames_removed,12,183,0.000272576,0.054925713
+<frozen importlib._bootstrap>,491,_verbose_message,1081,1081,0.000194078,0.000194078
+<frozen importlib._bootstrap>,501,_requires_builtin_wrapper,18,18,2.6093000000000002e-05,2.8748000000000003e-05
+<frozen importlib._bootstrap>,599,__init__,89,89,3.9525000000000005e-05,3.9525000000000005e-05
+<frozen importlib._bootstrap>,632,cached,123,123,5.9439000000000005e-05,0.000830147
+<frozen importlib._bootstrap>,645,parent,101,101,5.559e-05,8.057100000000001e-05
+<frozen importlib._bootstrap>,653,has_location,81,81,1.3636000000000001e-05,1.3636000000000001e-05
+<frozen importlib._bootstrap>,662,spec_from_loader,19,19,5.4235000000000005e-05,9.824800000000001e-05
+<frozen importlib._bootstrap>,733,_init_module_attrs,81,81,0.00030099600000000004,0.001362291
+<frozen importlib._bootstrap>,806,module_from_spec,81,81,0.000154379,0.003122502
+<frozen importlib._bootstrap>,911,_load_unlocked,6,81,0.00027975300000000004,0.056549537000000004
+<frozen importlib._bootstrap>,982,find_spec,89,89,6.5011e-05,0.00023250200000000002
+<frozen importlib._bootstrap>,989,create_module,18,18,3.0632e-05,0.00039828700000000004
+<frozen importlib._bootstrap>,997,exec_module,18,18,1.4387000000000001e-05,0.000744189
+<frozen importlib._bootstrap>,1014,is_package,18,18,2.655e-06,2.655e-06
+<frozen importlib._bootstrap>,1103,_resolve_filename,1,1,4.289e-06,5.334e-06
+<frozen importlib._bootstrap>,1128,find_spec,71,71,5.4154000000000004e-05,0.00020847400000000002
+<frozen importlib._bootstrap>,1158,create_module,1,1,1.958e-06,5.4010000000000005e-06
+<frozen importlib._bootstrap>,1171,exec_module,1,1,1.5550000000000001e-06,0.0010763230000000001
+<frozen importlib._bootstrap>,1222,__enter__,408,408,0.00011521800000000001,0.000183704
+<frozen importlib._bootstrap>,1226,__exit__,408,408,0.000118801,0.00018083700000000002
+<frozen importlib._bootstrap>,1240,_find_spec,89,89,0.00071194,0.007023705000000001
+<frozen importlib._bootstrap>,1304,_find_and_load_unlocked,5,89,0.000303133,0.057208031000000006
+<frozen importlib._bootstrap>,1349,_find_and_load,5,89,0.00046251500000000004,0.05742296400000001
+<frozen importlib._bootstrap>,1390,_handle_fromlist,27647,27659,0.017579076000000003,0.053070097000000004
+<frozen importlib._bootstrap_external>,71,_relax_case,195,195,2.5094e-05,2.5094e-05
+<frozen importlib._bootstrap_external>,84,_unpack_uint32,177,177,0.00012086900000000001,0.00032869400000000003
+<frozen importlib._bootstrap_external>,126,_path_join,1040,1040,0.000845419,0.001407484
+<frozen importlib._bootstrap_external>,132,_path_split,122,122,0.000153804,0.00038515200000000004
+<frozen importlib._bootstrap_external>,134,<genexpr>,244,244,7.645300000000001e-05,0.00012096600000000001
+<frozen importlib._bootstrap_external>,140,_path_stat,358,358,0.000130674,0.0011495650000000002
+<frozen importlib._bootstrap_external>,150,_path_is_mode_type,94,94,7.625500000000001e-05,0.000410004
+<frozen importlib._bootstrap_external>,159,_path_isfile,86,86,5.6559000000000005e-05,0.00044296
+<frozen importlib._bootstrap_external>,164,_path_isdir,8,8,6.026e-06,2.9629e-05
+<frozen importlib._bootstrap_external>,180,_path_isabs,70,70,3.0383e-05,6.121e-05
+<frozen importlib._bootstrap_external>,185,_path_abspath,70,70,3.1135e-05,9.234500000000001e-05
+<frozen importlib._bootstrap_external>,486,cache_from_source,122,122,0.000365488,0.0010990420000000002
+<frozen importlib._bootstrap_external>,615,_get_cached,62,62,8.936600000000001e-05,0.000770708
+<frozen importlib._bootstrap_external>,647,_check_name_wrapper,61,61,6.7631e-05,7.784e-05
+<frozen importlib._bootstrap_external>,670,_classify_pyc,59,59,9.071800000000001e-05,0.00018598100000000002
+<frozen importlib._bootstrap_external>,703,_validate_timestamp_pyc,59,59,8.1271e-05,0.000330754
+<frozen importlib._bootstrap_external>,755,_compile_bytecode,59,59,0.002439363,0.009092286
+<frozen importlib._bootstrap_external>,806,spec_from_file_location,62,62,0.000167447,0.000292344
+<frozen importlib._bootstrap_external>,990,create_module,61,61,9.254e-06,9.254e-06
+<frozen importlib._bootstrap_external>,993,exec_module,5,61,0.00016313500000000002,0.056327434
+<frozen importlib._bootstrap_external>,1058,source_to_code,2,2,3.5490000000000002e-06,0.001209495
+<frozen importlib._bootstrap_external>,1066,get_code,61,61,0.000459029,0.013911018
+<frozen importlib._bootstrap_external>,1157,__init__,61,61,1.3161000000000002e-05,1.3161000000000002e-05
+<frozen importlib._bootstrap_external>,1182,get_filename,61,61,1.0209e-05,1.0209e-05
+<frozen importlib._bootstrap_external>,1187,get_data,63,63,0.000172961,0.001896731
+<frozen importlib._bootstrap_external>,1206,path_stats,61,61,4.8655e-05,0.00019431100000000002
+<frozen importlib._bootstrap_external>,1280,__init__,1,1,9.29e-07,9.29e-07
+<frozen importlib._bootstrap_external>,1291,create_module,1,1,5.194000000000001e-06,0.00111805
+<frozen importlib._bootstrap_external>,1299,exec_module,1,1,2.161e-06,5.831000000000001e-06
+<frozen importlib._bootstrap_external>,1460,_path_hooks,8,8,3.4144000000000004e-05,0.000236387
+<frozen importlib._bootstrap_external>,1473,_path_importer_cache,229,229,0.00010838200000000001,0.00042209800000000004
+<frozen importlib._bootstrap_external>,1495,_get_spec,70,70,0.00028252400000000003,0.005100571
+<frozen importlib._bootstrap_external>,1524,find_spec,70,70,6.3265e-05,0.005163836000000001
+<frozen importlib._bootstrap_external>,1548,find_distributions,1,1,3.464e-06,0.000137861
+<frozen importlib._bootstrap_external>,1571,__init__,8,8,2.8754000000000003e-05,7.5073e-05
+<frozen importlib._bootstrap_external>,1577,<genexpr>,64,64,1.2012000000000001e-05,1.2012000000000001e-05
+<frozen importlib._bootstrap_external>,1592,_get_spec,62,62,0.000103448,0.00040988200000000003
+<frozen importlib._bootstrap_external>,1597,find_spec,195,195,0.0012160480000000002,0.004357164
+<frozen importlib._bootstrap_external>,1648,_fill_cache,8,8,3.07e-05,0.00030502400000000004
+<frozen importlib._bootstrap_external>,1689,path_hook_for_FileFinder,8,8,1.9812000000000003e-05,0.00012451400000000002
+<frozen ntpath>,1,<module>,1,1,3.2228000000000004e-05,0.0010679370000000001
+<frozen os>,44,_get_exports_list,1,1,1.8291e-05,6.2772e-05
+<frozen os>,709,__getitem__,14,14,1.699e-05,3.6883e-05
+<frozen os>,791,encode,14,14,9.318000000000001e-06,1.5245e-05
+<frozen os>,795,decode,3,3,3.529e-06,4.648e-06
+<frozen os>,1116,__subclasshook__,2,2,3.2340000000000003e-06,5.959e-06
+<frozen posixpath>,41,_get_sep,12,12,8.375e-06,1.045e-05
+<frozen posixpath>,71,join,5,5,2.3722e-05,3.6893e-05
+<frozen posixpath>,138,splitroot,6,6,2.5682000000000002e-05,2.7567000000000002e-05
+<frozen posixpath>,169,basename,7,7,1.0909e-05,2.0613e-05
+<frozen zipimport>,64,__init__,8,8,3.4543000000000005e-05,7.7729e-05
+<string>,1,<module>,1,1,2.9500000000000003e-07,2.9500000000000003e-07
+train_bpe_experiment.py,1,<module>,1,1,0.000666556,29.444119263
+train_bpe_experiment.py,12,main,1,1,0.006685040000000001,29.386029743
+~,0,<built-in method __new__ of type object at 0x14484b0>,325,378,0.000880192,0.001976022
+~,0,<built-in method _abc._abc_init>,35,35,0.00014985900000000002,0.00014985900000000002
+~,0,<built-in method _abc._abc_instancecheck>,1,1,1.384e-06,6.983000000000001e-06
+~,0,<built-in method _abc._abc_register>,26,26,1.3846000000000001e-05,0.000141163
+~,0,<built-in method _abc._abc_subclasscheck>,27,28,3.4535e-05,4.1916e-05
+~,0,<built-in method _codecs.utf_8_decode>,2,2,0.022818982,0.022818982
+~,0,<built-in method _csv.register_dialect>,3,3,1.3635e-05,1.3635e-05
+~,0,<built-in method _imp._fix_co_filename>,59,59,1.9057e-05,1.9057e-05
+~,0,<built-in method _imp.acquire_lock>,597,597,0.00011549900000000001,0.00011549900000000001
+~,0,<built-in method _imp.create_builtin>,18,18,0.00035421000000000004,0.00035421000000000004
+~,0,<built-in method _imp.create_dynamic>,1,1,0.0011082820000000001,0.0011082820000000001
+~,0,<built-in method _imp.exec_builtin>,18,18,0.0006207200000000001,0.000632148
+~,0,<built-in method _imp.exec_dynamic>,1,1,5.000000000000001e-07,5.000000000000001e-07
+~,0,<built-in method _imp.find_frozen>,71,71,4.6654000000000004e-05,4.6654000000000004e-05
+~,0,<built-in method _imp.get_frozen_object>,1,1,7.43e-07,7.43e-07
+~,0,<built-in method _imp.is_builtin>,89,89,7.207100000000001e-05,7.207100000000001e-05
+~,0,<built-in method _imp.release_lock>,597,597,9.752e-05,9.752e-05
+~,0,<built-in method _io.open>,5,5,0.00028244500000000004,0.00044724
+~,0,<built-in method _io.open_code>,63,63,0.000841947,0.000841947
+~,0,<built-in method _io.text_encoding>,2,2,5.53e-07,5.53e-07
+~,0,<built-in method _pickle.dump>,2,2,0.00411673,0.00411673
+~,0,<built-in method _sre.ascii_iscased>,4,4,1.2990000000000002e-06,1.2990000000000002e-06
+~,0,<built-in method _sre.ascii_tolower>,4,4,1.178e-06,1.178e-06
+~,0,<built-in method _sre.compile>,22,22,2.1202e-05,2.1202e-05
+~,0,<built-in method _sre.unicode_iscased>,5,5,1.441e-06,1.441e-06
+~,0,<built-in method _stat.S_ISDIR>,1,1,3.6400000000000003e-07,3.6400000000000003e-07
+~,0,<built-in method _struct.calcsize>,5,5,5.898e-06,5.898e-06
+~,0,<built-in method _thread._set_sentinel>,1,1,5.660000000000001e-07,5.660000000000001e-07
+~,0,<built-in method _thread.allocate_lock>,92,92,2.8248e-05,2.8248e-05
+~,0,<built-in method _thread.get_ident>,201,201,4.4553000000000005e-05,4.4553000000000005e-05
+~,0,<built-in method _thread.get_native_id>,1,1,1.3180000000000001e-06,1.3180000000000001e-06
+~,0,<built-in method _weakref._remove_dead_weakref>,100,100,3.5973e-05,3.5973e-05
+~,0,<built-in method builtins.__build_class__>,294,300,0.0036958650000000004,0.01012128
+~,0,<built-in method builtins.__import__>,4,10,2.9076e-05,0.044394682000000005
+~,0,<built-in method builtins.all>,3,3,3.3420000000000004e-06,1.2801000000000002e-05
+~,0,<built-in method builtins.any>,10,10,5.261e-06,7.620000000000001e-06
+~,0,<built-in method builtins.callable>,23,23,4.604e-06,4.604e-06
+~,0,<built-in method builtins.chr>,192,192,1.8049e-05,1.8049e-05
+~,0,<built-in method builtins.compile>,4,4,0.001246486,0.001246486
+~,0,<built-in method builtins.delattr>,63,63,2.9218e-05,7.6006e-05
+~,0,<built-in method builtins.dir>,2,2,5.8724e-05,5.8724e-05
+~,0,<built-in method builtins.eval>,6,6,0.00036195300000000004,0.000364354
+~,0,<built-in method builtins.exec>,1,63,0.000344574,29.444124289
+~,0,<built-in method builtins.getattr>,1273,1273,0.00033768000000000003,0.00033768000000000003
+~,0,<built-in method builtins.hasattr>,28308,28308,0.0049086500000000005,0.004922607000000001
+~,0,<built-in method builtins.hash>,41,51,1.2428e-05,1.5536e-05
+~,0,<built-in method builtins.isinstance>,308138,308138,0.034761983,0.03477091
+~,0,<built-in method builtins.issubclass>,133,133,3.0186000000000002e-05,3.0186000000000002e-05
+~,0,<built-in method builtins.iter>,3,3,6.85e-07,6.85e-07
+~,0,<built-in method builtins.len>,666749,666850,0.06830074800000001,0.068328738
+~,0,<built-in method builtins.locals>,54,54,5.3618e-05,5.3618e-05
+~,0,<built-in method builtins.max>,15276,15277,14.248371304,25.608461955000003
+~,0,<built-in method builtins.min>,224,224,7.254700000000001e-05,7.6995e-05
+~,0,<built-in method builtins.next>,3,3,1.0658e-05,0.0021792110000000003
+~,0,<built-in method builtins.ord>,146,146,2.4670000000000003e-05,2.4670000000000003e-05
+~,0,<built-in method builtins.print>,12,12,0.000135126,0.000135126
+~,0,<built-in method builtins.setattr>,482,482,0.000204138,0.00035830300000000003
+~,0,<built-in method builtins.sorted>,23,23,6.0177e-05,0.00019519400000000002
+~,0,<built-in method builtins.sum>,5,5,5.583000000000001e-06,3.1553e-05
+~,0,<built-in method builtins.vars>,11,11,5.346e-06,5.346e-06
+~,0,<built-in method from_bytes>,199,199,8.2348e-05,0.00019079600000000002
+~,0,<built-in method from_iterable>,2,2,6.650000000000001e-07,6.650000000000001e-07
+~,0,<built-in method fromkeys>,30,30,2.7342e-05,3.0294e-05
+~,0,<built-in method maketrans>,2,2,9.940000000000001e-07,9.940000000000001e-07
+~,0,<built-in method marshal.loads>,59,59,0.006604279,0.006604279
+~,0,<built-in method math.exp>,1,1,1.3663000000000001e-05,1.3663000000000001e-05
+~,0,<built-in method math.log>,2,2,1.0280000000000002e-06,1.0280000000000002e-06
+~,0,<built-in method math.sqrt>,1,1,2.1900000000000002e-07,2.1900000000000002e-07
+~,0,<built-in method posix.fspath>,388,388,6.297900000000001e-05,6.297900000000001e-05
+~,0,<built-in method posix.get_terminal_size>,4,4,1.7505000000000003e-05,1.7505000000000003e-05
+~,0,<built-in method posix.getcwd>,35,35,7.7329e-05,7.7329e-05
+~,0,<built-in method posix.listdir>,14,14,0.00047810400000000003,0.00047810400000000003
+~,0,<built-in method posix.mkdir>,1,1,1.5299e-05,4.9556000000000005e-05
+~,0,<built-in method posix.register_at_fork>,2,2,6.863e-06,6.863e-06
+~,0,<built-in method posix.stat>,366,366,0.0010650100000000001,0.0010671510000000001
+~,0,<built-in method regex._regex.compile>,3,3,4.9951e-05,4.9951e-05
+~,0,<built-in method regex._regex.get_code_size>,1,1,9.000000000000001e-07,9.000000000000001e-07
+~,0,<built-in method regex._regex.get_properties>,1,1,4.6200000000000003e-07,4.6200000000000003e-07
+~,0,<built-in method resource.getrusage>,1,1,2.2275000000000003e-05,2.2275000000000003e-05
+~,0,<built-in method sys._getframemodulename>,6,6,1.935e-06,1.935e-06
+~,0,<built-in method sys.intern>,104,104,4.9574000000000003e-05,4.9574000000000003e-05
+~,0,<built-in method time.perf_counter>,2,2,1.7840000000000002e-06,1.7840000000000002e-06
+~,0,<function FreezableDefaultDict.__missing__ at 0x79b6d4a1f740>,90,90,2.0613e-05,2.0613e-05
+~,0,<function Random.seed at 0x79b6d4b40e00>,1,1,2.3527e-05,2.3527e-05
+~,0,<method '__contains__' of 'frozenset' objects>,28,28,5.862e-06,5.862e-06
+~,0,<method '__enter__' of '_thread.lock' objects>,1,1,2.89e-07,2.89e-07
+~,0,<method '__exit__' of '_io._IOBase' objects>,65,65,0.00023856700000000002,0.00023856700000000002
+~,0,<method '__exit__' of '_thread.RLock' objects>,201,201,6.4336e-05,6.4336e-05
+~,0,<method '__exit__' of '_thread.lock' objects>,2,2,9.64e-07,9.64e-07
+~,0,<method '__init_subclass__' of 'object' objects>,6,6,1.5032000000000001e-05,3.9184e-05
+~,0,<method 'acquire' of '_thread.lock' objects>,2,2,1.7300000000000002e-06,1.7300000000000002e-06
+~,0,<method 'add' of 'set' objects>,85,85,2.2199000000000002e-05,3.0980000000000005e-05
+~,0,<method 'append' of 'list' objects>,313148,313148,0.048874569,0.048874569
+~,0,<method 'bit_length' of 'int' objects>,36,36,7.467000000000001e-06,7.467000000000001e-06
+~,0,<method 'clear' of 'set' objects>,1,1,4.51e-07,4.51e-07
+~,0,<method 'close' of 'select.epoll' objects>,1,1,3.5050000000000003e-06,3.5050000000000003e-06
+~,0,<method 'decode' of 'bytes' objects>,3,3,1.119e-06,1.119e-06
+~,0,<method 'difference_update' of 'set' objects>,1,1,6.170000000000001e-07,6.170000000000001e-07
+~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,1,2.3767e-05,2.3767e-05
+~,0,<method 'discard' of 'set' objects>,3,3,9.28e-07,9.28e-07
+~,0,<method 'encode' of 'str' objects>,13134,13134,0.002204284,0.002204284
+~,0,<method 'end' of 're.Match' objects>,1,1,3.23e-07,3.23e-07
+~,0,<method 'endswith' of 'str' objects>,562,562,0.00012914300000000002,0.00012914300000000002
+~,0,<method 'extend' of 'collections.deque' objects>,2,2,5.329e-06,5.329e-06
+~,0,<method 'extend' of 'list' objects>,154,154,7.239e-05,8.440200000000001e-05
+~,0,<method 'fileno' of '_io.TextIOWrapper' objects>,4,4,2.7200000000000002e-06,2.7200000000000002e-06
+~,0,<method 'find' of 'bytearray' objects>,130,130,4.0054e-05,4.0054e-05
+~,0,<method 'find' of 'str' objects>,32,32,8.77e-06,8.77e-06
+~,0,<method 'findall' of '_regex.Pattern' objects>,27631,27631,1.6545066080000002,1.6545066080000002
+~,0,<method 'findall' of 're.Pattern' objects>,1,1,5.028e-06,5.028e-06
+~,0,<method 'format' of 'str' objects>,58,58,6.794800000000001e-05,6.794800000000001e-05
+~,0,<method 'get' of 'dict' objects>,33671,33671,0.006765917000000001,0.006765917000000001
+~,0,<method 'get' of 'mappingproxy' objects>,557,557,9.917500000000001e-05,9.917500000000001e-05
+~,0,<method 'groups' of 're.Match' objects>,1,1,4.59e-07,4.59e-07
+~,0,<method 'insert' of 'list' objects>,2,2,1.01e-06,1.01e-06
+~,0,<method 'isascii' of 'str' objects>,114,114,1.6471000000000002e-05,1.6471000000000002e-05
+~,0,<method 'isdigit' of 'str' objects>,114,114,1.7817000000000002e-05,1.7817000000000002e-05
+~,0,<method 'isidentifier' of 'str' objects>,40,40,1.1580000000000001e-05,1.1580000000000001e-05
+~,0,<method 'isspace' of 'str' objects>,11,11,2.4060000000000003e-06,2.4060000000000003e-06
+~,0,<method 'issuperset' of 'frozenset' objects>,47,47,1.3046e-05,1.3046e-05
+~,0,<method 'isupper' of 'str' objects>,1522,1522,0.000189569,0.000189569
+~,0,<method 'items' of 'dict' objects>,69005,69005,0.014167905000000001,0.014167905000000001
+~,0,<method 'items' of 'mappingproxy' objects>,5,5,1.8290000000000002e-06,1.8290000000000002e-06
+~,0,<method 'join' of 'str' objects>,1272,1273,0.000364937,0.000410376
+~,0,<method 'lower' of 'str' objects>,625,625,0.000116155,0.000116155
+~,0,<method 'lstrip' of 'str' objects>,22,22,6.381e-06,6.381e-06
+~,0,<method 'match' of '_regex.Pattern' objects>,1,1,7.966000000000001e-06,7.966000000000001e-06
+~,0,<method 'match' of 're.Pattern' objects>,131,131,4.7735e-05,4.7735e-05
+~,0,<method 'mro' of 'type' objects>,5,5,1.15e-06,1.15e-06
+~,0,<method 'partition' of 'str' objects>,125,125,3.444e-05,3.444e-05
+~,0,<method 'pop' of 'dict' objects>,115,115,4.9144e-05,4.9144e-05
+~,0,<method 'pop' of 'list' objects>,143,143,4.0595e-05,4.0595e-05
+~,0,<method 'pop' of 'set' objects>,6,6,2.0390000000000003e-06,2.0390000000000003e-06
+~,0,<method 'popitem' of 'dict' objects>,3,3,1.796e-06,1.796e-06
+~,0,<method 'popleft' of 'collections.deque' objects>,71,71,1.1316000000000001e-05,1.1316000000000001e-05
+~,0,<method 'read' of '_io.BufferedReader' objects>,61,61,0.0006790870000000001,0.0006790870000000001
+~,0,<method 'read' of '_io.StringIO' objects>,2,2,2.3030000000000002e-06,2.3030000000000002e-06
+~,0,<method 'read' of '_io.TextIOWrapper' objects>,2,2,0.015101006,0.03793225
+~,0,<method 'readlines' of '_io._IOBase' objects>,2,2,2.3731e-05,2.3731e-05
+~,0,<method 'remove' of 'list' objects>,100,100,2.8028000000000003e-05,2.8028000000000003e-05
+~,0,<method 'replace' of 'str' objects>,99,99,2.4619000000000003e-05,2.4619000000000003e-05
+~,0,<method 'reverse' of 'list' objects>,3,3,6.970000000000001e-07,6.970000000000001e-07
+~,0,<method 'rfind' of 'str' objects>,129,129,4.7651e-05,4.7651e-05
+~,0,<method 'rpartition' of 'str' objects>,614,614,0.00016376700000000002,0.00016376700000000002
+~,0,<method 'rsplit' of 'str' objects>,6,6,2.4720000000000002e-06,2.4720000000000002e-06
+~,0,<method 'rstrip' of 'str' objects>,2222,2222,0.000321797,0.000321797
+~,0,<method 'seek' of '_io.StringIO' objects>,4,4,1.5150000000000001e-06,1.5150000000000001e-06
+~,0,<method 'setdefault' of 'dict' objects>,120,120,3.2748e-05,3.2748e-05
+~,0,<method 'setter' of 'property' objects>,4,4,2.723e-06,2.723e-06
+~,0,<method 'sort' of 'list' objects>,4,4,1.8421000000000002e-05,2.824e-05
+~,0,<method 'split' of '_regex.Pattern' objects>,1,1,0.037566511000000004,0.037566511000000004
+~,0,<method 'split' of 'str' objects>,183,183,7.9632e-05,7.9632e-05
+~,0,<method 'startswith' of 'str' objects>,1748,1748,0.000371675,0.000371675
+~,0,<method 'strip' of 'str' objects>,1,1,3.8e-07,3.8e-07
+~,0,<method 'sub' of 're.Pattern' objects>,93,93,9.2126e-05,9.2126e-05
+~,0,<method 'toordinal' of 'datetime.date' objects>,1,1,6.09e-07,6.09e-07
+~,0,<method 'translate' of 'bytearray' objects>,9,9,4.355000000000001e-06,4.355000000000001e-06
+~,0,<method 'translate' of 'str' objects>,2,2,2.024e-06,2.024e-06
+~,0,<method 'truncate' of '_io.StringIO' objects>,2,2,8.77e-07,8.77e-07
+~,0,<method 'update' of 'dict' objects>,57,57,4.8307000000000004e-05,4.8307000000000004e-05
+~,0,<method 'upper' of 'str' objects>,23,23,5.944e-06,5.944e-06
+~,0,<method 'values' of 'dict' objects>,1,1,5.900000000000001e-07,5.900000000000001e-07
+~,0,<method 'write' of '_io.StringIO' objects>,1,1,1.494e-06,1.494e-06

@@ -1,0 +1,82 @@
+Welcome to the profile statistics browser.
+data/experiments/bpe_v1/valid.prof% data/experiments/bpe_v1/valid.prof% Sat Dec  5 18:25:39 2026    data/experiments/bpe_v1/valid.prof
+
+         108897536 function calls (108896495 primitive calls) in 14.840 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1132 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     63/1    0.000    0.000   14.840   14.840 {built-in method builtins.exec}
+        1    0.000    0.000   14.840   14.840 train_bpe_experiment.py:1(<module>)
+        1    0.004    0.004   14.813   14.813 train_bpe_experiment.py:12(main)
+        1    1.254    1.254   14.806   14.806 /home/ziang/src/work/CS336/assignment1-basics/cs336_basics/tokenizer.py:4(train_bpe_tokenizer)
+15277/15276    6.723    0.000   12.056    0.001 {built-in method builtins.max}
+ 99657168    5.332    0.000    5.332    0.000 /home/ziang/src/work/CS336/assignment1-basics/cs336_basics/tokenizer.py:74(<lambda>)
+    27631    0.013    0.000    0.970    0.000 /home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py:341(findall)
+    27631    0.805    0.000    0.805    0.000 {method 'findall' of '_regex.Pattern' objects}
+  7177631    0.412    0.000    0.412    0.000 {method 'keys' of 'dict' objects}
+    27633    0.038    0.000    0.152    0.000 /home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py:459(_compile)
+    55479    0.033    0.000    0.092    0.000 /home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py:1561(__and__)
+   166526    0.027    0.000    0.043    0.000 /home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py:1543(_get_value)
+666858/666757    0.034    0.000    0.034    0.000 {built-in method builtins.len}
+     89/5    0.000    0.000    0.027    0.005 <frozen importlib._bootstrap>:1349(_find_and_load)
+     89/5    0.000    0.000    0.027    0.005 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+     81/6    0.000    0.000    0.026    0.004 <frozen importlib._bootstrap>:911(_load_unlocked)
+     61/5    0.000    0.000    0.026    0.005 <frozen importlib._bootstrap_external>:993(exec_module)
+   181/11    0.000    0.000    0.026    0.002 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+27659/27647    0.008    0.000    0.025    0.000 <frozen importlib._bootstrap>:1390(_handle_fromlist)
+   313160    0.024    0.000    0.024    0.000 {method 'append' of 'list' objects}
+        2    0.009    0.005    0.022    0.011 {method 'read' of '_io.TextIOWrapper' objects}
+     10/4    0.000    0.000    0.022    0.005 {built-in method builtins.__import__}
+        1    0.000    0.000    0.019    0.019 /home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py:324(split)
+        1    0.019    0.019    0.019    0.019 {method 'split' of '_regex.Pattern' objects}
+   308116    0.017    0.000    0.017    0.000 {built-in method builtins.isinstance}
+    55510    0.010    0.000    0.017    0.000 /home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py:720(__call__)
+        1    0.000    0.000    0.016    0.016 /home/ziang/src/work/CS336/assignment1-basics/cs336_basics/__init__.py:1(<module>)
+        1    0.000    0.000    0.013    0.013 /home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/importlib/metadata/__init__.py:1(<module>)
+        2    0.000    0.000    0.012    0.006 <frozen codecs>:319(decode)
+        2    0.012    0.006    0.012    0.006 {built-in method _codecs.utf_8_decode}
+
+
+data/experiments/bpe_v1/valid.prof% data/experiments/bpe_v1/valid.prof% Sat Dec  5 18:25:39 2026    data/experiments/bpe_v1/valid.prof
+
+         108897536 function calls (108896495 primitive calls) in 14.840 seconds
+
+   Ordered by: internal time
+   List reduced from 1132 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+15277/15276    6.723    0.000   12.056    0.001 {built-in method builtins.max}
+ 99657168    5.332    0.000    5.332    0.000 /home/ziang/src/work/CS336/assignment1-basics/cs336_basics/tokenizer.py:74(<lambda>)
+        1    1.254    1.254   14.806   14.806 /home/ziang/src/work/CS336/assignment1-basics/cs336_basics/tokenizer.py:4(train_bpe_tokenizer)
+    27631    0.805    0.000    0.805    0.000 {method 'findall' of '_regex.Pattern' objects}
+  7177631    0.412    0.000    0.412    0.000 {method 'keys' of 'dict' objects}
+    27633    0.038    0.000    0.152    0.000 /home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py:459(_compile)
+666858/666757    0.034    0.000    0.034    0.000 {built-in method builtins.len}
+    55479    0.033    0.000    0.092    0.000 /home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py:1561(__and__)
+   166526    0.027    0.000    0.043    0.000 /home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py:1543(_get_value)
+   313160    0.024    0.000    0.024    0.000 {method 'append' of 'list' objects}
+        1    0.019    0.019    0.019    0.019 {method 'split' of '_regex.Pattern' objects}
+   308116    0.017    0.000    0.017    0.000 {built-in method builtins.isinstance}
+    27631    0.013    0.000    0.970    0.000 /home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py:341(findall)
+        2    0.012    0.006    0.012    0.006 {built-in method _codecs.utf_8_decode}
+    55510    0.010    0.000    0.017    0.000 /home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py:720(__call__)
+   103955    0.010    0.000    0.010    0.000 /home/ziang/src/work/CS336/assignment1-basics/cs336_basics/tokenizer.py:33(<genexpr>)
+        2    0.009    0.005    0.022    0.011 {method 'read' of '_io.TextIOWrapper' objects}
+27659/27647    0.008    0.000    0.025    0.000 <frozen importlib._bootstrap>:1390(_handle_fromlist)
+    55510    0.006    0.000    0.007    0.000 /home/ziang/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/enum.py:1128(__new__)
+    27633    0.006    0.000    0.006    0.000 /home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_main.py:481(complain_unused_args)
+    69005    0.006    0.000    0.006    0.000 {method 'items' of 'dict' objects}
+        1    0.004    0.004   14.813   14.813 train_bpe_experiment.py:12(main)
+       61    0.003    0.000    0.003    0.000 {built-in method marshal.loads}
+    33674    0.003    0.000    0.003    0.000 {method 'get' of 'dict' objects}
+    28308    0.002    0.000    0.002    0.000 {built-in method builtins.hasattr}
+        2    0.002    0.001    0.002    0.001 {built-in method _pickle.dump}
+  300/294    0.002    0.000    0.005    0.000 {built-in method builtins.__build_class__}
+       61    0.001    0.000    0.005    0.000 <frozen importlib._bootstrap_external>:755(_compile_bytecode)
+        1    0.001    0.001    0.004    0.004 /home/ziang/src/work/CS336/assignment1-basics/.venv/lib/python3.12/site-packages/regex/_regex_core.py:1(<module>)
+    13140    0.001    0.000    0.001    0.000 {method 'encode' of 'str' objects}
+
+
+data/experiments/bpe_v1/valid.prof% Goodbye.

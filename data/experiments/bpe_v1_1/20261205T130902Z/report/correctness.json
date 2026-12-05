@@ -1,0 +1,55 @@
+{
+  "valid": {
+    "v1-profile": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1-run1": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1-run2": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1-run3": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1-warmup": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1_1-profile": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1_1-run1": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1_1-run2": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1_1-run3": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    },
+    "v1_1-warmup": {
+      "semantic_equal_to_v1": true,
+      "vocab_sha256": "0ad04e6462950775ed53632aca76b4b07b98a72fc9933d97f0bd08a3ecb5ec7f",
+      "merges_sha256": "e8d7348ed6f9484fa03a3c8eaa80b4b151f6ebd0bf44d4dda8258faf8bb149fc"
+    }
+  },
+  "historical_full_pair_equal": true
+}
