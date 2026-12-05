@@ -10,6 +10,7 @@ def train_bpe_tokenizer(
 
     special_token_str = "|".join(re.escape(x) for x in special_tokens)
     PAT = r"""'(?:[sdmt]|ll|ve|re)| ?\p{L}+| ?\p{N}+| ?[^\s\p{L}\p{N}]+|\s+(?!\S)|\s+"""
+    pattern = re.compile(PAT)
     pre_token_counts: dict[str, int] = {}
     vocab_initial_size = 256
 
@@ -21,7 +22,7 @@ def train_bpe_tokenizer(
         for minipath in minipatches:
             pretokens = re.findall(PAT, minipath)
             for pretoken in pretokens:
-                if pretoken in pre_token_counts.keys():
+                if pretoken in pre_token_counts:
                     pre_token_counts[pretoken] += 1
                 else:
                     pre_token_counts[pretoken] = 1
@@ -51,10 +52,10 @@ def train_bpe_tokenizer(
             row_id = i
             letters, row_count = ptt[i]
             for pair in zip(letters, letters[1:]):
-                if pair in pair_counts.keys():
+                if pair in pair_counts:
                     pair_counts[pair] += row_count
 
-                    if row_id in pair_source[pair].keys():
+                    if row_id in pair_source[pair]:
                         pair_source[pair][row_id] += 1
                     else:
                         pair_source[pair][row_id] = 1
@@ -78,7 +79,7 @@ def train_bpe_tokenizer(
             vocab[vocab_id] = merge_pair[0] + merge_pair[1]
             merges.append(merge_pair)
 
-            for row_id in list(row_dict.keys()):
+            for row_id in list(row_dict):
                 row_apperance_cnt = row_dict[row_id]
                 letters, row_count = ptt[row_id]
 
@@ -104,20 +105,20 @@ def train_bpe_tokenizer(
                 # 对比新旧letter表的增减
                 compare_dict = {}
                 for pair in zip(letters, letters[1:]):
-                    if pair in compare_dict.keys():
+                    if pair in compare_dict:
                         compare_dict[pair] -= 1
                     else:
                         compare_dict[pair] = -1
 
                 for pair in zip(temp_letters, temp_letters[1:]):
-                    if pair in compare_dict.keys():
+                    if pair in compare_dict:
                         compare_dict[pair] += 1
                     else:
                         compare_dict[pair] = 1
 
                 # 修改pair表
                 for pair, times in compare_dict.items():
-                    if pair in pair_counts.keys():
+                    if pair in pair_counts:
                         pair_counts[pair] += times * row_count
 
                         if pair_counts[pair] == 0:
@@ -126,8 +127,8 @@ def train_bpe_tokenizer(
                     else:
                         pair_counts[pair] = times * row_count
 
-                    if pair in pair_source.keys():
-                        if row_id in pair_source[pair].keys():
+                    if pair in pair_source:
+                        if row_id in pair_source[pair]:
                             pair_source[pair][row_id] += times
 
                             if pair_source[pair][row_id] == 0:
