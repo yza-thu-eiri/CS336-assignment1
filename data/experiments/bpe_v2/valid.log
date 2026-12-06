@@ -1,0 +1,35 @@
+Input path: data/TinyStoriesV2-GPT4-valid.txt
+Target vocab size: 10000
+Special tokens: ['<|endoftext|>']
+Output directory: data/experiments/bpe_v2/valid
+Training time: 13.023 s
+Peak RSS: 0.038 GiB
+Vocabulary size: 10000
+Merge count: 9743
+Longest token: b' accomplishment'
+Longest token length: 15 bytes
+Saved vocabulary: data/experiments/bpe_v2/valid/vocab.pkl
+Saved merges: data/experiments/bpe_v2/valid/merges.pkl
+	Command being timed: ".venv/bin/python train_bpe_experiment_mp.py data/TinyStoriesV2-GPT4-valid.txt 10000 data/experiments/bpe_v2/valid"
+	User time (seconds): 13.45
+	System time (seconds): 0.09
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 40248
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 87
+	Minor (reclaiming a frame) page faults: 27146
+	Voluntary context switches: 299
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 59312
+	File system outputs: 488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,6 +1,6 @@
 import regex as re
 import os
-from pretokenization_example import find_chunk_boundaries
+from cs336_basics.pretokenization_example import find_chunk_boundaries
 from multiprocessing import Pool
 
 
