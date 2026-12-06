@@ -1,0 +1,11 @@
+{"event": "train_start", "pid": 137708, "wall_ns": 63423563035910, "cpu_ns": 101577143, "peak_rss_kib": 23608}
+{"event": "boundary_start", "pid": 137708, "wall_ns": 63423563195735, "cpu_ns": 101722913, "peak_rss_kib": 23608, "processes": 4}
+{"event": "boundary_done", "pid": 137708, "wall_ns": 63423576101710, "cpu_ns": 102053834, "peak_rss_kib": 23608, "boundaries": [0, 556938507, 1113876594, 1670815354, 2227753162]}
+{"event": "pool_create_start", "pid": 137708, "wall_ns": 63423576329024, "cpu_ns": 102262409, "peak_rss_kib": 23608, "tasks": 4}
+{"event": "pool_ready", "pid": 137708, "wall_ns": 63423669666218, "cpu_ns": 114204722, "peak_rss_kib": 24376}
+{"event": "starmap_done", "pid": 137708, "wall_ns": 63491760625825, "cpu_ns": 145042548, "peak_rss_kib": 38260, "results": 4}
+{"event": "pool_closed", "pid": 137708, "wall_ns": 63491791067172, "cpu_ns": 146006143, "peak_rss_kib": 38260}
+{"event": "reduce_done", "pid": 137708, "wall_ns": 63491811491451, "cpu_ns": 164859969, "peak_rss_kib": 40804, "unique_pretokens": 59933}
+{"event": "ptt_done", "pid": 137708, "wall_ns": 63491884620489, "cpu_ns": 232359315, "peak_rss_kib": 50008, "ptt_rows": 59933}
+{"event": "pair_init_done", "pid": 137708, "wall_ns": 63492037763757, "cpu_ns": 373722618, "peak_rss_kib": 66712, "unique_pairs": 2108}
+{"event": "train_done", "pid": 137708, "wall_ns": 63566088028105, "cpu_ns": 68680401319, "peak_rss_kib": 100300, "vocab_size": 10000, "merges": 9743}

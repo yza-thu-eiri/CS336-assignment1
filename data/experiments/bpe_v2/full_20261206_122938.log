@@ -1,0 +1,79 @@
+Input path: data/TinyStoriesV2-GPT4-train.txt
+Target vocab size: 10000
+Special tokens: ['<|endoftext|>']
+Output directory: data/experiments/bpe_v2/full_20261206_122938
+Training time: 142.553 s
+Peak RSS: 0.096 GiB
+Vocabulary size: 10000
+Merge count: 9743
+Longest token: b' accomplishment'
+Longest token length: 15 bytes
+Saved vocabulary: data/experiments/bpe_v2/full_20261206_122938/vocab.pkl
+Saved merges: data/experiments/bpe_v2/full_20261206_122938/merges.pkl
+
+Source blob: f26fdd0008642b9f2f9a904a929841b2c4012fec
+Parent PID: 137708
+Boundaries: [0, 556938507, 1113876594, 1670815354, 2227753162]
+Task count: 4
+Training wall time: 142.524992 s
+Parent training CPU time: 68.578824 s
+Reaped child user CPU (harness run): 224.643720 s
+Reaped child system CPU (harness run): 3.944798 s
+Parent peak RSS: 100300 KiB
+Global unique pre-tokens: 59933
+PTT rows: 59933
+Initial unique pairs: 2108
+
+MAIN PHASES (seconds)
+phase                            start         end        wall  parent CPU
+setup                         0.000000    0.000160    0.000160    0.000146
+boundary_search               0.000160    0.013066    0.012906    0.000331
+task_construction             0.013066    0.013293    0.000227    0.000209
+pool_creation                 0.013293    0.106630    0.093337    0.011942
+starmap_wait_and_work         0.106630   68.197590   68.090960    0.030838
+pool_exit                    68.197590   68.228031    0.030441    0.000964
+reduce                       68.228031   68.248456    0.020424    0.018854
+ptt_init                     68.248456   68.321585    0.073129    0.067499
+pair_vocab_init              68.321585   68.474728    0.153143    0.141363
+bpe_merge_loop               68.474728  142.524992   74.050264   68.306679
+
+WORKERS (seconds; start/end relative to train_start)
+     PID        bytes      start        end  read/split    pretoken       wall        CPU
+  137723    556938507   0.116333  68.150906    7.572278   60.462294  68.034573  57.132531
+  137724    556938087   0.120696  67.964972    7.559011   60.285265  67.844276  56.966642
+  137725    556938760   0.120539  68.156309    7.548121   60.487650  68.035770  57.128595
+  137726    556937808   0.120628  68.124620    7.556656   60.447336  68.003992  57.130911
+
+Worker wall sum: 271.918611 s
+Worker CPU sum: 228.358680 s
+Worker execution span: 68.039976 s
+Last worker end to starmap return: 0.041281 s
+
+Notes: starmap includes execution, scheduling, serialization, IPC and waiting.
+Worker timestamps exclude task delivery and result serialization; the tail is not pure IPC.
+RSS is per-process lifetime peak; NOT simultaneous process-tree memory.
+Timing includes a small amount of instrumentation I/O; no cProfile enabled.
+
+	Command being timed: "timeout -k 10s 30m .venv/bin/python bpe_v2_diagnostics.py data/TinyStoriesV2-GPT4-train.txt 10000 data/experiments/bpe_v2/full_20261206_122938"
+	User time (seconds): 293.27
+	System time (seconds): 4.04
+	Percent of CPU this job got: 222%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:13.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1135836
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 97
+	Minor (reclaiming a frame) page faults: 1152903
+	Voluntary context switches: 1896
+	Involuntary context switches: 774
+	Swaps: 0
+	File system inputs: 4370864
+	File system outputs: 608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
