@@ -7,6 +7,7 @@ import csv
 import datetime as dt
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import pickle
@@ -221,7 +222,7 @@ def run_training(out, args):
                 if available < 1024**2 or low_count >= 2:
                     reason = 'low system available memory guard'
                     break
-                if elapsed >= args.hours*3600:
+                if args.hours is not None and elapsed >= args.hours*3600:
                     reason = 'training time limit'
                     break
                 sample_no += 1
@@ -296,13 +297,14 @@ def summarize(out, artifacts):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--hours',type=float,default=12)
+    parser.add_argument('--hours',type=float,default=None,
+                        help='Optional explicit hard time limit in hours; default: no time limit')
     parser.add_argument('--reserve-gib',type=float,default=3)
     parser.add_argument('--interval',type=float,default=5)
     parser.add_argument('--preflight-only',action='store_true')
     args = parser.parse_args()
-    if not 0 < args.hours <= 12 or args.reserve_gib < 2 or args.interval < 2:
-        parser.error('hours must be 0..12, reserve >=2 GiB, sample interval >=2s')
+    if (args.hours is not None and (not math.isfinite(args.hours) or args.hours <= 0)) or args.reserve_gib < 2 or args.interval < 2:
+        parser.error('explicit hours must be positive and finite, reserve >=2 GiB, sample interval >=2s')
     configure_diagnostics()
     out = DATA/'experiments/bpe_v2'/('owt_32k_'+dt.datetime.now().strftime('%Y%m%d_%H%M%S'))
     out.mkdir(parents=True,exist_ok=False)
