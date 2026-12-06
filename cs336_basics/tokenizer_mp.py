@@ -44,7 +44,7 @@ def train_bpe_tokenizer(
     PAT = r"""'(?:[sdmt]|ll|ve|re)| ?\p{L}+| ?\p{N}+| ?[^\s\p{L}\p{N}]+|\s+(?!\S)|\s+"""
 
     vocab_initial_size = 256
-    num_processes = 4
+    num_processes = 16
     with open(input_path, "rb") as f:
         boundaries = find_chunk_boundaries(
             file = f, 
