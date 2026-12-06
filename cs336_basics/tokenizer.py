@@ -162,6 +162,7 @@ class Tokenizer:
 
         self.vocab = vocab
         self.merges = merges
+        self.merge_set = set(merges)
         self.special_tokens = special_tokens
         self.PAT = r"""'(?:[sdmt]|ll|ve|re)| ?\p{L}+| ?\p{N}+| ?[^\s\p{L}\p{N}]+|\s+(?!\S)|\s+"""
         vocab_length = len(self.vocab)
@@ -213,7 +214,7 @@ class Tokenizer:
         temp_dist = {}
 
         for pair in zip(b_letters[:-1], b_letters[1:]):
-            if pair in self.merges:
+            if pair in self.merge_set:
                 # 沿用学习者的 Token ID 优先级：
                 # 自训词表及已核验 GPT-2 fixture 的 ID 顺序与 Merge Rank 一致。
                 temp_dist[pair] = self.reverse_vocab[pair[0]+pair[1]]
