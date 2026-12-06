@@ -8,18 +8,22 @@ def worker(
     input_path: str | os.PathLike,
     start: int,
     end: int,
-    special_token_bytes: bytes
+    special_token_str: str, 
+    PAT,
 ) -> dict[str, int]:
-    PAT = r"""'(?:[sdmt]|ll|ve|re)| ?\p{L}+| ?\p{N}+| ?[^\s\p{L}\p{N}]+|\s+(?!\S)|\s+"""
+    
     pre_token_counts: dict[str, int] = {}
-    with open(input_path, "rb") as f:
-        f.seek(start)
-        chunk = f.read(end - start).decode("utf-8", errors="ignore")
-        minipatches = re.split(special_token_bytes, chunk)
+    b_special_token = special_token_str.encode("utf-8")
+
+    with open(input_path, "rb") as b_f:
+        b_f.seek(start)
+        b_minipatches = b_f.read(end - start).split(b_special_token)
 
     # build pre token table
-    for minipath in minipatches:
-        pretokens = re.findall(PAT, minipath)
+    for b_minipath in b_minipatches:
+        minipatch = b_minipath.decode("utf-8")
+
+        pretokens = re.findall(PAT, minipatch)
         for pretoken in pretokens:
             if pretoken in pre_token_counts:
                 pre_token_counts[pretoken] += 1
@@ -36,15 +40,37 @@ def train_bpe_tokenizer(
     **kwargs,
 ) -> tuple[dict[int, bytes], list[tuple[bytes, bytes]]]:
 
-    special_token_str = "|".join(re.escape(x) for x in special_tokens)
+    special_token_str = special_tokens[0]
     PAT = r"""'(?:[sdmt]|ll|ve|re)| ?\p{L}+| ?\p{N}+| ?[^\s\p{L}\p{N}]+|\s+(?!\S)|\s+"""
-    pre_token_counts: dict[str, int] = {}
-    vocab_initial_size = 256
 
+    vocab_initial_size = 256
+    num_processes = 4
+    with open(input_path, "rb") as f:
+        boundaries = find_chunk_boundaries(
+            file = f, 
+            desired_num_chunks = num_processes, 
+            split_special_token = special_token_str.encode("utf-8")
+        )
+
+    tasks = list(
+        (input_path, *pair, special_token_str, PAT) for pair in zip(boundaries[:-1], boundaries[1:])
+        )
+
+    results: list[dict[str, int]]
+    with Pool(processes=num_processes) as pool:
+        results = pool.starmap(worker, tasks)
+
+    reduced_result: dict[str, int] = {}
+    for result_dict in results:
+        for word, cnt in result_dict.items():
+            if word in reduced_result:
+                reduced_result[word] += cnt
+            else:
+                reduced_result[word] = cnt
 
     # split word into char
     ptt: list[tuple[tuple[bytes, ...], int]] = []
-    for word, cnt in pre_token_counts.items():
+    for word, cnt in reduced_result.items():
         bword = word.encode("utf-8")
         bletters = tuple(bytes([x]) for x in bword)
         ptt.append(
