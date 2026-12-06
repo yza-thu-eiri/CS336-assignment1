@@ -289,23 +289,25 @@ class Tokenizer:
     def _find_stream_cut(self, text):
         max_special_len = max(map(len, self.special_tokens or []), default=0)
         safe_end = len(text) - max_special_len
-        cut = 0
-        offset = 0
+        end = len(text)
 
-        for chunk in self._split_special_tokens(text):
+        for chunk in reversed(self._split_special_tokens(text)):
+            offset = end - len(chunk)
+
             if self.special_tokens and chunk in self.special_tokens:
-                end = offset + len(chunk)
+                # Special Token 的结束位置
                 if end <= safe_end:
-                    cut = end
+                    return end
             else:
-                for match in re.finditer(r"\s+", chunk):
+                # 从后向前寻找连续空白序列的起点
+                for match in re.finditer(r"(?r)\s+", chunk):
                     pos = offset + match.start()
                     if pos <= safe_end:
-                        cut = max(cut, pos)
+                        return pos
 
-            offset += len(chunk)
+            end = offset
 
-        return cut
+        return 0
 
     def encode_iterable(self, iterable: Iterable[str]) -> Iterator[int]:
         pending = ""
