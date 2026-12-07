@@ -1,5 +1,5 @@
 # 01 — Linear & Parameter Initialization | Assignment 1, Version 26.0.3, §3.3.1–3.3.2
-# 历史来源: chapter3_reference/micrograd/03_micrograd_rewrite.py
+# 历史来源: https://github.com/yza-thu-eiri/Infra/blob/master/phase1_training_principle/03_micrograd_rewrite.py
 # 验收: uv run pytest -k test_linear
 # 原有实现仅整理；TODO 由学生自行完成。尚未运行 CS336 测试。
 # TODO: 尚无满足接口的张量级 Linear；历史 Neuron/Layer 为标量实现，仅供复习。

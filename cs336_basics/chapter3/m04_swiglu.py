@@ -1,5 +1,5 @@
 # 04 — SwiGLU FFN | Assignment 1, Version 26.0.3, §3.4.2
-# 历史来源: chapter3_reference/learning_scratch/foundation_f3_feedforward_candidate.py
+# 历史来源: https://github.com/yza-thu-eiri/msa-lab/blob/494eb5390d87de3fedc2800cb1e76d92fa18f19f/learning_scratch/foundation_f3_feedforward_candidate.py
 # 验收: uv run pytest -k 'test_swiglu or test_silu_matches_pytorch'
 # 原有实现仅整理；TODO 由学生自行完成。尚未运行 CS336 测试。
 # TODO: 旧 FFN 仅保留为改造起点；核对 d_ff 约束、三组权重和 SiLU 测试。

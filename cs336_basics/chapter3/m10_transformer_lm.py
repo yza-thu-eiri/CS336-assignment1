@@ -1,9 +1,17 @@
+# 10 — Transformer LM | Assignment 1, Version 26.0.3, §3.5
+# 历史来源: https://github.com/yza-thu-eiri/msa-lab/blob/494eb5390d87de3fedc2800cb1e76d92fa18f19f/learning_scratch/foundation_f3_tiny_lm_candidate.py
+# 验收: uv run pytest -k test_transformer_lm
+# 原有实现仅整理；TODO 由学生自行完成。尚未运行 CS336 测试。
+# TODO: 保留完整旧 LM 的层组织与 forward 主体；核对 context_length、num_layers、RoPE、权重命名及 logits 合同。
+# TODO: 完成 run_transformer_lm（包含 truncated input 测试）。
+
 from typing import Any
 import torch
 from torch import nn 
 from dataclasses import dataclass, field
 import torch.nn.functional as F
 
+# TODO: 历史导入路径；当前模块拆分后尚未适配。
 from learning_scratch.foundation_f3_feedforward_candidate import TransformerBlockCandidate
 
 
@@ -36,10 +44,12 @@ class TinyCausalLMCandidate(nn.Module):
         self.n_q_heads = n_q_heads
         self.n_kv_heads = n_kv_heads
 
+        # TODO: 旧版内置 Embedding 与绝对位置 embedding 不符合本次架构。
         self.token_embedding = nn.Embedding(vocab_size, d_model)
 
         self.position_embedding = nn.Embedding(max_seq_len, d_model)
 
+        # TODO: 保留层组织，检查本次 Block 接口及 state_dict 对应关系。
         self.blocks = nn.ModuleList(
             [
                 TransformerBlockCandidate(
@@ -54,6 +64,7 @@ class TinyCausalLMCandidate(nn.Module):
             ]
         )
 
+        # TODO: 旧版 LayerNorm 与官方 RMSNorm 不同；LM Head 仍调用内置 Linear。
         self.final_norm = nn.LayerNorm(d_model)
 
         self.lm_head = nn.Linear(
@@ -62,6 +73,7 @@ class TinyCausalLMCandidate(nn.Module):
             bias=False
             )
 
+        # TODO: 旧版权重共享；核对官方分别提供 token_embeddings.weight 与 lm_head.weight 的合同。
         self.lm_head.weight = self.token_embedding.weight
 
     def forward(
@@ -82,6 +94,7 @@ class TinyCausalLMCandidate(nn.Module):
         tok_emb = self.token_embedding(input_ids)
 
         # 计算 pos emb, T,d-model
+        # TODO: 旧绝对位置编码；本次位置编码在 attention 中处理。
         pos_emb = self.position_embedding(
             torch.arange(
                 sequence_length,
@@ -104,6 +117,7 @@ class TinyCausalLMCandidate(nn.Module):
         logits = self.lm_head(x)
 
 
+        # TODO: 旧模型包含交叉熵与 LMOutputCandidate；本章 adapter 要求 logits，loss 属于后续章节。
         loss = None 
         if labels is not None:
             if labels.shape != input_ids.shape:

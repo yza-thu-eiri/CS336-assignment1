@@ -35,4 +35,19 @@
 
 逐个模块阅读教材和本人历史代码；由本人复制所需历史实现、进行修改并连接 tests/adapters.py；以官方测试结果为验收依据。不引入额外性能优化或未确认的 corner case。
 
-已检查 tests/test_model.py 和 tests/test_nn_utils.py。本清单是静态审阅，不代表旧实现已通过 CS336 测试。当前没有新增或修改 Python 文件；尚未执行任何 Chapter 3 测试。
+已检查 tests/test_model.py 和 tests/test_nn_utils.py。本清单是静态审阅，不代表旧实现已通过 CS336 测试。历史实现现已按模块整理到 `cs336_basics/chapter3/`，模块文件使用 `m01_` 至 `m10_` 编号，差异以 TODO 标记。尚未执行任何 Chapter 3 测试。
+
+## 工作文件
+
+- 01 — [m01_linear.py](cs336_basics/chapter3/m01_linear.py)
+- 02 — [m02_embedding.py](cs336_basics/chapter3/m02_embedding.py)
+- 03 — [m03_rmsnorm.py](cs336_basics/chapter3/m03_rmsnorm.py)
+- 04 — [m04_swiglu.py](cs336_basics/chapter3/m04_swiglu.py)
+- 05 — [m05_rope.py](cs336_basics/chapter3/m05_rope.py)
+- 06 — [m06_softmax.py](cs336_basics/chapter3/m06_softmax.py)
+- 07 — [m07_scaled_dot_product_attention.py](cs336_basics/chapter3/m07_scaled_dot_product_attention.py)
+- 08 — [m08_multihead_self_attention.py](cs336_basics/chapter3/m08_multihead_self_attention.py)
+- 09 — [m09_transformer_block.py](cs336_basics/chapter3/m09_transformer_block.py)
+- 10 — [m10_transformer_lm.py](cs336_basics/chapter3/m10_transformer_lm.py)
+
+11 — Resource Accounting：教材书面题，无 Python 模块。

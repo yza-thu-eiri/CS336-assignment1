@@ -1,5 +1,5 @@
 # 08 — Causal Multi-Head Self-Attention | Assignment 1, Version 26.0.3, §3.4.5
-# 历史来源: chapter3_reference/learning_scratch/foundation_f2_attention_candidate.py
+# 历史来源: https://github.com/yza-thu-eiri/msa-lab/blob/494eb5390d87de3fedc2800cb1e76d92fa18f19f/learning_scratch/foundation_f2_attention_candidate.py
 # 验收: uv run pytest -k test_multihead_self_attention
 # 原有实现仅整理；TODO 由学生自行完成。尚未运行 CS336 测试。
 # TODO: 保留既有投影、head 布局和输出投影；检查 GQA 与 MHA 接口、RoPE 和外部模块依赖。
