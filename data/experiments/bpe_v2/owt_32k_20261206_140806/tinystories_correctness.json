@@ -1,0 +1,17 @@
+{
+  "available": [
+    "V1",
+    "V2-4",
+    "V2-16"
+  ],
+  "comparisons": {
+    "V2-4": {
+      "vocab_equal": true,
+      "merges_equal": true
+    },
+    "V2-16": {
+      "vocab_equal": true,
+      "merges_equal": true
+    }
+  }
+}

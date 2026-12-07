@@ -1,0 +1,99 @@
+Input path: /home/ziang/src/work/CS336/assignment1-basics/data/owt_train.txt
+Target vocab size: 32000
+Special tokens: ['<|endoftext|>']
+Output directory: /home/ziang/src/work/CS336/assignment1-basics/data/experiments/bpe_v2/owt_32k_20261206_140806/artifacts
+Merge progress: 1000 of 31743
+Merge progress: 2000 of 31743
+Merge progress: 3000 of 31743
+Merge progress: 4000 of 31743
+Merge progress: 5000 of 31743
+Merge progress: 6000 of 31743
+Merge progress: 7000 of 31743
+Merge progress: 8000 of 31743
+Merge progress: 9000 of 31743
+Merge progress: 10000 of 31743
+Merge progress: 11000 of 31743
+Merge progress: 12000 of 31743
+Merge progress: 13000 of 31743
+Merge progress: 14000 of 31743
+Merge progress: 15000 of 31743
+Merge progress: 16000 of 31743
+Merge progress: 17000 of 31743
+Merge progress: 18000 of 31743
+Merge progress: 19000 of 31743
+Merge progress: 20000 of 31743
+Merge progress: 21000 of 31743
+Merge progress: 22000 of 31743
+Merge progress: 23000 of 31743
+Merge progress: 24000 of 31743
+Merge progress: 25000 of 31743
+Merge progress: 26000 of 31743
+Merge progress: 27000 of 31743
+Merge progress: 28000 of 31743
+Merge progress: 29000 of 31743
+Merge progress: 30000 of 31743
+Merge progress: 31000 of 31743
+Training time: 41095.149 s
+Peak RSS: 7.939 GiB
+Vocabulary size: 32000
+Merge count: 31743
+Longest token: b'\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82\xc3\x83\xc3\x82'
+Longest token length: 64 bytes
+Saved vocabulary: /home/ziang/src/work/CS336/assignment1-basics/data/experiments/bpe_v2/owt_32k_20261206_140806/artifacts/vocab.pkl
+Saved merges: /home/ziang/src/work/CS336/assignment1-basics/data/experiments/bpe_v2/owt_32k_20261206_140806/artifacts/merges.pkl
+
+Source blob: 7e532208f75622328fff65020294a88722816469
+Parent PID: 153227
+Boundaries: [0, 745033759, 1490070394, 2235103536, 2980128270, 3725160533, 4470223005, 5215236910, 5960269363, 6705307054, 7450321387, 8195351909, 8940385101, 9685416176, 10430448049, 11175481314, 11920511059]
+Task count: 16
+Training wall time: 41089.010594 s
+Parent training CPU time: 37904.680791 s
+Reaped child user CPU (harness run): 1594.709436 s
+Reaped child system CPU (harness run): 69.098672 s
+Parent peak RSS: 8325080 KiB
+Global unique pre-tokens: 6601892
+PTT rows: 6601892
+Initial unique pairs: 19592
+
+MAIN PHASES (seconds)
+phase                            start         end        wall  parent CPU
+setup                         0.000000    0.000155    0.000155    0.000141
+boundary_search               0.000155    0.000403    0.000248    0.000229
+task_construction             0.000403    0.000483    0.000079    0.000073
+pool_creation                 0.000483    0.016509    0.016026    0.014857
+starmap_wait_and_work         0.016509  116.708453  116.691944    5.859779
+pool_exit                   116.708453  116.874895    0.166442    0.001276
+reduce                      116.874895  126.973552   10.098657    9.321474
+ptt_init                    126.973552  140.865757   13.892205   12.822809
+pair_vocab_init             140.865757  176.842190   35.976433   33.188388
+bpe_merge_loop              176.842190 41089.010594 40912.168404 37843.471765
+
+WORKERS (seconds; start/end relative to train_start)
+     PID        bytes      start        end  read/split    pretoken       wall        CPU
+  153228    745033759   0.017614 112.959738    5.043690  107.898435 112.942124 104.226863
+  153229    745036635   0.017751 113.843752    5.049239  108.776762 113.826000 105.047088
+  153230    745033142   0.017997 113.085531    5.042635  108.024899 113.067534 104.367171
+  153231    745024734   0.018113 113.323348    5.039471  108.265764 113.305235 104.586299
+  153232    745032263   0.018324 111.531939    5.048921  106.464694 111.513615 102.921647
+  153233    745062472   0.018656 110.808971    5.024546  105.765769 110.790315 102.253116
+  153234    745013905   0.018912 113.151639    5.025411  108.107316 113.132727 104.408068
+  153235    745032453   0.019038 113.003165    5.041059  107.943068 112.984127 104.227228
+  153236    745037691   0.019161 111.838229    5.039273  106.779795 111.819068 103.199333
+  153237    745014333   0.019312 113.521285    4.999315  108.502658 113.501973 104.741378
+  153238    745030522   0.019599 111.394742    5.038533  106.336611 111.375144 102.794704
+  153239    745033192   0.019718 111.111720    5.032732  106.059270 111.092002 102.518473
+  153240    745031075   0.019840 110.756214    5.045490  105.690884 110.736374 102.169748
+  153241    745031873   0.019955 113.391230    5.046806  108.324469 113.371275 104.638400
+  153242    745033265   0.020087 109.922456    5.043464  104.858905 109.902369 101.436849
+  153243    745029745   0.020154 111.703568    5.040771  106.642642 111.683413 103.064921
+
+Worker wall sum: 1795.043297 s
+Worker CPU sum: 1656.601285 s
+Worker execution span: 113.826138 s
+Last worker end to starmap return: 2.864701 s
+
+Notes: starmap includes execution, scheduling, serialization, IPC and waiting.
+Worker timestamps exclude task delivery and result serialization; the tail is not pure IPC.
+RSS is per-process lifetime peak; NOT simultaneous process-tree memory.
+Timing includes a small amount of instrumentation I/O; no cProfile enabled.
+

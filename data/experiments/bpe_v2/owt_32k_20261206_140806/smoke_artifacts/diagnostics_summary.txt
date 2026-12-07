@@ -1,0 +1,54 @@
+Source blob: 7e532208f75622328fff65020294a88722816469
+Parent PID: 153193
+Boundaries: [0, 241, 445, 649, 853, 1057, 1261, 1465, 1669, 1873, 2077, 2281, 2485, 2689, 2893, 3097, 3264]
+Task count: 16
+Training wall time: 0.146270 s
+Parent training CPU time: 0.031649 s
+Reaped child user CPU (harness run): 0.062677 s
+Reaped child system CPU (harness run): 0.061509 s
+Parent peak RSS: 40864 KiB
+Global unique pre-tokens: 9
+PTT rows: 9
+Initial unique pairs: 27
+
+MAIN PHASES (seconds)
+phase                            start         end        wall  parent CPU
+setup                         0.000000    0.000386    0.000386    0.000354
+boundary_search               0.000386    0.006858    0.006472    0.000508
+task_construction             0.006858    0.007097    0.000238    0.000219
+pool_creation                 0.007097    0.108254    0.101157    0.025145
+starmap_wait_and_work         0.108254    0.129516    0.021262    0.003928
+pool_exit                     0.129516    0.132153    0.002637    0.000804
+reduce                        0.132153    0.132290    0.000136    0.000126
+ptt_init                      0.132290    0.132377    0.000088    0.000081
+pair_vocab_init               0.132377    0.132494    0.000117    0.000108
+bpe_merge_loop                0.132494    0.146270    0.013776    0.000378
+
+WORKERS (seconds; start/end relative to train_start)
+     PID        bytes      start        end  read/split    pretoken       wall        CPU
+  153207          241   0.111339   0.127999    0.008606    0.008053   0.016659   0.003502
+  153210          204   0.111691   0.128180    0.008208    0.008281   0.016489   0.003300
+  153218          204   0.112043   0.127966    0.007978    0.007944   0.015922   0.002999
+  153208          204   0.112352   0.127834    0.007605    0.007878   0.015483   0.002517
+  153209          204   0.112844   0.127937    0.007280    0.007813   0.015093   0.002590
+  153211          204   0.113131   0.128222    0.006904    0.008187   0.015091   0.003983
+  153206          204   0.113296   0.128061    0.006905    0.007861   0.014766   0.002985
+  153217          204   0.113522   0.128197    0.006703    0.007972   0.014675   0.005187
+  153215          204   0.113490   0.128260    0.006728    0.008042   0.014770   0.004346
+  153214          204   0.113591   0.127881    0.006612    0.007678   0.014290   0.002362
+  153220          204   0.113858   0.128381    0.006422    0.008101   0.014523   0.003953
+  153216          204   0.113990   0.128260    0.006247    0.008023   0.014270   0.004166
+  153221          204   0.114174   0.128154    0.006106    0.007874   0.013979   0.005145
+  153212          204   0.114527   0.128173    0.005691    0.007956   0.013647   0.002812
+  153219          204   0.114552   0.128268    0.005737    0.007979   0.013716   0.005016
+  153213          167   0.114583   0.128394    0.005753    0.008058   0.013811   0.004222
+
+Worker wall sum: 0.237183 s
+Worker CPU sum: 0.059085 s
+Worker execution span: 0.017055 s
+Last worker end to starmap return: 0.001122 s
+
+Notes: starmap includes execution, scheduling, serialization, IPC and waiting.
+Worker timestamps exclude task delivery and result serialization; the tail is not pure IPC.
+RSS is per-process lifetime peak; NOT simultaneous process-tree memory.
+Timing includes a small amount of instrumentation I/O; no cProfile enabled.

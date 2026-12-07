@@ -1,0 +1,3 @@
+{"event": "worker_start", "pid": 153231, "wall_ns": 69814273077883, "cpu_ns": 1356483, "peak_rss_kib": 18916, "start": 2235103536, "end": 2980128270}
+{"event": "worker_read_split_done", "pid": 153231, "wall_ns": 69819312549091, "cpu_ns": 4652085902, "peak_rss_kib": 1480804, "start": 2235103536, "end": 2980128270, "patches": 149883}
+{"event": "worker_done", "pid": 153231, "wall_ns": 69927578313153, "cpu_ns": 104587655414, "peak_rss_kib": 1480804, "start": 2235103536, "end": 2980128270, "unique_pretokens": 1107509}
