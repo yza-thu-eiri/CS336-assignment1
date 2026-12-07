@@ -51,3 +51,7 @@
 - 10 — [m10_transformer_lm.py](cs336_basics/chapter3/m10_transformer_lm.py)
 
 11 — Resource Accounting：教材书面题，无 Python 模块。
+
+## MASK 练习版
+
+已将工作文件改为按官方模块接口组织的填空版本。不再保留明显不符合目标的旧执行路径；已实现的相容计算保留，改动区域用 `[MASK 模块-字母]` 和 `raise NotImplementedError` 标记。尚未通过测试。01–06 未找到完全相容的独立旧算子，主要由本人填空；07 保留历史 SDPA 两次矩阵乘法与 scaling；08 保留历史投影与 head 重排；09 保留历史完整 pre-norm/residual 前向；10 保留历史 LM 输入检查、embedding、层循环与输出计算。仅提供接口骨架、旧实现摘录和差异标记，不填入新的算子实现。官方 tests/adapters.py 未改动。
