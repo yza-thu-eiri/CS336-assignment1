@@ -1,0 +1,162 @@
+{
+  "assignment": "CS336 Spring 2026 section 2.7(a,b), supplementary controls",
+  "seed": 336,
+  "sample_size_per_corpus": 10,
+  "sampling": "uniform reservoir over nonempty validation documents; EOT excluded, remaining bytes preserved",
+  "document_index": "1-based among nonempty documents",
+  "ratio": "sum UTF-8 bytes / sum encoded token IDs",
+  "timing": "single sequential encode call per document; excludes sampling, loading, decode checks and serialization; exploratory only",
+  "python": "3.12.13 (main, Jun 11 2026, 04:03:26) [Clang 22.1.3 ]",
+  "git_head": "2b58d17239ebdbe8a744c67c22db80bddb4c8c59",
+  "tokenizer_source_sha256": "d97183130d07fecb34db15519e5ff88edeed1d209f9a71c043678e036d2543b8",
+  "script_sha256": "429f4c6013e5f21d901070d55fda1c29eb59aa04fefc8398f4f0ea20697a17c3",
+  "corpora": {
+    "TinyStories": {
+      "path": "data/TinyStoriesV2-GPT4-valid.txt",
+      "file_bytes": 22502601,
+      "file_sha256": "6874bae9a4c1a4e7edcf0e53b86c17817e9cf881fc75ff2368da457b80c0585d",
+      "nonempty_document_count": 27630,
+      "documents": [
+        {
+          "document_index": 1806,
+          "bytes": 629,
+          "sha256": "fa28b7d40e1ae5ad9ea52b2880162792c1231a39cfa2e21f1496698dfac29308"
+        },
+        {
+          "document_index": 2939,
+          "bytes": 599,
+          "sha256": "1244e91e62316521f463752babbeb6fbbf8d295bb026addc9fb00a2f0f8b1792"
+        },
+        {
+          "document_index": 3636,
+          "bytes": 732,
+          "sha256": "d0de9755a531e39ddb732b799ba527e01299e19e53d997957cbf9d3e96754ea0"
+        },
+        {
+          "document_index": 4818,
+          "bytes": 616,
+          "sha256": "ff7f447588c6044c7f9106b795ed437f2d8dd2c039e995f77707b576323de7c7"
+        },
+        {
+          "document_index": 7410,
+          "bytes": 2779,
+          "sha256": "81a691fa7ec4ead64ffe03baf1093fb2b5c897d8d81f6ee6d3870cb495fa54e6"
+        },
+        {
+          "document_index": 9141,
+          "bytes": 713,
+          "sha256": "383654ce06b8f911debaeff88de8092146e990f3a2d0f312aeb0b6d67071e37e"
+        },
+        {
+          "document_index": 10207,
+          "bytes": 539,
+          "sha256": "3c2ddf4f8d748f9c1e415cf43567f79132c2babe8453d7701706c46d12ed8c7e"
+        },
+        {
+          "document_index": 15305,
+          "bytes": 629,
+          "sha256": "50dc91ff1f8ccabf13517c47ac9bee02953d9afb86136cb2a21aa5be45cde661"
+        },
+        {
+          "document_index": 17437,
+          "bytes": 684,
+          "sha256": "3883562ba6e35bb7dab99223c18fe49a2e34f0fff080c98ea868e389ccf56644"
+        },
+        {
+          "document_index": 24651,
+          "bytes": 813,
+          "sha256": "9188058a913fadb233bcfa56f17664eacda22b9383c2836c50c0b53095035a7b"
+        }
+      ]
+    },
+    "OpenWebText": {
+      "path": "data/owt_valid.txt",
+      "file_bytes": 289998753,
+      "file_sha256": "2406f278e71829d273b315e9b403285baea7022b26a96d2728dd8b776ea40660",
+      "nonempty_document_count": 59059,
+      "documents": [
+        {
+          "document_index": 7410,
+          "bytes": 3256,
+          "sha256": "f28c8025f1eb7de9e1d51331f0d2ca1a8dc79e508d7dc870c8484a412e8d4157"
+        },
+        {
+          "document_index": 9141,
+          "bytes": 1037,
+          "sha256": "9ae58d21c4ba91a73304e97c10a151eac5c3132e2eb3340cf3a661acb364b37b"
+        },
+        {
+          "document_index": 15305,
+          "bytes": 5719,
+          "sha256": "59b6bdcad4e0479e0d5b6b175c16ebddd890c2e6680780b541a8f04c17a40426"
+        },
+        {
+          "document_index": 24651,
+          "bytes": 6003,
+          "sha256": "6016925fb1774006da334e3f18f9eb50f140252a7c945a2bbd6701cc1b0288a7"
+        },
+        {
+          "document_index": 33010,
+          "bytes": 1175,
+          "sha256": "5d127c59b80253deb3f8ed378abc69e2e1a6f17ce20489973ce1eb94964437a9"
+        },
+        {
+          "document_index": 36297,
+          "bytes": 903,
+          "sha256": "3e37b7174d3b29f306b1039ded9698223f2f5057b657195cb4ce3462e7b47470"
+        },
+        {
+          "document_index": 42945,
+          "bytes": 7369,
+          "sha256": "9275fd6e46d8938eac50a475ca9c97d5fb300d46c1acfa0a1a746b7417ef1a57"
+        },
+        {
+          "document_index": 49409,
+          "bytes": 973,
+          "sha256": "fec95fcfe09d80c026094eece5d300a194ae897240c5810600768c5a2cadd653"
+        },
+        {
+          "document_index": 49863,
+          "bytes": 1109,
+          "sha256": "654c9023502ce966dd4ffcf2b9624300dde668be282abbde8eae5778fa68b6f7"
+        },
+        {
+          "document_index": 58068,
+          "bytes": 5405,
+          "sha256": "9c117ab70d46554e69e77360331d9c68c8c00d54d33232a8a0b4fa3bcdd1ea86"
+        }
+      ]
+    }
+  },
+  "artifacts": {
+    "TinyStories": {
+      "directory": "data/experiments/bpe_v2/full_16workers_20261206_123525",
+      "vocab_sha256": "b9a3565b55d0b16c03a7fd876296207084932b799923418055c7d48cacb7b7ea",
+      "merges_sha256": "c718f0cad34e379ac12d263d5500e97b8fc25bb61e8e63eb8a1c7c1987bacded"
+    },
+    "OpenWebText": {
+      "directory": "data/experiments/bpe_v2/owt_32k_20261206_140806/artifacts",
+      "vocab_sha256": "2dd36205a009a46cadbc1d114087942ed411c4176f5c0e84d5881544961a85b9",
+      "merges_sha256": "f2a0f18d6f838594125316a69c7d79c3adbcc47ac0cbbdf97b221486a9ef8055"
+    }
+  },
+  "owt_10k": "first 10000 vocab IDs and first 9743 merges, no retraining",
+  "hypotheses": {
+    "own_corpus": "TinyStories-10K on TinyStories may exceed OpenWebText-32K on OpenWebText.",
+    "cross_domain": "OpenWebText-32K may retain more of the in-domain compression advantage on TinyStories than the reverse.",
+    "equal_capacity": "TinyStories-10K may outperform OpenWebText-10K on TinyStories; the reverse on OpenWebText.",
+    "rank": {
+      "TinyStories": [
+        "TinyStories-10K",
+        "OpenWebText-32K",
+        "OpenWebText-10K"
+      ],
+      "OpenWebText": [
+        "OpenWebText-32K",
+        "OpenWebText-10K",
+        "TinyStories-10K"
+      ]
+    },
+    "note": "Pre-experiment hypotheses, not results; TinyStories-10K versus OpenWebText-32K on TinyStories is particularly uncertain."
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "summary": [
+    {
+      "tokenizer": "TinyStories-10K",
+      "corpus": "TinyStories",
+      "documents": 10,
+      "bytes": 8733,
+      "tokens": 2106,
+      "bytes_per_token": 4.146723646723647,
+      "encode_seconds": 0.01740915,
+      "bytes_per_second": 501632.7620820085
+    },
+    {
+      "tokenizer": "TinyStories-10K",
+      "corpus": "OpenWebText",
+      "documents": 10,
+      "bytes": 32949,
+      "tokens": 9866,
+      "bytes_per_token": 3.3396513277924185,
+      "encode_seconds": 0.07022471599999999,
+      "bytes_per_second": 469193.7807195974
+    },
+    {
+      "tokenizer": "OpenWebText-10K",
+      "corpus": "TinyStories",
+      "documents": 10,
+      "bytes": 8733,
+      "tokens": 2338,
+      "bytes_per_token": 3.7352437981180495,
+      "encode_seconds": 0.018508614,
+      "bytes_per_second": 471834.35777525
+    },
+    {
+      "tokenizer": "OpenWebText-10K",
+      "corpus": "OpenWebText",
+      "documents": 10,
+      "bytes": 32949,
+      "tokens": 8302,
+      "bytes_per_token": 3.9688026981450255,
+      "encode_seconds": 0.074909493,
+      "bytes_per_second": 439850.7943445833
+    },
+    {
+      "tokenizer": "OpenWebText-32K",
+      "corpus": "TinyStories",
+      "documents": 10,
+      "bytes": 8733,
+      "tokens": 2138,
+      "bytes_per_token": 4.084658559401309,
+      "encode_seconds": 0.019077104,
+      "bytes_per_second": 457773.88433800015
+    },
+    {
+      "tokenizer": "OpenWebText-32K",
+      "corpus": "OpenWebText",
+      "documents": 10,
+      "bytes": 32949,
+      "tokens": 7389,
+      "bytes_per_token": 4.459196102314251,
+      "encode_seconds": 0.081613329,
+      "bytes_per_second": 403720.8186912704
+    }
+  ],
+  "ratios": {
+    "TinyStories_equal_capacity_ratio": 0.9007698887938409,
+    "OpenWebText_equal_capacity_ratio": 0.841475775390229,
+    "TinyStories_owt_32k_vs_10k": 1.0935453695042094,
+    "OpenWebText_owt_32k_vs_10k": 1.1235620516984706,
+    "TinyStories_owt32k_vs_tiny10k": 0.9850327408793264,
+    "OpenWebText_tiny10k_vs_owt32k": 0.7489357389012772
+  },
+  "roundtrip_checks_passed": 60,
+  "note": "10 documents per corpus; not a corpus-wide or statistically precise estimate."
+}
