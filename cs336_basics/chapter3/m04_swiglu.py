@@ -1,7 +1,7 @@
 # 04 — SwiGLU FFN | Assignment 1, Version 26.0.3, §3.4.2
 # 历史来源: https://github.com/yza-thu-eiri/msa-lab/blob/494eb5390d87de3fedc2800cb1e76d92fa18f19f/learning_scratch/foundation_f3_feedforward_candidate.py
 # 验收: uv run pytest -k 'test_swiglu or test_silu_matches_pytorch'
-# 04-C 为 AI 提供的 SiLU 复习参考；04-A/B 仍为独立练习。
+# 本轮由 AI 提供复习参考实现；不计为学生独立完成的正式作业。
 # 尚未运行 CS336 测试。完成后自行连接官方 adapters。
 # 旧 F3 保留构造参数保存及 FFN 调用框架；GELU、bias、dropout 及旧投影全部移出。
 
@@ -27,10 +27,10 @@ FFN 输入 (..., d_model)，输出 (..., d_model)。
 线性变换使用 m01 的自定义无 bias Linear，不沿用旧 GELU/Dropout。
 教材允许用 torch.sigmoid 实现 SiLU；不得使用 nn.SiLU 或 F.silu。
 
-MASK 任务
-04-A：建立满足三组权重形状的 FFN 参数结构。
-04-B：按照 SwiGLU 定义完成前向，取代旧 FFN 的两投影 GELU 路径。
-04-C（复习参考已提供）：理解 SiLU，输入、输出形状一致。
+复习任务
+04-A：理解三组权重形状和中间维度。
+04-B：理解两条投影路径及逐元素门控。
+04-C：理解 SiLU，输入、输出形状一致。
 保留了历史 F3 的构造参数及 Module 组织方式。
 
 验收
@@ -42,12 +42,14 @@ tests/adapters.py::run_silu(in_features)
 共同约束（Assignment 1 §1）
 除允许的 nn.Parameter、nn.Module/容器及教材明确许可的初始化等外，
 不使用 torch.nn / torch.nn.functional 的现成组件替代题目实现。
-仅填本文件 MASK；完成对应官方 adapter 后运行测试。
+本文件为复习参考；官方 adapter 尚未完成。
 每份文件可独立阅读；集成模块仍依赖已完成的前置模块。
 """
 
 import torch
 from torch import nn
+
+from .m01_linear import Linear
 
 
 class FeedForward(nn.Module):
@@ -56,12 +58,14 @@ class FeedForward(nn.Module):
         self.d_model = d_model
         self.d_ff = d_ff
 
-        # [MASK 04-A] 按 §3.4.2 建立所需的无 bias 投影，并核对 d_ff 要求。
-        raise NotImplementedError("04-A")
+        self.w1 = Linear(d_model, d_ff)
+        self.w3 = Linear(d_model, d_ff)
+        self.w2 = Linear(d_ff, d_model)
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        # [MASK 04-B] 完成 SwiGLU 前向计算；旧 GELU 路径与目标不一致。
-        raise NotImplementedError("04-B")
+        gate = silu(self.w1(x))
+        value = self.w3(x)
+        return self.w2(gate * value)
 
 
 def silu(x: torch.Tensor) -> torch.Tensor:
