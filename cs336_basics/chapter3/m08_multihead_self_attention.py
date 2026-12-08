@@ -1,9 +1,9 @@
 # 08 — Causal Multi-Head Self-Attention | Assignment 1, Version 26.0.3, §3.4.5
 # 历史来源: https://github.com/yza-thu-eiri/msa-lab/blob/494eb5390d87de3fedc2800cb1e76d92fa18f19f/learning_scratch/foundation_f2_attention_candidate.py
 # 验收: uv run pytest -k test_multihead_self_attention
-# 历史实现中的相容部分保留；[MASK] 是本人独立完成的差异。
+# 学生复习 MHA 计算主线，AI 补充接口与张量操作；不计为独立编码作业。
 # 尚未运行 CS336 测试。完成后自行连接官方 adapters。
-# 旧 F2 的 Q/K/V 投影及 view、输出合并/投影逻辑保留。属性 n_q_heads/n_kv_heads/head_dim 与 q_proj/k_proj/v_proj/o_proj 是历史命名。
+# 复用旧 F2 的投影、拆分 head、合并及输出投影思路；普通 MHA 使用相同 head 数。
 
 """
 Problem (multihead_self_attention) — 5 分 | §3.4.5, pp.25–26
@@ -34,13 +34,9 @@ Q/K/V 应按全部 head 批量计算，总共三个投影矩阵乘法；
 RoPE 维度为 d_model//num_heads；token_positions 为可选位置输入。
 不要使用内置 MultiheadAttention 或内置 SDPA。
 
-MASK 任务
-08-A：把历史 GQA 构造调整为 MHA，建立属性、四组投影及可选 RoPE。
-08-B：处理 m07/m05 所需布局、因果 mask 及旋转，获得
-attention_result，形状 (B,T,H,D)，以供保留的旧合并逻辑使用。
-已保留历史 F2 的投影、view、输出合并及输出投影逻辑。
-历史 n_q_heads、n_kv_heads 等属性名仍被保留代码引用；
-完成构造时须检查一致性。
+复习任务
+08-A：理解四组自定义 Linear、相同 head 数及可选 RoPE。
+08-B：理解拆分 head、转置、位置广播、因果掩码及输出恢复。
 
 验收
 tests/adapters.py::run_multihead_self_attention(
@@ -55,53 +51,59 @@ tests/adapters.py::run_multihead_self_attention_with_rope(
 共同约束（Assignment 1 §1）
 除允许的 nn.Parameter、nn.Module/容器及教材明确许可的初始化等外，
 不使用 torch.nn / torch.nn.functional 的现成组件替代题目实现。
-仅填本文件 MASK；完成对应官方 adapter 后运行测试。
+本文件为复习参考；官方 adapter 尚未完成。
 每份文件可独立阅读；集成模块仍依赖已完成的前置模块。
 """
 
 import torch
 from torch import nn
 
+from .m01_linear import Linear
+from .m05_rope import RotaryPositionalEmbedding
+from .m07_scaled_dot_product_attention import scaled_dot_product_attention
+
 
 class CausalMultiHeadSelfAttention(nn.Module):
     def __init__(self, d_model: int, num_heads: int, max_seq_len=None, theta=None):
         super().__init__()
         self.d_model = d_model
-        # [MASK 08-A] 将旧 GQA 构造改为 MHA：设置 head 属性，用 m01 建立 Q/K/V/O 投影，处理可选 RoPE。
-        raise NotImplementedError("08-A")
+        self.num_heads = num_heads
+        self.head_dim = d_model // num_heads
+
+        # 普通 MHA：Q、K、V、O 的权重均为 [d_model, d_model]。
+        self.q_proj = Linear(d_model, d_model)
+        self.k_proj = Linear(d_model, d_model)
+        self.v_proj = Linear(d_model, d_model)
+        self.o_proj = Linear(d_model, d_model)
+
+        self.rope = (
+            RotaryPositionalEmbedding(theta, self.head_dim, max_seq_len)
+            if theta is not None else None
+        )
 
     def forward(self, x_attn: torch.Tensor, token_positions: torch.Tensor | None = None) -> torch.Tensor:
-        batch_size, sequence_length, _ = x_attn.shape
+        sequence_length = x_attn.shape[-2]
 
-        q = self.q_proj(x_attn).view(
-            batch_size,
-            sequence_length,
-            self.n_q_heads,
-            self.head_dim,
-        )
+        # [..., T, d_model] -> [..., T, H, d_head] -> [..., H, T, d_head]
+        head_shape = (*x_attn.shape[:-1], self.num_heads, self.head_dim)
+        q = self.q_proj(x_attn).reshape(head_shape).transpose(-3, -2)
+        k = self.k_proj(x_attn).reshape(head_shape).transpose(-3, -2)
+        v = self.v_proj(x_attn).reshape(head_shape).transpose(-3, -2)
 
-        k = self.k_proj(x_attn).view(
-            batch_size,
-            sequence_length,
-            self.n_kv_heads,
-            self.head_dim,
-        )
+        # 只旋转 Q/K；插入长度为 1 的 head 轴，供所有 head 广播。
+        positions = torch.arange(sequence_length, device=x_attn.device)
+        if self.rope is not None:
+            if token_positions is None:
+                token_positions = positions
+            token_positions = token_positions.unsqueeze(-2)
+            q = self.rope(q, token_positions)
+            k = self.rope(k, token_positions)
 
-        v = self.v_proj(x_attn).view(
-            batch_size,
-            sequence_length,
-            self.n_kv_heads,
-            self.head_dim,
-        )
+        # [T, T]，每个 query 只允许访问当前及此前的 key。
+        mask = positions[:, None] >= positions[None, :]
 
-        # [MASK 08-B] 适配 m05/m07 的输入布局、因果 mask 和可选 RoPE；得到 [B,T,Hq,D] 的 attention_result。
-        raise NotImplementedError("08-B")
+        attention_result = scaled_dot_product_attention(q, k, v, mask)
 
-        output = attention_result.reshape(
-            batch_size,
-            sequence_length,
-            self.n_q_heads * self.head_dim,
-        )
-
-        attn_out = self.o_proj(output)
-        return attn_out
+        # [..., H, T, d_head] -> [..., T, H, d_head] -> [..., T, d_model]
+        output = attention_result.transpose(-3, -2).flatten(-2)
+        return self.o_proj(output)
