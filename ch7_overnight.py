@@ -211,8 +211,8 @@ if MODE=='preflight':
 if (ROOT/'DONE').exists() or (ROOT/'run_started.json').exists(): sys.exit('Run already started; use a fresh ROOT')
 pre=json.loads((ROOT/'preflight_summary.json').read_text())
 if not all(pre[k]['status']=='completed' for k in ('base_gpu0','base_gpu1')): sys.exit('Baseline preflight failed')
-write_json(ROOT/'run_started.json',{'started':datetime.now().isoformat(),'budget_hours':11,'hard_cap_hours':11.5})
-start=time.monotonic(); soft=start+11*3600; hard=start+11.5*3600
+write_json(ROOT/'run_started.json',{'started':datetime.now().isoformat(),'budget_hours':11,'estimated_overrun_allowance_hours':0.5,'active_jobs_policy':'finish naturally; no hard deadline'})
+start=time.monotonic(); soft=start+11*3600
 monfile=(ROOT/'gpu.csv').open('w')
 mon=subprocess.Popen(['nvidia-smi','--query-gpu=timestamp,index,utilization.gpu,memory.used,memory.free,temperature.gpu,power.draw,clocks.sm,clocks.mem','--format=csv','-l','30'],stdout=monfile,stderr=subprocess.STDOUT)
 results=[]
@@ -220,7 +220,7 @@ try:
     # Long-run LR comparison first; choose finite completed winner for the rest.
     base=[job('ts_full_lr_1e-3',lr=.001),job('ts_full_lr_3e-3',lr=.003)]
     def base_run(g):
-        r=run_job(g,base[g],ROOT,hard)
+        r=run_job(g,base[g],ROOT)
         if r['status']=='completed': generate(g,base[g],ROOT)
         return r
     results.extend(parallel(lambda:base_run(0),lambda:base_run(1)))
@@ -246,10 +246,11 @@ try:
         while True:
             with LOCK:
                 left=soft-time.monotonic()
-                index=next((i for i,j in enumerate(q) if eligible(j) and j['hours']*3600 <= left+600),None)
+                if left <= 0: return
+                index=next((i for i,j in enumerate(q) if eligible(j) and j['hours']*3600 <= left+1800),None)
                 if index is None: return
                 j=q.pop(index)
-            r=run_job(gpu,j,ROOT,hard)
+            r=run_job(gpu,j,ROOT)
             if j['dataset']=='owt' and r['status']=='completed': generate(gpu,j,ROOT)
             with LOCK:
                 results.append(r)
