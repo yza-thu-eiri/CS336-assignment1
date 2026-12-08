@@ -66,8 +66,8 @@ def say(msg):
         print(datetime.now().isoformat(timespec='seconds'), msg, flush=True)
 
 
-def job(name, lr=.001, batch=32, tokens=FULL, variant='base', dataset='tinystories', seed=336, hours=1.75):
-    return dict(name=name, lr=lr, batch=batch, tokens=tokens, variant=variant, dataset=dataset, seed=seed, hours=hours)
+def job(name, lr=.001, batch=32, tokens=FULL, variant='base', dataset='tinystories', seed=336, hours=1.75, context=256, warmup_fraction=.1, select_lr=False):
+    return dict(name=name, lr=lr, batch=batch, tokens=tokens, variant=variant, dataset=dataset, seed=seed, hours=hours, context=context, warmup_fraction=warmup_fraction, select_lr=select_lr)
 
 
 def rows(path):
@@ -100,23 +100,24 @@ def run_job(gpu, j, parent, deadline=None, smoke=False):
     d = parent / j['name']
     d.mkdir(parents=True, exist_ok=False)
     b, lr, dataset, variant = j['batch'], j['lr'], j['dataset'], j['variant']
-    n = 3 if smoke else j['tokens'] // (b*T)
+    t = j['context']
+    n = 3 if smoke else j['tokens'] // (b*t)
     vocab = 32000 if dataset == 'owt' else 10000
-    eval_interval = n if smoke else max(1, n//10) if j['tokens'] <= SHORT else max(1, 8_192_000//(b*T))
+    eval_interval = n if smoke else max(1, n//10) if j['tokens'] <= SHORT else max(1, 8_192_000//(b*t))
     # Match validation token count (262,144) across batch sizes.
-    eval_batches = 1 if smoke else max(1, 1024//b)
+    eval_batches = 1 if smoke else max(1, 262_144//(b*t))
     cmd = [sys.executable, '-u', str(SCRIPT), 'train', variant,
            '--train-data', f'data/tokenized/{dataset}_train.npy', '--val-data', f'data/tokenized/{dataset}_valid.npy',
            '--checkpoint', str(d/'checkpoint.pt'), '--log-dir', str(d), '--device', 'cuda:0',
            '--seed', str(j['seed']), '--vocab-size', str(vocab), '--d-ff', '2048' if variant=='silu' else '1344',
-           '--batch-size', str(b), '--steps', str(n), '--max-lr', str(lr), '--min-lr', str(lr/10),
-           '--warmup-iters', str(1 if smoke else min(n-2, max(1, n//10))),
+           '--batch-size', str(b), '--context-length', str(t), '--steps', str(n), '--max-lr', str(lr), '--min-lr', str(lr/10),
+           '--warmup-iters', str(1 if smoke else min(n-2, max(0, int(n*j['warmup_fraction'])))),
            '--log-interval', str(1 if smoke else max(1, n//200)), '--eval-interval', str(eval_interval),
            '--eval-batches', str(eval_batches), '--checkpoint-interval', str(n if smoke else max(1, n//4))]
     env = dict(os.environ, CUDA_DEVICE_ORDER="PCI_BUS_ID", CUDA_VISIBLE_DEVICES=str(gpu))
-    record = dict(**j, gpu=gpu, steps=n, actual_tokens=n*b*T, vocab_size=vocab, cmd=cmd)
+    record = dict(**j, gpu=gpu, steps=n, actual_tokens=n*b*t, vocab_size=vocab, cmd=cmd)
     write_json(d/'experiment.json', record)
-    need = max(4096, 4096 + b*160) if dataset=='tinystories' else 18000
+    need = max(4096, 4096 + math.ceil(b*t/256*160*max(1,t/256))) if dataset=='tinystories' else 18000
     start = time.monotonic()
     status, rc = 'failed', None
     try:
@@ -193,8 +194,8 @@ if MODE=='preflight':
     shutil.copy2(SCRIPT, ROOT/'runner.py')
     write_json(ROOT/'environment.json', {'git_commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(), 'python':sys.executable, 'git_status':subprocess.check_output(['git','status','--short'],text=True), 'gpu':subprocess.check_output(['nvidia-smi'],text=True)})
     p=ROOT/'preflight'; p.mkdir()
-    groups = [[job('base_gpu0'),job('nonorm',variant='nonorm'),job('postnorm',variant='postnorm'),job('nope',variant='nope'),job('silu',variant='silu')],
-              [job('base_gpu1'),job('batch1',batch=1),job('batch8',batch=8),job('batch16',batch=16),job('batch64',batch=64),job('batch128',batch=128),job('owt',dataset='owt')]]
+    groups = [[job('base_gpu0'),job('nonorm',variant='nonorm'),job('postnorm',variant='postnorm'),job('nope',variant='nope'),job('silu',variant='silu'),job('context128',batch=64,context=128)],
+              [job('base_gpu1'),job('batch1',batch=1),job('batch8',batch=8),job('batch16',batch=16),job('batch64',batch=64),job('batch128',batch=128),job('owt',dataset='owt'),job('context512',batch=16,context=512)]]
     def check(gpu):
         out=[]
         for j in groups[gpu]:
@@ -211,8 +212,8 @@ if MODE=='preflight':
 if (ROOT/'DONE').exists() or (ROOT/'run_started.json').exists(): sys.exit('Run already started; use a fresh ROOT')
 pre=json.loads((ROOT/'preflight_summary.json').read_text())
 if not all(pre[k]['status']=='completed' for k in ('base_gpu0','base_gpu1')): sys.exit('Baseline preflight failed')
-write_json(ROOT/'run_started.json',{'started':datetime.now().isoformat(),'budget_hours':11,'estimated_overrun_allowance_hours':0.5,'active_jobs_policy':'finish naturally; no hard deadline'})
-start=time.monotonic(); soft=start+11*3600
+write_json(ROOT/'run_started.json',{'started':datetime.now().isoformat(),'budget_hours':16,'estimated_overrun_allowance_hours':0.5,'active_jobs_policy':'finish naturally; no hard deadline'})
+start=time.monotonic(); soft=start+16*3600
 monfile=(ROOT/'gpu.csv').open('w')
 mon=subprocess.Popen(['nvidia-smi','--query-gpu=timestamp,index,utilization.gpu,memory.used,memory.free,temperature.gpu,power.draw,clocks.sm,clocks.mem','--format=csv','-l','30'],stdout=monfile,stderr=subprocess.STDOUT)
 results=[]
@@ -235,21 +236,47 @@ try:
        job('owt_full',best,dataset='owt',hours=3.4),
        job('ablation_nonorm',best,variant='nonorm'),job('ablation_postnorm',best,variant='postnorm'),job('ablation_nope',best,variant='nope'),job('ablation_silu',best,variant='silu'),job('ablation_nonorm_low_lr',.0003,variant='nonorm'),
        *[job(f'batch_short_{b}',best,batch=b,tokens=SHORT,hours={1:.65,8:.12,16:.08,32:.06,64:.08,128:.10}[b]) for b in (1,8,16,32,64,128)],
-       job('batch_full_64',best,batch=64,hours=1.75),job('batch_full_128',best,batch=128,hours=1.85),job('batch_full_16',best,batch=16,hours=1.85),job('ts_full_lr_2e-3',.002,hours=1.75),
-       *[job(f'replicate_{s}_lr_{lr}',lr,tokens=MED,seed=s,hours=.26) for s in (337,338,339,340) for lr in (.001,.003)]]
+       *[job(f'batch_tune_{b}_{tag}',best*factor,batch=b,tokens=SHORT,hours=.12)
+         for b in (16,64,128) for tag,factor in (('half',.5),('double',2.))],
+       job('batch_full_64',best,batch=64,hours=1.75,select_lr=True),
+       job('batch_full_128',best,batch=128,hours=1.85,select_lr=True),
+       job('batch_full_16',best,batch=16,hours=1.85,select_lr=True),
+       job('context_full_128',best,batch=64,context=128,hours=1.9),
+       job('context_full_512',best,batch=16,context=512,hours=2.3),
+       job('ts_full_lr_2e-3',.002,hours=1.75),
+       *[job(f'warmup_{tag}',best,tokens=MED,warmup_fraction=fraction,hours=.30)
+         for tag,fraction in (('zero',0.),('1pct',.01),('10pct',.10),('20pct',.20))],
+       job('batch_fixed_lr_full_64',best,batch=64,hours=1.75),
+       job('batch_fixed_lr_full_128',best,batch=128,hours=1.85),
+       *[job(f'replicate_{s}_lr_{lr}',lr,tokens=MED,seed=s,hours=.30) for s in (337,338) for lr in (.001,.003)]]
     def eligible(j):
-        k='owt' if j['dataset']=='owt' else j['variant'] if j['variant']!='base' else 'batch'+str(j['batch']) if j['batch']!=32 else 'base_gpu0'
+        k='owt' if j['dataset']=='owt' else j['variant'] if j['variant']!='base' else 'context'+str(j['context']) if j['context']!=256 else 'batch'+str(j['batch']) if j['batch']!=32 else 'base_gpu0'
         return pre.get(k,{}).get('status')=='completed'
     write_json(ROOT/'queue.json',q)
     skipped=[]
+    # A tuned full run waits until all eligible short runs for its batch have ended.
+    lookup = {j['name']: dict(j) for j in q}
+    def lr_candidates(j):
+        b=j['batch']
+        return [f'batch_short_{b}',f'batch_tune_{b}_half',f'batch_tune_{b}_double']
+    def ready(j):
+        if not j['select_lr']: return True
+        ended={r['name'] for r in results}
+        return all(name in ended or not eligible(lookup[name]) for name in lr_candidates(j))
     def worker(gpu):
         while True:
             with LOCK:
                 left=soft-time.monotonic()
                 if left <= 0: return
-                index=next((i for i,j in enumerate(q) if eligible(j) and j['hours']*3600 <= left+1800),None)
+                index=next((i for i,j in enumerate(q) if eligible(j) and ready(j) and j['hours']*3600 <= left+1800),None)
                 if index is None: return
                 j=q.pop(index)
+                if j['select_lr']:
+                    candidates=[r for r in results if r['name'] in lr_candidates(j) and r['status']=='completed' and r['final_val_loss'] is not None]
+                    if candidates:
+                        winner=min(candidates,key=lambda r:r['final_val_loss'])
+                        j=dict(j,lr=lookup[winner['name']]['lr'])
+                        j['lr_selected_from']=winner['name']
             r=run_job(gpu,j,ROOT)
             if j['dataset']=='owt' and r['status']=='completed': generate(gpu,j,ROOT)
             with LOCK:
