@@ -1,7 +1,7 @@
 # 01 — Linear & Parameter Initialization | Assignment 1, Version 26.0.3, §3.3.1–3.3.2
 # 历史来源: https://github.com/yza-thu-eiri/Infra/blob/master/phase1_training_principle/03_micrograd_rewrite.py
 # 验收: uv run pytest -k test_linear
-# 历史实现中的相容部分保留；[MASK] 是本人独立完成的差异。
+# 本轮由 AI 提供复习参考实现；不计为学生独立完成的正式作业。
 # 尚未运行 CS336 测试。完成后自行连接官方 adapters。
 # 历史 Micrograd 为标量计算；旧张量级模型调用内置 Linear。没有可原样迁移的自定义张量级 Linear。
 
@@ -27,9 +27,9 @@ W 的形状为 (out_features, in_features)，存储 W 而非 W 的转置。
 教材明确指定 torch.nn.init.trunc_normal_。
 禁止使用 nn.Linear 或 nn.functional.linear。
 
-MASK 任务
-01-A：构造满足权重方向、初始化、参数注册和设备/精度要求的 W。
-01-B：按数学定义完成任意前导批次维度的无偏置前向变换。
+复习任务
+01-A：理解权重方向、初始化、参数注册和设备/精度处理。
+01-B：理解任意前导批次维度的无偏置前向变换。
 已提供官方推荐接口；旧 Micrograd 的标量运算不能直接作为张量级实现。
 
 验收
@@ -42,7 +42,7 @@ tests/test_model.py::test_linear 比较输出快照。
 共同约束（Assignment 1 §1）
 除允许的 nn.Parameter、nn.Module/容器及教材明确许可的初始化等外，
 不使用 torch.nn / torch.nn.functional 的现成组件替代题目实现。
-仅填本文件 MASK；完成对应官方 adapter 后运行测试。
+本文件为复习参考；官方 adapter 尚未完成。
 每份文件可独立阅读；集成模块仍依赖已完成的前置模块。
 """
 
@@ -53,9 +53,20 @@ from torch import nn
 class Linear(nn.Module):
     def __init__(self, in_features, out_features, device=None, dtype=None):
         super().__init__()
-        # [MASK 01-A] 按 §3.3.1–3.3.2 创建、注册并初始化权重，处理 device/dtype。
-        raise NotImplementedError("01-A")
+        self.in_features = in_features
+        self.out_features = out_features
+
+        # 保存 W，而非 W.T；nn.Parameter 使权重注册为可训练参数。
+        self.weight = nn.Parameter(
+            torch.empty(out_features, in_features, device=device, dtype=dtype)
+        )
+
+        # 教材给定的是方差；trunc_normal_ 的 std 参数需要标准差。
+        std = (2.0 / (in_features + out_features)) ** 0.5
+        nn.init.trunc_normal_(
+            self.weight, mean=0.0, std=std, a=-3 * std, b=3 * std
+        )
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        # [MASK 01-B] 实现官方要求的批量线性变换，使用存储的 W，不含 bias。
-        raise NotImplementedError("01-B")
+        # (..., d_in) × (d_in, d_out) -> (..., d_out)
+        return x @ self.weight.T
