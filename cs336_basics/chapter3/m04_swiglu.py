@@ -1,7 +1,7 @@
 # 04 — SwiGLU FFN | Assignment 1, Version 26.0.3, §3.4.2
 # 历史来源: https://github.com/yza-thu-eiri/msa-lab/blob/494eb5390d87de3fedc2800cb1e76d92fa18f19f/learning_scratch/foundation_f3_feedforward_candidate.py
 # 验收: uv run pytest -k 'test_swiglu or test_silu_matches_pytorch'
-# 历史实现中的相容部分保留；[MASK] 是本人独立完成的差异。
+# 04-C 为 AI 提供的 SiLU 复习参考；04-A/B 仍为独立练习。
 # 尚未运行 CS336 测试。完成后自行连接官方 adapters。
 # 旧 F3 保留构造参数保存及 FFN 调用框架；GELU、bias、dropout 及旧投影全部移出。
 
@@ -30,7 +30,7 @@ FFN 输入 (..., d_model)，输出 (..., d_model)。
 MASK 任务
 04-A：建立满足三组权重形状的 FFN 参数结构。
 04-B：按照 SwiGLU 定义完成前向，取代旧 FFN 的两投影 GELU 路径。
-04-C：独立实现 SiLU，输入、输出形状一致。
+04-C（复习参考已提供）：理解 SiLU，输入、输出形状一致。
 保留了历史 F3 的构造参数及 Module 组织方式。
 
 验收
@@ -65,5 +65,5 @@ class FeedForward(nn.Module):
 
 
 def silu(x: torch.Tensor) -> torch.Tensor:
-    # [MASK 04-C] 完成独立 SiLU，满足 test_silu_matches_pytorch。
-    raise NotImplementedError("04-C")
+    # SiLU: 逐元素激活，不改变形状，无可学习参数。
+    return x * torch.sigmoid(x)
