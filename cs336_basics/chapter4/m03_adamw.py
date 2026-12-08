@@ -1,10 +1,3 @@
-"""CS336 Assignment 1, Section 4.3: AdamW (Algorithm 1).
-
-Fill-in exercise: AI supplied the optimizer scaffolding; student completes
-the API arguments, state initialization, and core mathematical operations.
-Replace every executable ... before running the official test.
-"""
-
 import math
 from collections.abc import Callable
 import torch
@@ -25,8 +18,8 @@ class AdamW(torch.optim.Optimizer):
             "eps": eps,
             "weight_decay": weight_decay,
         }
-        # TODO 1: register the parameters and default hyperparameters.
-        super().__init__(..., ...)
+
+        super().__init__(params, defaults)
 
     @torch.no_grad()
     def step(self, closure: Callable | None = None):
@@ -45,35 +38,36 @@ class AdamW(torch.optim.Optimizer):
                 if p.grad is None:
                     continue
 
-                # TODO 2: get the current gradient and per-parameter state.
-                g = ...
-                state = self.state[...]
+                g = p.grad
+                state = self.state[p]
 
                 if len(state) == 0:
-                    # TODO 3: initialize the step counter and both moments.
-                    state["t"] = ...
-                    state["m"] = ...
-                    state["v"] = ...
+                    state["t"] = 0
+                    state["m"] = torch.zeros_like(p)
+                    state["v"] = torch.zeros_like(p)
 
-                # TODO 4: advance the step counter (Algorithm 1 starts at t=1).
-                state["t"] = ...
+                state["t"] += 1
+
                 t = state["t"]
                 m = state["m"]
                 v = state["v"]
 
-                # TODO 5: compute the bias-corrected learning rate.
-                alpha_t = ...
+                # TODO 1: 修正学习率
+                alpha_t = lr * math.sqrt(1-beta2 ** t) / (1 - beta1 ** t)
 
-                # TODO 6: decoupled weight decay (in-place on p).
-                p.sub_(...)
+                # TODO 2: 权重衰减
+                p.sub_(lr * weight_decay * p)
 
-                # TODO 7: update the first and second moment estimates.
-                m = ...
-                v = ...
+                # TODO 3: 一阶矩
+                m = beta1 * m + (1 - beta1) * g
+
+                # TODO 4: 二阶矩
+                v = beta2 * v + (1 - beta2) * g ** 2
+
                 state["m"] = m
                 state["v"] = v
 
-                # TODO 8: apply the moment-adjusted parameter update in-place.
-                p.sub_(...)
+                # TODO 5: 参数更新
+                p.sub_(alpha_t * m / (v.sqrt() + eps))
 
         return loss
