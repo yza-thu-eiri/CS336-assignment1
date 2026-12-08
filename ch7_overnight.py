@@ -13,6 +13,7 @@ sys.path.insert(0, str(REPO))
 if len(sys.argv) > 1 and sys.argv[1] == 'train':
     variant = sys.argv[2]
     sys.argv = [str(SCRIPT)] + sys.argv[3:]
+    import torch
     from torch import nn
     import numpy as np
     from cs336_basics.chapter5 import m03_train as train
@@ -20,6 +21,8 @@ if len(sys.argv) > 1 and sys.argv[1] == 'train':
     from cs336_basics.chapter3.m01_linear import Linear
     from cs336_basics.chapter3.m04_swiglu import silu
     original = train.TransformerLM
+    if variant == 'matmul_high':
+        torch.set_float32_matmul_precision('high')
     if variant == 'silu':
         class SiLUFFN(nn.Module):
             def __init__(self, d_model, d_ff):
@@ -205,7 +208,7 @@ if MODE=='preflight':
     shutil.copy2(SCRIPT, ROOT/'runner.py')
     write_json(ROOT/'environment.json', {'git_commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(), 'python':sys.executable, 'git_status':subprocess.check_output(['git','status','--short'],text=True), 'gpu':subprocess.check_output(['nvidia-smi'],text=True)})
     p=ROOT/'preflight'; p.mkdir()
-    groups = [[job('base_gpu0'),job('nonorm',variant='nonorm'),job('postnorm',variant='postnorm'),job('nope',variant='nope'),job('silu',variant='silu'),job('context128',batch=64,context=128)],
+    groups = [[job('base_gpu0'),job('nonorm',variant='nonorm'),job('postnorm',variant='postnorm'),job('nope',variant='nope'),job('silu',variant='silu'),job('context128',batch=64,context=128),job('matmul_high',variant='matmul_high')],
               [job('base_gpu1'),job('batch1',batch=1),job('batch8',batch=8),job('batch16',batch=16),job('batch64',batch=64),job('batch128',batch=128),job('owt',dataset='owt'),job('context512',batch=16,context=512)]]
     def check(gpu):
         out=[]
@@ -257,6 +260,7 @@ try:
        job('ts_full_lr_2e-3',.002,hours=1.75),
        *[job(f'warmup_{tag}',best,tokens=MED,warmup_fraction=fraction,hours=.30)
          for tag,fraction in (('zero',0.),('1pct',.01),('10pct',.10),('20pct',.20))],
+       job('precision_high_medium',best,tokens=MED,variant='matmul_high',hours=.30),
        job('batch_fixed_lr_full_64',best,batch=64,hours=1.75),
        job('batch_fixed_lr_full_128',best,batch=128,hours=1.85),
        *[job(f'replicate_{s}_lr_{lr}',lr,tokens=MED,seed=s,hours=.30) for s in (337,338) for lr in (.001,.003)]]
