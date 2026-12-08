@@ -10,18 +10,18 @@ import torch
 def cross_entropy(logits: torch.Tensor, targets: torch.Tensor) -> torch.Tensor:
     """Compute mean cross-entropy from logits (..., vocab_size) and targets (...)."""
     # 1. Maximum logit for each example; preserve broadcastability.
-    max_logits = logits.amax(dim=..., keepdim=...)
+    max_logits = logits.amax(dim=-1, keepdim=True)
     shifted_logits = logits - max_logits
 
     # 2. Sum exponentials over the vocabulary.
-    exp_sum = shifted_logits.exp().sum(dim=...)
+    exp_sum = shifted_logits.exp().sum(dim=-1)
 
     # 3. Select the shifted logit for each target token.
     target_logits = torch.gather(
         shifted_logits,
-        dim=...,
-        index=targets.unsqueeze(...),
-    ).squeeze(...)
+        dim=-1,
+        index=targets.unsqueeze(-1),
+    ).squeeze(-1)
 
     # 4. Compute the loss at each position, then average.
     loss = exp_sum.log() - target_logits
