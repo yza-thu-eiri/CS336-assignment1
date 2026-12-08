@@ -14,6 +14,7 @@ if len(sys.argv) > 1 and sys.argv[1] == 'train':
     variant = sys.argv[2]
     sys.argv = [str(SCRIPT)] + sys.argv[3:]
     from torch import nn
+    import numpy as np
     from cs336_basics.chapter5 import m03_train as train
     from cs336_basics.chapter3 import m09_transformer_block as block
     from cs336_basics.chapter3.m01_linear import Linear
@@ -43,6 +44,16 @@ if len(sys.argv) > 1 and sys.argv[1] == 'train':
             m.final_norm = nn.Identity()
         return m
     train.TransformerLM = make_model
+    # Evaluate a fixed, independently seeded sample; restore the training RNG.
+    original_evaluate = train.evaluate
+    def fixed_evaluate(model, dataset, args):
+        state = np.random.get_state()
+        try:
+            np.random.seed(20261208)
+            return original_evaluate(model, dataset, args)
+        finally:
+            np.random.set_state(state)
+    train.evaluate = fixed_evaluate
     train.main()
     sys.exit(0)
 
@@ -115,7 +126,7 @@ def run_job(gpu, j, parent, deadline=None, smoke=False):
            '--log-interval', str(1 if smoke else max(1, n//200)), '--eval-interval', str(eval_interval),
            '--eval-batches', str(eval_batches), '--checkpoint-interval', str(n if smoke else max(1, n//4))]
     env = dict(os.environ, CUDA_DEVICE_ORDER="PCI_BUS_ID", CUDA_VISIBLE_DEVICES=str(gpu))
-    record = dict(**j, gpu=gpu, steps=n, actual_tokens=n*b*t, vocab_size=vocab, cmd=cmd)
+    record = dict(**j, gpu=gpu, steps=n, actual_tokens=n*b*t, vocab_size=vocab, validation_seed=20261208, validation_tokens=eval_batches*b*t, cmd=cmd)
     write_json(d/'experiment.json', record)
     need = max(4096, 4096 + math.ceil(b*t/256*160*max(1,t/256))) if dataset=='tinystories' else 18000
     start = time.monotonic()
@@ -277,13 +288,21 @@ try:
                         winner=min(candidates,key=lambda r:r['final_val_loss'])
                         j=dict(j,lr=lookup[winner['name']]['lr'])
                         j['lr_selected_from']=winner['name']
+                if j['name'].startswith('batch_fixed_lr_full_'):
+                    tuned='batch_full_'+str(j['batch'])
+                    candidates=[r for r in results if r['name']==tuned and r['status']=='completed']
+                    if candidates:
+                        prior=json.loads((ROOT/tuned/'experiment.json').read_text())
+                        if prior['lr']==j['lr']:
+                            skipped.append(dict(**j,reason='identical to completed tuned run'))
+                            continue
             r=run_job(gpu,j,ROOT)
             if j['dataset']=='owt' and r['status']=='completed': generate(gpu,j,ROOT)
             with LOCK:
                 results.append(r)
                 write_json(ROOT/'results.json',results)
     parallel(lambda:worker(0),lambda:worker(1))
-    skipped=[dict(**j,reason='preflight failed' if not eligible(j) else 'remaining time budget') for j in q]
+    skipped.extend(dict(**j,reason='preflight failed' if not eligible(j) else 'remaining time budget or dependencies') for j in q)
     write_json(ROOT/'results.json',results)
     write_json(ROOT/'skipped.json',skipped)
     (ROOT/'DONE').write_text('Queue ended; see results.json and skipped.json\n')
