@@ -16,6 +16,10 @@
 | BS-01 | Batch 越大 evaluation 耗时是否越长？ | v4 固定每次 evaluation 为 262144 tokens；短程 B=1/8/16/32/64/128 的 eval duration 中位附近采样值为 5.553/1.386/1.296/1.254/1.221/1.206 秒（取排序后中间索引）。 | 区分单个 eval batch、一次完整 evaluation、总 evaluation 时间；另核对上午讨论的具体实验组及是否固定 eval_batches。 | Partial |
 | BS-02 | Batch 与 LR 应如何共同选择？ | 固定 8.192M tokens 短程实验及部分 batch 的 LR sweep 已有；完整 B=16/32/64/128 的 Max LR 分别为 .0015/.003/.003/.003。 | 区分固定 LR 的 batch 效应与各 batch 调参后的整体表现；比较等 tokens、等 wall time、等 steps 的不同问题。 | Open |
 | BS-03 | full batch 对照中哪些变化属于混杂变量？ | B=16/32/64/128，steps=80000/40000/20000/10000，eval_batches=64/32/16/8，eval_interval=2000/1000/500/250；均 327.68M train tokens、262144 eval tokens/次。B16 LR 不同。 | 记录固定量与由 batch 派生的量；B16 与其他组的 LR 差异无法归因给 batch 本身；固定 LR 对照的实际完成状态需核对。 | Partial |
+| BS-04 | 为什么完整训练中 B=128 后期超过 B=32/64，而短程排名不同？ | 固定 LR=.003，短程 B32/64/128 final loss 2.14468/2.11580/2.28872；完整训练 1.35770/1.33245/1.32801。长程内部也有曲线交叉。 | 区分更新次数、梯度噪声、AdamW 状态、训练预算与 schedule 的影响；同前缀比较和多 seed。 | Open |
+| BS-05 | 硬件吞吐饱和点与优化意义上的 critical batch size 分别在哪里？ | 短程 B32/64/128 吞吐 56207/58174/59360 tokens/s，峰值显存 4679/9073/17869 MiB；未测到显存上限。 | 区分硬件与优化两个概念；必要时 profiling 与更大 batch 的短程边界检查。 | Open |
+| GEN-01 | 文本生成交付是否完成？ | ts_full_lr_1e-3 和 ts_full_lr_3e-3 的 generation_status.txt 均为 SKIP: matching tokenizer pickle files missing。 | 确认原 checkpoint 和匹配 tokenizer 可用后补生成；不凭空构造输出，不需要默认重训。 | Open |
+| NORM-01 | 去掉 RMSNorm 后的训练稳定性边界在哪里？ | nonorm Max LR=.003 在 step 2400 train loss=42966.90625、2800=NaN 后终止，最后有效 val loss=2.35184 at step 2000；Max LR=.0003 完整训练 val loss=1.47415。 | 已证实高 LR 组数值发散，但未确定最优/临界 LR；比较 activation/gradient/update norm 时区分实际 LR 和 Max LR。 | Partial |
 
 ## 外部旁证（2026-12-09）
 
