@@ -1,0 +1,122 @@
+{
+  "base_gpu0": {
+    "name": "base_gpu0",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 8.04,
+    "final_val_loss": 8.448205947875977
+  },
+  "nonorm": {
+    "name": "nonorm",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 12.896190643310547
+  },
+  "postnorm": {
+    "name": "postnorm",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.472040176391602
+  },
+  "nope": {
+    "name": "nope",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.4406156539917
+  },
+  "silu": {
+    "name": "silu",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.33349609375
+  },
+  "context128": {
+    "name": "context128",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.455477714538574
+  },
+  "matmul_high": {
+    "name": "matmul_high",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.44824504852295
+  },
+  "base_gpu1": {
+    "name": "base_gpu1",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 8.04,
+    "final_val_loss": 8.448205947875977
+  },
+  "batch1": {
+    "name": "batch1",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.79790210723877
+  },
+  "batch8": {
+    "name": "batch8",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.547904968261719
+  },
+  "batch16": {
+    "name": "batch16",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.496264457702637
+  },
+  "batch64": {
+    "name": "batch64",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 8.04,
+    "final_val_loss": 8.418876647949219
+  },
+  "batch128": {
+    "name": "batch128",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 8.05,
+    "final_val_loss": 8.415513038635254
+  },
+  "owt": {
+    "name": "owt",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 8.04,
+    "final_val_loss": 10.063785552978516
+  },
+  "context512": {
+    "name": "context512",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.452983856201172
+  }
+}

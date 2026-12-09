@@ -1,0 +1,8 @@
+{
+  "name": "matmul_high",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 6.04,
+  "final_val_loss": 8.44824504852295
+}

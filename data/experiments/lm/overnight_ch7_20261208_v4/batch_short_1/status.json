@@ -1,0 +1,8 @@
+{
+  "name": "batch_short_1",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 1530.29,
+  "final_val_loss": 3.012333513237536
+}

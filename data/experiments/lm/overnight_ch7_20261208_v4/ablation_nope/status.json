@@ -1,0 +1,8 @@
+{
+  "name": "ablation_nope",
+  "gpu": 1,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 5060.97,
+  "final_val_loss": 1.4184247180819511
+}

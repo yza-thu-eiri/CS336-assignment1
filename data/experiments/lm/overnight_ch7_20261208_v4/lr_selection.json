@@ -1,0 +1,22 @@
+{
+  "selected_lr": 0.003,
+  "reason": "lowest final loss among completed full runs; fallback to S01 0.001 if neither completed",
+  "full_results": [
+    {
+      "name": "ts_full_lr_1e-3",
+      "gpu": 0,
+      "status": "completed",
+      "returncode": 0,
+      "seconds": 5290.99,
+      "final_val_loss": 1.3743891566991806
+    },
+    {
+      "name": "ts_full_lr_3e-3",
+      "gpu": 1,
+      "status": "completed",
+      "returncode": 0,
+      "seconds": 5281.0,
+      "final_val_loss": 1.357696607708931
+    }
+  ]
+}

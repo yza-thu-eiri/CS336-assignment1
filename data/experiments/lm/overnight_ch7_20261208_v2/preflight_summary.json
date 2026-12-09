@@ -1,0 +1,98 @@
+{
+  "base_gpu0": {
+    "name": "base_gpu0",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.464205741882324
+  },
+  "nonorm": {
+    "name": "nonorm",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 8.04,
+    "final_val_loss": 12.109282493591309
+  },
+  "postnorm": {
+    "name": "postnorm",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.484496116638184
+  },
+  "nope": {
+    "name": "nope",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.03,
+    "final_val_loss": 8.456121444702148
+  },
+  "silu": {
+    "name": "silu",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.342466354370117
+  },
+  "base_gpu1": {
+    "name": "base_gpu1",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.464205741882324
+  },
+  "batch1": {
+    "name": "batch1",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.790155410766602
+  },
+  "batch8": {
+    "name": "batch8",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.07,
+    "final_val_loss": 8.55585765838623
+  },
+  "batch16": {
+    "name": "batch16",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.494283676147461
+  },
+  "batch64": {
+    "name": "batch64",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 6.04,
+    "final_val_loss": 8.427759170532227
+  },
+  "batch128": {
+    "name": "batch128",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 8.04,
+    "final_val_loss": 8.425997734069824
+  },
+  "owt": {
+    "name": "owt",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 8.04,
+    "final_val_loss": 10.046159744262695
+  }
+}

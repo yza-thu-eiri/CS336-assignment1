@@ -1,0 +1,8 @@
+{
+  "name": "batch128",
+  "gpu": 1,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 8.05,
+  "final_val_loss": 8.415513038635254
+}

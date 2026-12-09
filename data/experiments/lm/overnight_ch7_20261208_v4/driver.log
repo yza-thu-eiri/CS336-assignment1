@@ -1,0 +1,66 @@
+2026-12-08T22:58:53 START GPU1 ts_full_lr_3e-3 steps=40000
+2026-12-08T22:58:53 START GPU0 ts_full_lr_1e-3 steps=40000
+2026-12-09T00:26:54 END {'name': 'ts_full_lr_3e-3', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 5281.0, 'final_val_loss': 1.357696607708931}
+2026-12-09T00:27:04 END {'name': 'ts_full_lr_1e-3', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 5290.99, 'final_val_loss': 1.3743891566991806}
+2026-12-09T00:27:04 START GPU1 stability_3e-2 steps=1000
+2026-12-09T00:27:04 START GPU0 stability_2e-3 steps=1000
+2026-12-09T00:29:44 END {'name': 'stability_3e-2', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 160.07, 'final_val_loss': 3.669986955821514}
+2026-12-09T00:29:44 END {'name': 'stability_2e-3', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 160.08, 'final_val_loss': 2.0685086473822594}
+2026-12-09T00:29:44 START GPU1 stability_1e-1 steps=1000
+2026-12-09T00:29:44 START GPU0 stability_3e-1 steps=1000
+2026-12-09T00:32:24 END {'name': 'stability_1e-1', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 160.07, 'final_val_loss': 3.9464392215013504}
+2026-12-09T00:32:24 END {'name': 'stability_3e-1', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 160.07, 'final_val_loss': 4.208158358931541}
+2026-12-09T00:32:24 START GPU1 stability_1 steps=1000
+2026-12-09T00:32:24 START GPU0 owt_full steps=40000
+2026-12-09T00:34:54 END {'name': 'stability_1', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 150.07, 'final_val_loss': 4.570488259196281}
+2026-12-09T00:34:54 START GPU1 ablation_nonorm steps=40000
+2026-12-09T00:40:45 END {'name': 'ablation_nonorm', 'gpu': 1, 'status': 'diverged', 'returncode': -15, 'seconds': 350.37, 'final_val_loss': 2.351841986179352}
+2026-12-09T00:40:45 START GPU1 ablation_postnorm steps=40000
+2026-12-09T02:08:46 END {'name': 'ablation_postnorm', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 5280.98, 'final_val_loss': 1.4339536763727665}
+2026-12-09T02:08:46 START GPU1 ablation_nope steps=40000
+2026-12-09T02:35:56 END {'name': 'owt_full', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 7411.39, 'final_val_loss': 4.1331870928406715}
+2026-12-09T02:35:56 START GPU0 ablation_silu steps=40000
+2026-12-09T03:33:07 END {'name': 'ablation_nope', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 5060.97, 'final_val_loss': 1.4184247180819511}
+2026-12-09T03:33:07 START GPU1 ablation_nonorm_low_lr steps=40000
+2026-12-09T04:03:17 END {'name': 'ablation_silu', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 5241.0, 'final_val_loss': 1.3697084672749043}
+2026-12-09T04:03:17 START GPU0 batch_short_1 steps=32000
+2026-12-09T04:28:47 END {'name': 'batch_short_1', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 1530.29, 'final_val_loss': 3.012333513237536}
+2026-12-09T04:28:47 START GPU0 batch_short_8 steps=4000
+2026-12-09T04:32:17 END {'name': 'batch_short_8', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 210.07, 'final_val_loss': 2.5036679320037365}
+2026-12-09T04:32:17 START GPU0 batch_short_16 steps=2000
+2026-12-09T04:35:07 END {'name': 'batch_short_16', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 170.07, 'final_val_loss': 2.3108692206442356}
+2026-12-09T04:35:07 START GPU0 batch_short_32 steps=1000
+2026-12-09T04:37:47 END {'name': 'batch_short_32', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 160.07, 'final_val_loss': 2.144677795469761}
+2026-12-09T04:37:47 START GPU0 batch_short_64 steps=500
+2026-12-09T04:40:17 END {'name': 'batch_short_64', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 150.07, 'final_val_loss': 2.115795910358429}
+2026-12-09T04:40:17 START GPU0 batch_short_128 steps=250
+2026-12-09T04:42:47 END {'name': 'batch_short_128', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 150.07, 'final_val_loss': 2.288721978664398}
+2026-12-09T04:42:47 START GPU0 batch_tune_16_half steps=2000
+2026-12-09T04:45:27 END {'name': 'batch_tune_16_half', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 160.09, 'final_val_loss': 2.0894479658454657}
+2026-12-09T04:45:27 START GPU0 batch_tune_16_double steps=2000
+2026-12-09T04:48:08 END {'name': 'batch_tune_16_double', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 160.06, 'final_val_loss': 2.6428926214575768}
+2026-12-09T04:48:08 START GPU0 batch_tune_64_half steps=500
+2026-12-09T04:50:38 END {'name': 'batch_tune_64_half', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 150.06, 'final_val_loss': 2.17396979033947}
+2026-12-09T04:50:38 START GPU0 batch_tune_64_double steps=500
+2026-12-09T04:53:08 END {'name': 'batch_tune_64_double', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 150.07, 'final_val_loss': 2.436393439769745}
+2026-12-09T04:53:08 START GPU0 batch_tune_128_half steps=250
+2026-12-09T04:55:38 END {'name': 'ablation_nonorm_low_lr', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 4950.93, 'final_val_loss': 1.4741482958197594}
+2026-12-09T04:55:38 START GPU1 batch_tune_128_double steps=250
+2026-12-09T04:55:38 END {'name': 'batch_tune_128_half', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 150.07, 'final_val_loss': 2.433457374572754}
+2026-12-09T04:55:38 START GPU0 batch_full_64 steps=20000
+2026-12-09T04:58:08 END {'name': 'batch_tune_128_double', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 150.08, 'final_val_loss': 2.678680658340454}
+2026-12-09T04:58:08 START GPU1 batch_full_128 steps=10000
+2026-12-09T06:19:49 END {'name': 'batch_full_64', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 5050.93, 'final_val_loss': 1.3324478939175606}
+2026-12-09T06:19:49 START GPU0 batch_full_16 steps=80000
+2026-12-09T06:19:59 END {'name': 'batch_full_128', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 4910.9, 'final_val_loss': 1.3280060291290283}
+2026-12-09T06:19:59 START GPU1 context_full_128 steps=40000
+2026-12-09T07:33:29 END {'name': 'context_full_128', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 4410.83, 'final_val_loss': 1.4546322859823704}
+2026-12-09T07:33:29 START GPU1 context_full_512 steps=40000
+2026-12-09T07:54:10 END {'name': 'batch_full_16', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 5661.04, 'final_val_loss': 1.404664795845747}
+2026-12-09T07:54:10 START GPU0 ts_full_lr_2e-3 steps=40000
+2026-12-09T09:22:21 END {'name': 'ts_full_lr_2e-3', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 5290.97, 'final_val_loss': 1.359825026243925}
+2026-12-09T09:22:21 START GPU0 warmup_zero steps=5000
+2026-12-09T09:31:11 END {'name': 'context_full_512', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 7061.38, 'final_val_loss': 1.3237624615430832}
+2026-12-09T09:31:11 START GPU1 warmup_1pct steps=5000
+2026-12-09T09:33:31 END {'name': 'warmup_zero', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 670.16, 'final_val_loss': 2.082759588956833}
+2026-12-09T09:33:31 START GPU0 warmup_10pct steps=5000

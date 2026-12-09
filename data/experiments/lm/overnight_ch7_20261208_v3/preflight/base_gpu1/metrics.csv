@@ -1,0 +1,1 @@
+event,step,elapsed_s,train_loss,val_loss,lr,tokens_this_run,tokens_per_sec_wall,peak_allocated_mib,peak_reserved_mib,event_duration_s

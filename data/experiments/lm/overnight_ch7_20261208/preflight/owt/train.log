@@ -1,0 +1,5 @@
+step=1 train_loss=10.381834 lr=0 elapsed_s=0.74 tokens_per_sec_wall=11136.7
+step=2 train_loss=10.387775 lr=0.001 elapsed_s=0.93 tokens_per_sec_wall=42880.3
+step=3 train_loss=10.107115 lr=0.0001 elapsed_s=1.12 tokens_per_sec_wall=43081.3
+step=3 val_loss=10.046160 elapsed_s=1.18
+checkpoint=/home/admin01/src/work/CS336/assignment1-basics/data/experiments/lm/overnight_ch7_20261208/preflight/owt/checkpoint.pt step=3

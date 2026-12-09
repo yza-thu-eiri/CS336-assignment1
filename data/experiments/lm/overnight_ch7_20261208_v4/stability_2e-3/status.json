@@ -1,0 +1,8 @@
+{
+  "name": "stability_2e-3",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 160.08,
+  "final_val_loss": 2.0685086473822594
+}

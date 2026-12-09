@@ -1,0 +1,8 @@
+{
+  "name": "ablation_nonorm",
+  "gpu": 1,
+  "status": "diverged",
+  "returncode": -15,
+  "seconds": 350.37,
+  "final_val_loss": 2.351841986179352
+}

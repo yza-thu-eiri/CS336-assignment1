@@ -1,0 +1,8 @@
+{
+  "name": "postnorm",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 6.04,
+  "final_val_loss": 8.484496116638184
+}

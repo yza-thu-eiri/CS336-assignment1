@@ -1,0 +1,8 @@
+{
+  "name": "base_gpu1",
+  "gpu": 1,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 8.04,
+  "final_val_loss": 8.448205947875977
+}

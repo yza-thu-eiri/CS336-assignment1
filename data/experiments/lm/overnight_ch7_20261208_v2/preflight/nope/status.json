@@ -1,0 +1,8 @@
+{
+  "name": "nope",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 6.03,
+  "final_val_loss": 8.456121444702148
+}

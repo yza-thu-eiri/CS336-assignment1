@@ -1,0 +1,8 @@
+{
+  "name": "batch_tune_16_half",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 160.09,
+  "final_val_loss": 2.0894479658454657
+}

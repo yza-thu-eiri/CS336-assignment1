@@ -1,0 +1,8 @@
+{
+  "name": "ablation_postnorm",
+  "gpu": 1,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 5280.98,
+  "final_val_loss": 1.4339536763727665
+}

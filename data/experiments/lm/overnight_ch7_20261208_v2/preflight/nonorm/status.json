@@ -1,0 +1,8 @@
+{
+  "name": "nonorm",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 8.04,
+  "final_val_loss": 12.109282493591309
+}

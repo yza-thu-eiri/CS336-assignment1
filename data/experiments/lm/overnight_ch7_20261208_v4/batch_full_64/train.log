@@ -1,0 +1,244 @@
+step=100 train_loss=5.062781 lr=0.0001485 elapsed_s=25.28 tokens_per_sec_wall=64798.3
+step=200 train_loss=3.523218 lr=0.0002985 elapsed_s=50.11 tokens_per_sec_wall=66000.2
+step=300 train_loss=2.991753 lr=0.0004485 elapsed_s=74.97 tokens_per_sec_wall=65904.9
+step=400 train_loss=2.824357 lr=0.0005985 elapsed_s=99.86 tokens_per_sec_wall=65812.2
+step=500 train_loss=2.625509 lr=0.0007485 elapsed_s=124.76 tokens_per_sec_wall=65803.2
+step=500 val_loss=2.517143 elapsed_s=125.98
+step=600 train_loss=2.399533 lr=0.0008985 elapsed_s=150.89 tokens_per_sec_wall=62702.7
+step=700 train_loss=2.323793 lr=0.0010485 elapsed_s=175.80 tokens_per_sec_wall=65768.4
+step=800 train_loss=2.319088 lr=0.0011985 elapsed_s=200.72 tokens_per_sec_wall=65767.2
+step=900 train_loss=2.078631 lr=0.0013485 elapsed_s=225.63 tokens_per_sec_wall=65752.0
+step=1000 train_loss=2.091195 lr=0.0014985 elapsed_s=250.55 tokens_per_sec_wall=65759.1
+step=1000 val_loss=2.110097 elapsed_s=251.77
+step=1100 train_loss=2.065028 lr=0.0016485 elapsed_s=276.69 tokens_per_sec_wall=62676.7
+step=1200 train_loss=2.134853 lr=0.0017985 elapsed_s=301.61 tokens_per_sec_wall=65756.6
+step=1300 train_loss=2.084373 lr=0.0019485 elapsed_s=326.53 tokens_per_sec_wall=65736.1
+step=1400 train_loss=2.061770 lr=0.0020985 elapsed_s=351.45 tokens_per_sec_wall=65747.8
+step=1500 train_loss=2.036095 lr=0.0022485 elapsed_s=376.36 tokens_per_sec_wall=65769.3
+step=1500 val_loss=1.995883 elapsed_s=377.58
+step=1600 train_loss=1.961702 lr=0.0023985 elapsed_s=402.49 tokens_per_sec_wall=62707.3
+step=1700 train_loss=2.006813 lr=0.0025485 elapsed_s=427.40 tokens_per_sec_wall=65780.3
+step=1800 train_loss=2.033648 lr=0.0026985 elapsed_s=452.30 tokens_per_sec_wall=65777.3
+step=1900 train_loss=1.951239 lr=0.0028485 elapsed_s=477.21 tokens_per_sec_wall=65776.0
+step=2000 train_loss=1.930664 lr=0.0029985 elapsed_s=502.12 tokens_per_sec_wall=65780.5
+step=2000 val_loss=1.908246 elapsed_s=503.34
+step=2100 train_loss=1.969886 lr=0.0029998 elapsed_s=528.24 tokens_per_sec_wall=62721.1
+step=2200 train_loss=1.831673 lr=0.00299919 elapsed_s=553.15 tokens_per_sec_wall=65771.7
+step=2300 train_loss=1.812259 lr=0.00299816 elapsed_s=578.06 tokens_per_sec_wall=65776.4
+step=2400 train_loss=1.875472 lr=0.00299673 elapsed_s=602.97 tokens_per_sec_wall=65769.2
+step=2500 train_loss=1.722575 lr=0.00299488 elapsed_s=627.87 tokens_per_sec_wall=65798.0
+step=2500 val_loss=1.797991 elapsed_s=629.09
+step=2600 train_loss=1.847041 lr=0.00299263 elapsed_s=653.99 tokens_per_sec_wall=62740.0
+step=2700 train_loss=1.734124 lr=0.00298996 elapsed_s=678.88 tokens_per_sec_wall=65811.5
+step=2800 train_loss=1.775661 lr=0.00298689 elapsed_s=703.78 tokens_per_sec_wall=65809.4
+step=2900 train_loss=1.673751 lr=0.00298341 elapsed_s=728.67 tokens_per_sec_wall=65814.2
+step=3000 train_loss=1.721228 lr=0.00297953 elapsed_s=753.57 tokens_per_sec_wall=65813.1
+step=3000 val_loss=1.727004 elapsed_s=754.79
+step=3100 train_loss=1.884685 lr=0.00297524 elapsed_s=779.69 tokens_per_sec_wall=62719.1
+step=3200 train_loss=1.719329 lr=0.00297054 elapsed_s=804.59 tokens_per_sec_wall=65789.5
+step=3300 train_loss=1.712854 lr=0.00296545 elapsed_s=829.49 tokens_per_sec_wall=65808.4
+step=3400 train_loss=1.704552 lr=0.00295995 elapsed_s=854.39 tokens_per_sec_wall=65797.5
+step=3500 train_loss=1.658870 lr=0.00295406 elapsed_s=879.29 tokens_per_sec_wall=65801.5
+step=3500 val_loss=1.681325 elapsed_s=880.51
+step=3600 train_loss=1.749509 lr=0.00294776 elapsed_s=905.41 tokens_per_sec_wall=62725.8
+step=3700 train_loss=1.700778 lr=0.00294107 elapsed_s=930.31 tokens_per_sec_wall=65787.2
+step=3800 train_loss=1.622371 lr=0.00293399 elapsed_s=955.22 tokens_per_sec_wall=65782.1
+step=3900 train_loss=1.710523 lr=0.00292652 elapsed_s=980.13 tokens_per_sec_wall=65770.4
+step=4000 train_loss=1.608290 lr=0.00291866 elapsed_s=1005.03 tokens_per_sec_wall=65797.4
+step=4000 val_loss=1.644353 elapsed_s=1006.25
+step=4100 train_loss=1.740421 lr=0.00291041 elapsed_s=1031.16 tokens_per_sec_wall=62709.9
+step=4200 train_loss=1.698947 lr=0.00290178 elapsed_s=1056.06 tokens_per_sec_wall=65790.4
+step=4300 train_loss=1.624934 lr=0.00289276 elapsed_s=1080.97 tokens_per_sec_wall=65787.7
+step=4400 train_loss=1.650737 lr=0.00288337 elapsed_s=1105.87 tokens_per_sec_wall=65789.8
+step=4500 train_loss=1.557858 lr=0.0028736 elapsed_s=1130.78 tokens_per_sec_wall=65773.2
+step=4500 val_loss=1.614150 elapsed_s=1132.00
+step=4600 train_loss=1.698675 lr=0.00286346 elapsed_s=1156.91 tokens_per_sec_wall=62708.8
+step=4700 train_loss=1.621816 lr=0.00285295 elapsed_s=1181.81 tokens_per_sec_wall=65786.1
+step=4800 train_loss=1.574459 lr=0.00284207 elapsed_s=1206.72 tokens_per_sec_wall=65776.7
+step=4900 train_loss=1.624842 lr=0.00283083 elapsed_s=1231.63 tokens_per_sec_wall=65773.8
+step=5000 train_loss=1.596172 lr=0.00281923 elapsed_s=1256.53 tokens_per_sec_wall=65792.3
+step=5000 val_loss=1.590631 elapsed_s=1257.75
+checkpoint=/home/admin01/src/work/CS336/assignment1-basics/data/experiments/lm/overnight_ch7_20261208_v4/batch_full_64/checkpoint.pt step=5000
+step=5100 train_loss=1.527383 lr=0.00280728 elapsed_s=1283.24 tokens_per_sec_wall=61355.5
+step=5200 train_loss=1.618646 lr=0.00279497 elapsed_s=1308.23 tokens_per_sec_wall=65549.2
+step=5300 train_loss=1.607418 lr=0.00278231 elapsed_s=1333.22 tokens_per_sec_wall=65557.0
+step=5400 train_loss=1.470353 lr=0.00276931 elapsed_s=1358.21 tokens_per_sec_wall=65561.0
+step=5500 train_loss=1.596878 lr=0.00275596 elapsed_s=1383.20 tokens_per_sec_wall=65562.3
+step=5500 val_loss=1.567694 elapsed_s=1384.43
+step=5600 train_loss=1.567243 lr=0.00274228 elapsed_s=1409.42 tokens_per_sec_wall=62488.1
+step=5700 train_loss=1.563381 lr=0.00272827 elapsed_s=1434.41 tokens_per_sec_wall=65556.9
+step=5800 train_loss=1.583264 lr=0.00271393 elapsed_s=1459.42 tokens_per_sec_wall=65535.3
+step=5900 train_loss=1.595974 lr=0.00269926 elapsed_s=1484.41 tokens_per_sec_wall=65553.9
+step=6000 train_loss=1.558945 lr=0.00268428 elapsed_s=1509.40 tokens_per_sec_wall=65553.6
+step=6000 val_loss=1.554005 elapsed_s=1510.63
+step=6100 train_loss=1.528175 lr=0.00266898 elapsed_s=1535.62 tokens_per_sec_wall=62485.3
+step=6200 train_loss=1.507741 lr=0.00265337 elapsed_s=1560.61 tokens_per_sec_wall=65561.0
+step=6300 train_loss=1.492404 lr=0.00263745 elapsed_s=1585.61 tokens_per_sec_wall=65546.3
+step=6400 train_loss=1.589425 lr=0.00262123 elapsed_s=1610.60 tokens_per_sec_wall=65555.3
+step=6500 train_loss=1.621756 lr=0.00260472 elapsed_s=1635.60 tokens_per_sec_wall=65542.1
+step=6500 val_loss=1.535597 elapsed_s=1636.82
+step=6600 train_loss=1.483320 lr=0.00258791 elapsed_s=1661.82 tokens_per_sec_wall=62476.5
+step=6700 train_loss=1.567157 lr=0.00257083 elapsed_s=1686.82 tokens_per_sec_wall=65553.0
+step=6800 train_loss=1.550158 lr=0.00255345 elapsed_s=1711.81 tokens_per_sec_wall=65564.5
+step=6900 train_loss=1.571495 lr=0.00253581 elapsed_s=1736.80 tokens_per_sec_wall=65556.2
+step=7000 train_loss=1.499234 lr=0.00251789 elapsed_s=1761.79 tokens_per_sec_wall=65546.9
+step=7000 val_loss=1.522033 elapsed_s=1763.02
+step=7100 train_loss=1.507774 lr=0.00249971 elapsed_s=1788.02 tokens_per_sec_wall=62481.2
+step=7200 train_loss=1.519267 lr=0.00248128 elapsed_s=1813.01 tokens_per_sec_wall=65547.2
+step=7300 train_loss=1.486449 lr=0.00246258 elapsed_s=1838.01 tokens_per_sec_wall=65539.8
+step=7400 train_loss=1.483286 lr=0.00244364 elapsed_s=1863.01 tokens_per_sec_wall=65540.1
+step=7500 train_loss=1.457759 lr=0.00242446 elapsed_s=1888.00 tokens_per_sec_wall=65548.8
+step=7500 val_loss=1.507543 elapsed_s=1889.23
+step=7600 train_loss=1.541221 lr=0.00240504 elapsed_s=1914.23 tokens_per_sec_wall=62480.2
+step=7700 train_loss=1.472994 lr=0.0023854 elapsed_s=1939.22 tokens_per_sec_wall=65551.5
+step=7800 train_loss=1.531619 lr=0.00236553 elapsed_s=1964.22 tokens_per_sec_wall=65551.0
+step=7900 train_loss=1.476123 lr=0.00234544 elapsed_s=1989.21 tokens_per_sec_wall=65540.6
+step=8000 train_loss=1.612222 lr=0.00232514 elapsed_s=2014.22 tokens_per_sec_wall=65530.1
+step=8000 val_loss=1.495581 elapsed_s=2015.44
+step=8100 train_loss=1.539724 lr=0.00230463 elapsed_s=2040.44 tokens_per_sec_wall=62478.8
+step=8200 train_loss=1.495394 lr=0.00228392 elapsed_s=2065.44 tokens_per_sec_wall=65539.9
+step=8300 train_loss=1.503317 lr=0.00226302 elapsed_s=2090.43 tokens_per_sec_wall=65551.9
+step=8400 train_loss=1.495655 lr=0.00224194 elapsed_s=2115.44 tokens_per_sec_wall=65519.7
+step=8500 train_loss=1.483753 lr=0.00222067 elapsed_s=2140.44 tokens_per_sec_wall=65520.1
+step=8500 val_loss=1.483376 elapsed_s=2141.67
+step=8600 train_loss=1.566901 lr=0.00219923 elapsed_s=2166.67 tokens_per_sec_wall=62475.5
+step=8700 train_loss=1.454895 lr=0.00217762 elapsed_s=2191.66 tokens_per_sec_wall=65562.4
+step=8800 train_loss=1.497987 lr=0.00215585 elapsed_s=2216.66 tokens_per_sec_wall=65540.2
+step=8900 train_loss=1.549037 lr=0.00213393 elapsed_s=2241.65 tokens_per_sec_wall=65543.7
+step=9000 train_loss=1.485570 lr=0.00211186 elapsed_s=2266.65 tokens_per_sec_wall=65555.2
+step=9000 val_loss=1.475538 elapsed_s=2267.87
+step=9100 train_loss=1.474797 lr=0.00208965 elapsed_s=2292.88 tokens_per_sec_wall=62463.0
+step=9200 train_loss=1.504486 lr=0.00206731 elapsed_s=2317.87 tokens_per_sec_wall=65546.1
+step=9300 train_loss=1.482227 lr=0.00204484 elapsed_s=2342.86 tokens_per_sec_wall=65558.5
+step=9400 train_loss=1.581661 lr=0.00202224 elapsed_s=2367.86 tokens_per_sec_wall=65537.7
+step=9500 train_loss=1.520112 lr=0.00199954 elapsed_s=2392.86 tokens_per_sec_wall=65539.0
+step=9500 val_loss=1.463628 elapsed_s=2394.09
+step=9600 train_loss=1.488627 lr=0.00197673 elapsed_s=2419.08 tokens_per_sec_wall=62494.5
+step=9700 train_loss=1.428267 lr=0.00195382 elapsed_s=2444.07 tokens_per_sec_wall=65551.6
+step=9800 train_loss=1.520192 lr=0.00193081 elapsed_s=2469.06 tokens_per_sec_wall=65557.3
+step=9900 train_loss=1.477001 lr=0.00190772 elapsed_s=2494.06 tokens_per_sec_wall=65553.1
+step=10000 train_loss=1.508289 lr=0.00188455 elapsed_s=2519.06 tokens_per_sec_wall=65536.7
+step=10000 val_loss=1.454248 elapsed_s=2520.28
+checkpoint=/home/admin01/src/work/CS336/assignment1-basics/data/experiments/lm/overnight_ch7_20261208_v4/batch_full_64/checkpoint.pt step=10000
+step=10100 train_loss=1.501889 lr=0.00186131 elapsed_s=2545.93 tokens_per_sec_wall=60972.5
+step=10200 train_loss=1.351844 lr=0.00183801 elapsed_s=2570.92 tokens_per_sec_wall=65558.0
+step=10300 train_loss=1.405649 lr=0.00181465 elapsed_s=2595.91 tokens_per_sec_wall=65567.8
+step=10400 train_loss=1.414140 lr=0.00179124 elapsed_s=2620.90 tokens_per_sec_wall=65551.6
+step=10500 train_loss=1.422813 lr=0.00176778 elapsed_s=2645.90 tokens_per_sec_wall=65544.1
+step=10500 val_loss=1.446947 elapsed_s=2647.12
+step=10600 train_loss=1.491127 lr=0.00174429 elapsed_s=2672.12 tokens_per_sec_wall=62488.5
+step=10700 train_loss=1.498538 lr=0.00172078 elapsed_s=2697.11 tokens_per_sec_wall=65549.5
+step=10800 train_loss=1.513024 lr=0.00169723 elapsed_s=2722.11 tokens_per_sec_wall=65557.0
+step=10900 train_loss=1.444547 lr=0.00167368 elapsed_s=2747.10 tokens_per_sec_wall=65551.4
+step=11000 train_loss=1.480859 lr=0.00165012 elapsed_s=2772.10 tokens_per_sec_wall=65535.6
+step=11000 val_loss=1.433616 elapsed_s=2773.32
+step=11100 train_loss=1.398868 lr=0.00162656 elapsed_s=2798.32 tokens_per_sec_wall=62476.3
+step=11200 train_loss=1.431440 lr=0.001603 elapsed_s=2823.32 tokens_per_sec_wall=65538.4
+step=11300 train_loss=1.415045 lr=0.00157946 elapsed_s=2848.32 tokens_per_sec_wall=65551.0
+step=11400 train_loss=1.404519 lr=0.00155594 elapsed_s=2873.31 tokens_per_sec_wall=65555.0
+step=11500 train_loss=1.390648 lr=0.00153245 elapsed_s=2898.31 tokens_per_sec_wall=65533.4
+step=11500 val_loss=1.425883 elapsed_s=2899.54
+step=11600 train_loss=1.384409 lr=0.001509 elapsed_s=2924.54 tokens_per_sec_wall=62466.7
+step=11700 train_loss=1.427762 lr=0.00148558 elapsed_s=2949.55 tokens_per_sec_wall=65520.2
+step=11800 train_loss=1.454458 lr=0.00146222 elapsed_s=2974.54 tokens_per_sec_wall=65556.6
+step=11900 train_loss=1.393437 lr=0.00143892 elapsed_s=2999.54 tokens_per_sec_wall=65523.1
+step=12000 train_loss=1.469179 lr=0.00141568 elapsed_s=3024.55 tokens_per_sec_wall=65525.4
+step=12000 val_loss=1.416757 elapsed_s=3025.77
+step=12100 train_loss=1.423357 lr=0.00139251 elapsed_s=3050.77 tokens_per_sec_wall=62487.5
+step=12200 train_loss=1.392803 lr=0.00136942 elapsed_s=3075.77 tokens_per_sec_wall=65536.0
+step=12300 train_loss=1.367582 lr=0.00134641 elapsed_s=3100.76 tokens_per_sec_wall=65549.9
+step=12400 train_loss=1.424321 lr=0.0013235 elapsed_s=3125.76 tokens_per_sec_wall=65529.8
+step=12500 train_loss=1.373603 lr=0.00130069 elapsed_s=3150.76 tokens_per_sec_wall=65557.1
+step=12500 val_loss=1.409540 elapsed_s=3151.98
+step=12600 train_loss=1.408258 lr=0.00127798 elapsed_s=3176.98 tokens_per_sec_wall=62485.7
+step=12700 train_loss=1.405302 lr=0.00125539 elapsed_s=3201.97 tokens_per_sec_wall=65561.2
+step=12800 train_loss=1.385737 lr=0.00123292 elapsed_s=3226.96 tokens_per_sec_wall=65547.5
+step=12900 train_loss=1.381697 lr=0.00121057 elapsed_s=3251.96 tokens_per_sec_wall=65534.6
+step=13000 train_loss=1.398984 lr=0.00118836 elapsed_s=3276.96 tokens_per_sec_wall=65538.5
+step=13000 val_loss=1.401387 elapsed_s=3278.19
+step=13100 train_loss=1.380607 lr=0.00116629 elapsed_s=3303.18 tokens_per_sec_wall=62489.2
+step=13200 train_loss=1.386572 lr=0.00114436 elapsed_s=3328.18 tokens_per_sec_wall=65534.6
+step=13300 train_loss=1.372176 lr=0.00112259 elapsed_s=3353.18 tokens_per_sec_wall=65535.5
+step=13400 train_loss=1.463360 lr=0.00110098 elapsed_s=3378.18 tokens_per_sec_wall=65547.8
+step=13500 train_loss=1.375583 lr=0.00107954 elapsed_s=3403.18 tokens_per_sec_wall=65529.5
+step=13500 val_loss=1.393630 elapsed_s=3404.40
+step=13600 train_loss=1.424280 lr=0.00105827 elapsed_s=3429.40 tokens_per_sec_wall=62485.3
+step=13700 train_loss=1.347448 lr=0.00103719 elapsed_s=3454.39 tokens_per_sec_wall=65556.1
+step=13800 train_loss=1.367705 lr=0.00101629 elapsed_s=3479.38 tokens_per_sec_wall=65560.5
+step=13900 train_loss=1.394730 lr=0.000995577 elapsed_s=3504.38 tokens_per_sec_wall=65549.9
+step=14000 train_loss=1.436287 lr=0.000975068 elapsed_s=3529.37 tokens_per_sec_wall=65566.0
+step=14000 val_loss=1.384397 elapsed_s=3530.59
+step=14100 train_loss=1.429352 lr=0.000954765 elapsed_s=3555.59 tokens_per_sec_wall=62483.6
+step=14200 train_loss=1.382018 lr=0.000934673 elapsed_s=3580.58 tokens_per_sec_wall=65562.8
+step=14300 train_loss=1.386442 lr=0.0009148 elapsed_s=3605.57 tokens_per_sec_wall=65547.6
+step=14400 train_loss=1.377448 lr=0.00089515 elapsed_s=3630.57 tokens_per_sec_wall=65547.0
+step=14500 train_loss=1.363633 lr=0.000875731 elapsed_s=3655.57 tokens_per_sec_wall=65543.3
+step=14500 val_loss=1.378213 elapsed_s=3656.79
+step=14600 train_loss=1.347404 lr=0.000856547 elapsed_s=3681.78 tokens_per_sec_wall=62495.8
+step=14700 train_loss=1.435839 lr=0.000837605 elapsed_s=3706.77 tokens_per_sec_wall=65557.9
+step=14800 train_loss=1.338153 lr=0.000818911 elapsed_s=3731.77 tokens_per_sec_wall=65554.2
+step=14900 train_loss=1.392538 lr=0.000800469 elapsed_s=3756.76 tokens_per_sec_wall=65560.4
+step=15000 train_loss=1.341400 lr=0.000782287 elapsed_s=3781.75 tokens_per_sec_wall=65557.1
+step=15000 val_loss=1.370818 elapsed_s=3782.97
+checkpoint=/home/admin01/src/work/CS336/assignment1-basics/data/experiments/lm/overnight_ch7_20261208_v4/batch_full_64/checkpoint.pt step=15000
+step=15100 train_loss=1.324029 lr=0.000764369 elapsed_s=3808.53 tokens_per_sec_wall=61169.8
+step=15200 train_loss=1.369604 lr=0.00074672 elapsed_s=3833.42 tokens_per_sec_wall=65845.5
+step=15300 train_loss=1.365077 lr=0.000729347 elapsed_s=3858.30 tokens_per_sec_wall=65832.4
+step=15400 train_loss=1.322540 lr=0.000712255 elapsed_s=3883.20 tokens_per_sec_wall=65819.1
+step=15500 train_loss=1.339967 lr=0.000695448 elapsed_s=3908.10 tokens_per_sec_wall=65794.5
+step=15500 val_loss=1.364788 elapsed_s=3909.32
+step=15600 train_loss=1.350484 lr=0.000678931 elapsed_s=3934.23 tokens_per_sec_wall=62693.0
+step=15700 train_loss=1.360789 lr=0.000662711 elapsed_s=3959.13 tokens_per_sec_wall=65793.7
+step=15800 train_loss=1.410664 lr=0.000646791 elapsed_s=3984.03 tokens_per_sec_wall=65797.5
+step=15900 train_loss=1.289993 lr=0.000631177 elapsed_s=4008.94 tokens_per_sec_wall=65790.0
+step=16000 train_loss=1.341555 lr=0.000615874 elapsed_s=4033.84 tokens_per_sec_wall=65796.8
+step=16000 val_loss=1.359274 elapsed_s=4035.06
+step=16100 train_loss=1.372472 lr=0.000600885 elapsed_s=4059.96 tokens_per_sec_wall=62720.5
+step=16200 train_loss=1.364512 lr=0.000586216 elapsed_s=4084.86 tokens_per_sec_wall=65794.7
+step=16300 train_loss=1.363384 lr=0.000571871 elapsed_s=4109.77 tokens_per_sec_wall=65777.8
+step=16400 train_loss=1.304528 lr=0.000557855 elapsed_s=4134.67 tokens_per_sec_wall=65801.2
+step=16500 train_loss=1.435766 lr=0.000544171 elapsed_s=4159.57 tokens_per_sec_wall=65801.1
+step=16500 val_loss=1.354516 elapsed_s=4160.79
+step=16600 train_loss=1.227945 lr=0.000530824 elapsed_s=4185.69 tokens_per_sec_wall=62715.8
+step=16700 train_loss=1.325404 lr=0.000517818 elapsed_s=4210.60 tokens_per_sec_wall=65782.7
+step=16800 train_loss=1.333557 lr=0.000505157 elapsed_s=4235.50 tokens_per_sec_wall=65798.3
+step=16900 train_loss=1.305632 lr=0.000492845 elapsed_s=4260.40 tokens_per_sec_wall=65806.4
+step=17000 train_loss=1.364225 lr=0.000480885 elapsed_s=4285.30 tokens_per_sec_wall=65804.3
+step=17000 val_loss=1.348765 elapsed_s=4286.51
+step=17100 train_loss=1.339904 lr=0.000469282 elapsed_s=4311.42 tokens_per_sec_wall=62720.9
+step=17200 train_loss=1.304098 lr=0.000458038 elapsed_s=4336.31 tokens_per_sec_wall=65808.0
+step=17300 train_loss=1.306408 lr=0.000447157 elapsed_s=4361.21 tokens_per_sec_wall=65813.5
+step=17400 train_loss=1.381468 lr=0.000436643 elapsed_s=4386.10 tokens_per_sec_wall=65816.8
+step=17500 train_loss=1.361207 lr=0.000426498 elapsed_s=4411.00 tokens_per_sec_wall=65817.6
+step=17500 val_loss=1.345530 elapsed_s=4412.22
+step=17600 train_loss=1.325862 lr=0.000416726 elapsed_s=4437.11 tokens_per_sec_wall=62737.5
+step=17700 train_loss=1.336738 lr=0.00040733 elapsed_s=4462.01 tokens_per_sec_wall=65808.4
+step=17800 train_loss=1.353901 lr=0.000398313 elapsed_s=4486.90 tokens_per_sec_wall=65804.7
+step=17900 train_loss=1.353770 lr=0.000389676 elapsed_s=4511.81 tokens_per_sec_wall=65796.0
+step=18000 train_loss=1.393054 lr=0.000381424 elapsed_s=4536.70 tokens_per_sec_wall=65803.3
+step=18000 val_loss=1.342349 elapsed_s=4537.92
+step=18100 train_loss=1.287934 lr=0.000373558 elapsed_s=4562.83 tokens_per_sec_wall=62719.2
+step=18200 train_loss=1.386742 lr=0.000366081 elapsed_s=4587.73 tokens_per_sec_wall=65794.5
+step=18300 train_loss=1.383630 lr=0.000358995 elapsed_s=4612.62 tokens_per_sec_wall=65816.9
+step=18400 train_loss=1.327374 lr=0.000352302 elapsed_s=4637.52 tokens_per_sec_wall=65807.1
+step=18500 train_loss=1.357460 lr=0.000346005 elapsed_s=4662.41 tokens_per_sec_wall=65811.7
+step=18500 val_loss=1.340019 elapsed_s=4663.63
+step=18600 train_loss=1.278901 lr=0.000340105 elapsed_s=4688.53 tokens_per_sec_wall=62735.0
+step=18700 train_loss=1.442415 lr=0.000334604 elapsed_s=4713.43 tokens_per_sec_wall=65807.1
+step=18800 train_loss=1.318340 lr=0.000329504 elapsed_s=4738.33 tokens_per_sec_wall=65805.1
+step=18900 train_loss=1.309346 lr=0.000324806 elapsed_s=4763.22 tokens_per_sec_wall=65814.7
+step=19000 train_loss=1.333622 lr=0.000320512 elapsed_s=4788.12 tokens_per_sec_wall=65802.6
+step=19000 val_loss=1.336626 elapsed_s=4789.34
+step=19100 train_loss=1.311615 lr=0.000316623 elapsed_s=4814.24 tokens_per_sec_wall=62713.3
+step=19200 train_loss=1.272232 lr=0.00031314 elapsed_s=4839.14 tokens_per_sec_wall=65802.0
+step=19300 train_loss=1.388161 lr=0.000310064 elapsed_s=4864.04 tokens_per_sec_wall=65796.4
+step=19400 train_loss=1.337134 lr=0.000307396 elapsed_s=4888.95 tokens_per_sec_wall=65786.2
+step=19500 train_loss=1.318113 lr=0.000305138 elapsed_s=4913.85 tokens_per_sec_wall=65785.5
+step=19500 val_loss=1.334095 elapsed_s=4915.07
+step=19600 train_loss=1.339416 lr=0.000303289 elapsed_s=4939.98 tokens_per_sec_wall=62720.8
+step=19700 train_loss=1.299955 lr=0.00030185 elapsed_s=4964.87 tokens_per_sec_wall=65809.3
+step=19800 train_loss=1.334509 lr=0.000300822 elapsed_s=4989.77 tokens_per_sec_wall=65795.9
+step=19900 train_loss=1.366725 lr=0.000300206 elapsed_s=5014.67 tokens_per_sec_wall=65798.5
+step=20000 train_loss=1.324563 lr=0.0003 elapsed_s=5039.58 tokens_per_sec_wall=65786.6
+step=20000 val_loss=1.332448 elapsed_s=5040.80
+checkpoint=/home/admin01/src/work/CS336/assignment1-basics/data/experiments/lm/overnight_ch7_20261208_v4/batch_full_64/checkpoint.pt step=20000

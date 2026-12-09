@@ -1,0 +1,8 @@
+{
+  "name": "batch_tune_64_double",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 150.07,
+  "final_val_loss": 2.436393439769745
+}

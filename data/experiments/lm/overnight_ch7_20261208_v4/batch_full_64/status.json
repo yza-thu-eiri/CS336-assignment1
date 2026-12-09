@@ -1,0 +1,8 @@
+{
+  "name": "batch_full_64",
+  "gpu": 0,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 5050.93,
+  "final_val_loss": 1.3324478939175606
+}

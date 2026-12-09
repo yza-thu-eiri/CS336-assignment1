@@ -1,0 +1,8 @@
+{
+  "name": "ablation_nonorm_low_lr",
+  "gpu": 1,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 4950.93,
+  "final_val_loss": 1.4741482958197594
+}

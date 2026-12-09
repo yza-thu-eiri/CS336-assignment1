@@ -1,0 +1,8 @@
+{
+  "name": "context_full_512",
+  "gpu": 1,
+  "status": "completed",
+  "returncode": 0,
+  "seconds": 7061.38,
+  "final_val_loss": 1.3237624615430832
+}
