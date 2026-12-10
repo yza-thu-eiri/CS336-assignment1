@@ -160,6 +160,8 @@ cython_debug/
 #.idea/
 
 .ruff_cache/
-*.zip/data/
-
+*.zip
 /data/
+
+mlflow.db
+mlartifacts/

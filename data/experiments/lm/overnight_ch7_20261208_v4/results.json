@@ -254,5 +254,69 @@
     "returncode": 0,
     "seconds": 670.16,
     "final_val_loss": 2.082759588956833
+  },
+  {
+    "name": "warmup_1pct",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 670.14,
+    "final_val_loss": 1.966265294700861
+  },
+  {
+    "name": "warmup_10pct",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 670.15,
+    "final_val_loss": 1.835657823830843
+  },
+  {
+    "name": "warmup_20pct",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 670.14,
+    "final_val_loss": 1.757056538015604
+  },
+  {
+    "name": "precision_high_medium",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 530.13,
+    "final_val_loss": 1.8397418968379498
+  },
+  {
+    "name": "replicate_337_lr_0.001",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 670.15,
+    "final_val_loss": 1.661394838243723
+  },
+  {
+    "name": "replicate_337_lr_0.003",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 670.15,
+    "final_val_loss": 1.846380464732647
+  },
+  {
+    "name": "replicate_338_lr_0.001",
+    "gpu": 1,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 670.15,
+    "final_val_loss": 1.6602125242352486
+  },
+  {
+    "name": "replicate_338_lr_0.003",
+    "gpu": 0,
+    "status": "completed",
+    "returncode": 0,
+    "seconds": 670.16,
+    "final_val_loss": 1.8288159631192684
   }
 ]

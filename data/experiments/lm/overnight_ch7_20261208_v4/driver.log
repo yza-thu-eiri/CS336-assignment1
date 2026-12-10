@@ -64,3 +64,17 @@
 2026-12-09T09:31:11 START GPU1 warmup_1pct steps=5000
 2026-12-09T09:33:31 END {'name': 'warmup_zero', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 670.16, 'final_val_loss': 2.082759588956833}
 2026-12-09T09:33:31 START GPU0 warmup_10pct steps=5000
+2026-12-09T09:42:21 END {'name': 'warmup_1pct', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 670.14, 'final_val_loss': 1.966265294700861}
+2026-12-09T09:42:21 START GPU1 warmup_20pct steps=5000
+2026-12-09T09:44:41 END {'name': 'warmup_10pct', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 670.15, 'final_val_loss': 1.835657823830843}
+2026-12-09T09:44:41 START GPU0 precision_high_medium steps=5000
+2026-12-09T09:53:31 END {'name': 'warmup_20pct', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 670.14, 'final_val_loss': 1.757056538015604}
+2026-12-09T09:53:31 END {'name': 'precision_high_medium', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 530.13, 'final_val_loss': 1.8397418968379498}
+2026-12-09T09:53:31 START GPU1 replicate_337_lr_0.001 steps=5000
+2026-12-09T09:53:31 START GPU0 replicate_337_lr_0.003 steps=5000
+2026-12-09T10:04:41 END {'name': 'replicate_337_lr_0.001', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 670.15, 'final_val_loss': 1.661394838243723}
+2026-12-09T10:04:41 END {'name': 'replicate_337_lr_0.003', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 670.15, 'final_val_loss': 1.846380464732647}
+2026-12-09T10:04:41 START GPU1 replicate_338_lr_0.001 steps=5000
+2026-12-09T10:04:41 START GPU0 replicate_338_lr_0.003 steps=5000
+2026-12-09T10:15:51 END {'name': 'replicate_338_lr_0.001', 'gpu': 1, 'status': 'completed', 'returncode': 0, 'seconds': 670.15, 'final_val_loss': 1.6602125242352486}
+2026-12-09T10:15:51 END {'name': 'replicate_338_lr_0.003', 'gpu': 0, 'status': 'completed', 'returncode': 0, 'seconds': 670.16, 'final_val_loss': 1.8288159631192684}
